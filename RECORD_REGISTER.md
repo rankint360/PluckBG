@@ -146,3 +146,35 @@ Future updates must append their actual result here and refresh `STATUS.md` and 
 | RR-094 | Not retained | Verified final documentation import | `6b9d3d480489a908969061da61550d79e65e1cef` published; tree `3539b73729a547cd76038dbba9b4e6414bcc7c87` exactly matched local staged bytes. First documentation transport normalized newlines and failed hash comparison; retried preserving literal newlines before any branch update |
 | RR-095 | Not retained | Synchronized local checkout | Fetched GitHub main; local main tracks origin/main with a clean file tree. Original local ancestry retained on sites-history |
 | RR-096 | Not retained | Closed documentation task | Status marked complete; inventory refreshed. This final records-only update is subject to the same exact tree comparison and expected-head ref update; its enclosing commit can be identified from GitHub history |
+
+
+## Repair and Cloudflare preparation — 2026-11-28
+
+| ID | Time (PST) | Step / update | Recorded outcome / evidence |
+| --- | --- | --- | --- |
+| RR-097 | Not retained | User requested all remaining pages/tools, exhaustive testing, records, GitHub push and publication | Existing public Site and repository retained |
+| RR-098 | Not retained | Read Sites skill, local instructions, status, prior records and reference sources | Existing private-service and browser verification gaps confirmed |
+| RR-099 | Not retained | Opened hosted source through supported helper | Network failure, Windows TLS credential error and expired credential/partial-checkout retries recovered using a fresh checkout and OpenSSL Git transport; opened original source commit d863e1e |
+| RR-100 | Not retained | Inspected public homepage and attempted sample inference | Homepage controls rendered; sample timed out. Browser recovery attempts also timed out. No new full inference success claimed |
+| RR-101 | Not retained | Ran static audit and recovered resource pressure failure | First pass raised MemoryError; changed to streaming HTML and cached file resolution. Later completed scans preserve actual findings rather than claiming browser coverage |
+| RR-102 | Not retained | Investigated model resource behavior | IMG.LY 1.7.0 chooses navigator hardware concurrency. Worker now exposes one thread; both editors release workers on completion, cancellation, timeout or crash |
+| RR-103 | Not retained | Added worker lifecycle regression tests | 3 passed: serial queue, cancellation/recovery, timeout/crash cleanup; mocks do not run AI |
+| RR-104 | Not retained | Retried all eight failed source URLs | RapiWha returned HTTP 200 and was captured. Seven others still returned source 404/500; tests/source-recovery.json records results |
+| RR-105 | Not retained | Captured missing linked source pages | Added blog categories, linked localized URLs, Improvement Program Conditions, DPA and subprocessors; source-route count updated in coverage report |
+| RR-106 | Not retained | Repaired captured navigation and assets | Decoded obfuscated email links; corrected malformed external links; recovered shared integration icon and account-page assets; fixed CSS resource origins and official native download destinations. See tests/link-repairs.json |
+| RR-107 | Not retained | Audited newly exposed locale gaps | Newly captured localized URLs expose more untranslated linked routes. Full language sitemap remains incomplete; page capture is not widget verification |
+| RR-108 | Not retained | User selected Cloudflare or requested a recommendation | Checked official Cloudflare provider contracts; prepared Workers/Workers AI API with a Durable Object usage budget and restricted browser CORS |
+| RR-109 | Not retained | Checked Cloudflare connection and tooling | No direct connected Cloudflare plugin found. First npm cache path lacked write access; used workspace cache. Wrangler 4.169.0 reported expired authentication that could not refresh noninteractively; default log path also lacked write access |
+| RR-110 | Not retained | Added Cloudflare API contract tests | 6 passed: disabled inference, CORS, request validation, generation bytes, paid-removal gate/rate limit, Durable Object budget. No paid or live inference was run |
+| RR-111 | Not retained | Ran JavaScript syntax checks | engine.js, ai-worker.js, replica.js and studio/app.js passed after changes |
+| RR-112 | Not retained | Refreshed public coverage and adapter source archive | Coverage explicitly retains parity, translation, private-service and browser-test limitations |
+| RR-113 | In progress | Package, GitHub synchronization and public Sites release | Append actual commit/version/deployment receipts below; Cloudflare backend remains undeployed until authentication is restored |
+
+Routine command corrections included a shell builtin mismatch and a UTF-8 read correction; neither changed application files. Scratch downloads, caches, credentials and failed source checkouts stay outside the project payload.
+
+
+| ID | Time (PST) | Step / update | Recorded outcome / evidence |
+| --- | --- | --- | --- |
+| RR-114 | Not retained | Tried Cloudflare packaging dry runs | Both default bundling and --no-bundle failed on Windows ancestor-directory access while resolving the entry module. Backend packaging/live runtime remain unverified; no deployment or model call occurred |
+| RR-115 | Not retained | Completed final static audit | 1,910 HTML files, zero missing titles, 99 unresolved local targets: 98 localized routes and one source-failing sample image. These are open findings, not a passing all-widget check |
+| RR-116 | In progress | Prepared final repository/source synchronization | Regenerated source archive and coverage; copied project payload to the existing Sites source history. Final publication receipts follow when verified |

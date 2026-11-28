@@ -1,6 +1,6 @@
 {
   "english_sitemap_pages": 1873,
-  "captured_pages": 1869,
+  "captured_pages": 1891,
   "pages": [
     {
       "path": "/",
@@ -5073,6 +5073,12 @@
       "source": "https://www.remove.bg/a/workflow-rapidreg"
     },
     {
+      "path": "/a/workflow-rapiwha",
+      "source": "https://www.remove.bg/a/workflow-rapiwha",
+      "final_source": "https://www.remove.bg/a/workflow-rapiwha",
+      "title": "RapiWha – remove.bg"
+    },
+    {
       "path": "/a/workflow-rav-messer",
       "title": "Rav Messer / Responder – remove.bg",
       "source": "https://www.remove.bg/a/workflow-rav-messer"
@@ -8208,9 +8214,71 @@
       "source": "https://www.remove.bg/blog"
     },
     {
+      "path": "/blog/b/best-background-remover-app-on-android",
+      "source": "https://www.remove.bg/blog/b/best-background-remover-app-on-android",
+      "final_source": "https://www.remove.bg/blog/b/best-background-remover-app-on-android",
+      "title": "remove.bg: The Best Background Remover App on Android – remove.bg Blog"
+    },
+    {
+      "path": "/blog/b/best-bulk-image-background-remover",
+      "source": "https://www.remove.bg/blog/b/best-bulk-image-background-remover",
+      "final_source": "https://www.remove.bg/blog/b/best-bulk-image-background-remover",
+      "title": "Best Bulk Image Background Remover: remove.bg – remove.bg Blog"
+    },
+    {
+      "path": "/blog/b/how-to-remove-background-from-image-on-iphone",
+      "source": "https://www.remove.bg/blog/b/how-to-remove-background-from-image-on-iphone",
+      "final_source": "https://www.remove.bg/blog/b/how-to-remove-background-from-image-on-iphone",
+      "title": "How to Remove Backgrounds from Images on iPhone: remove.bg – remove.bg Blog"
+    },
+    {
+      "path": "/blog/b/how-to-remove-background-image-in-photoshop",
+      "source": "https://www.remove.bg/blog/b/how-to-remove-background-image-in-photoshop",
+      "final_source": "https://www.remove.bg/blog/b/how-to-remove-background-image-in-photoshop",
+      "title": "5 Different Ways to Remove Background in Photoshop – remove.bg Blog"
+    },
+    {
+      "path": "/blog/image-editing",
+      "source": "https://www.remove.bg/blog/image-editing",
+      "final_source": "https://www.remove.bg/blog/image-editing",
+      "title": "Blog - Image Editing - remove.bg"
+    },
+    {
+      "path": "/blog/page/2/",
+      "title": "Blog — Page 2",
+      "source": "https://www.remove.bg/blog?page=2"
+    },
+    {
+      "path": "/blog/page/3/",
+      "title": "Blog — Page 3",
+      "source": "https://www.remove.bg/blog?page=3"
+    },
+    {
+      "path": "/blog/page/4/",
+      "title": "Blog — Page 4",
+      "source": "https://www.remove.bg/blog?page=4"
+    },
+    {
+      "path": "/blog/page/5/",
+      "title": "Blog — Page 5",
+      "source": "https://www.remove.bg/blog?page=5"
+    },
+    {
       "path": "/blog/product-updates",
       "title": "Blog - Product Updates - remove.bg",
       "source": "https://www.remove.bg/blog/product-updates"
+    },
+    {
+      "path": "/blog/resources",
+      "source": "https://www.remove.bg/blog/resources",
+      "final_source": "https://www.remove.bg/blog/resources",
+      "title": "Blog - Resources - remove.bg"
+    },
+    {
+      "path": "/blog/tips-ideas",
+      "source": "https://www.remove.bg/blog/tips-ideas",
+      "final_source": "https://www.remove.bg/blog/tips-ideas",
+      "title": "Blog - Tips & Ideas - remove.bg"
     },
     {
       "path": "/cookies",
@@ -8218,9 +8286,63 @@
       "source": "https://www.remove.bg/cookies"
     },
     {
+      "path": "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva",
+      "source": "https://www.remove.bg/de/b/ecommerce-photo-editing-with-remove-bg-and-canva",
+      "final_source": "https://www.remove.bg/de/b/ecommerce-photo-editing-with-remove-bg-and-canva",
+      "title": "Ecommerce Photo Editing — With remove.bg & Canva – remove.bg Blog"
+    },
+    {
+      "path": "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva",
+      "source": "https://www.remove.bg/de/b/how-to-create-a-podcast-cover-with-designify-and-canva",
+      "final_source": "https://www.remove.bg/de/b/how-to-create-a-podcast-cover-with-designify-and-canva",
+      "title": "How to Create a Podcast Cover – remove.bg Blog"
+    },
+    {
+      "path": "/de/b/how-to-create-custom-app-icons-for-desktop-mobile",
+      "source": "https://www.remove.bg/de/b/how-to-create-custom-app-icons-for-desktop-mobile",
+      "final_source": "https://www.remove.bg/de/b/how-to-create-custom-app-icons-for-desktop-mobile",
+      "title": "How to Create Custom App Icons — for Desktop & Mobile – remove.bg Blog"
+    },
+    {
+      "path": "/de/b/how-to-make-youtube-thumbnails",
+      "source": "https://www.remove.bg/de/b/how-to-make-youtube-thumbnails",
+      "final_source": "https://www.remove.bg/de/b/how-to-make-youtube-thumbnails",
+      "title": "How to Make the Best YouTube Thumbnail to Boost Video Views – remove.bg Blog"
+    },
+    {
+      "path": "/de/b/how-to-nail-your-christmas-and-fairy-light-photography",
+      "source": "https://www.remove.bg/de/b/how-to-nail-your-christmas-and-fairy-light-photography",
+      "final_source": "https://www.remove.bg/de/b/how-to-nail-your-christmas-and-fairy-light-photography",
+      "title": "How to Nail your Christmas and Fairy Light Photography – remove.bg Blog"
+    },
+    {
+      "path": "/de/b/how-to-remove-background-image-in-photoshop",
+      "source": "https://www.remove.bg/de/b/how-to-remove-background-image-in-photoshop",
+      "final_source": "https://www.remove.bg/de/b/how-to-remove-background-image-in-photoshop",
+      "title": "5 Different Ways to Remove Background in Photoshop – remove.bg Blog"
+    },
+    {
+      "path": "/de/b/how-to-shoot-and-edit-product-photos",
+      "source": "https://www.remove.bg/de/b/how-to-shoot-and-edit-product-photos",
+      "final_source": "https://www.remove.bg/de/b/how-to-shoot-and-edit-product-photos",
+      "title": "Product Photo Editing: How to Shoot & Edit to Speed up Your Workflow – remove.bg Blog"
+    },
+    {
+      "path": "/de/b/what-is-color-correction",
+      "source": "https://www.remove.bg/de/b/what-is-color-correction",
+      "final_source": "https://www.remove.bg/de/b/what-is-color-correction",
+      "title": "What Is Color Correction and How to Change the Mood of Your Images? – remove.bg Blog"
+    },
+    {
       "path": "/design_templates",
       "title": "Design templates – remove.bg",
       "source": "https://www.remove.bg/design_templates"
+    },
+    {
+      "path": "/dpa",
+      "source": "https://www.remove.bg/dpa",
+      "final_source": "https://www.remove.bg/dpa",
+      "title": "Data Processing Addendum – remove.bg"
     },
     {
       "path": "/enterprise",
@@ -8236,6 +8358,18 @@
       "path": "/enterprise/solutions",
       "title": "High-volume background removal solutions | remove.bg",
       "source": "https://www.remove.bg/enterprise/solutions"
+    },
+    {
+      "path": "/es/b/how-to-use-remove-bg-s-desktop-app",
+      "source": "https://www.remove.bg/es/b/how-to-use-remove-bg-s-desktop-app",
+      "final_source": "https://www.remove.bg/es/b/how-to-use-remove-bg-s-desktop-app",
+      "title": "How to Use remove.bg’s Desktop App  – remove.bg Blog"
+    },
+    {
+      "path": "/es/b/realistic-images-with-the-new-ai-shadow-feature",
+      "source": "https://www.remove.bg/es/b/realistic-images-with-the-new-ai-shadow-feature",
+      "final_source": "https://www.remove.bg/es/b/realistic-images-with-the-new-ai-shadow-feature",
+      "title": "More Realistic Images with the New AI Shadow Feature – remove.bg Blog"
     },
     {
       "path": "/f/add-background-color",
@@ -9028,6 +9162,12 @@
       "source": "https://www.remove.bg/imprint"
     },
     {
+      "path": "/ipc",
+      "source": "https://www.remove.bg/ipc",
+      "final_source": "https://www.remove.bg/ipc",
+      "title": "Improvement Program Conditions – remove.bg"
+    },
+    {
       "path": "/photoshop",
       "title": "Remove Background from Image Photoshop Plugin – remove.bg",
       "source": "https://www.remove.bg/photoshop"
@@ -9193,6 +9333,12 @@
       "source": "https://www.remove.bg/sample_images"
     },
     {
+      "path": "/sl/s/aston-barclay",
+      "source": "https://www.remove.bg/sl/s/aston-barclay",
+      "final_source": "https://www.remove.bg/sl/s/aston-barclay",
+      "title": "Aston Barclay – remove.bg"
+    },
+    {
       "path": "/success_stories",
       "title": "Success Stories – remove.bg",
       "source": "https://www.remove.bg/success_stories"
@@ -9328,31 +9474,13 @@
       "source": "https://www.remove.bg/windows-mac-linux/help"
     },
     {
-      "path": "/blog/page/2/",
-      "title": "Blog — Page 2",
-      "source": "https://www.remove.bg/blog?page=2"
-    },
-    {
-      "path": "/blog/page/3/",
-      "title": "Blog — Page 3",
-      "source": "https://www.remove.bg/blog?page=3"
-    },
-    {
-      "path": "/blog/page/4/",
-      "title": "Blog — Page 4",
-      "source": "https://www.remove.bg/blog?page=4"
-    },
-    {
-      "path": "/blog/page/5/",
-      "title": "Blog — Page 5",
-      "source": "https://www.remove.bg/blog?page=5"
+      "path": "/subprocessors",
+      "source": "https://www.remove.bg/subprocessors",
+      "final_source": "https://www.remove.bg/subprocessors",
+      "title": "Subprocessors – remove.bg"
     }
   ],
   "failed_pages": [
-    {
-      "url": "https://www.remove.bg/a/workflow-rapiwha",
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
-    },
     {
       "url": "https://www.remove.bg/g/smart-brush",
       "error": "HTTP Error 500: Internal Server Error"
@@ -9433,7 +9561,7 @@
       "error": "HTTP Error 404: Not Found"
     }
   ],
-  "translated_versions": "Not mirrored in this build",
+  "translated_versions": "Selected linked localized URLs captured; complete language sitemap not mirrored",
   "engine": "Independent IMG.LY browser model; not remove.bg proprietary AI",
   "private_services": [
     "Accounts and credits",
@@ -9457,6 +9585,175 @@
       "Full AI inference through the revised worker in the in-app browser",
       "Every individual widget on every captured page",
       "Translated page variants"
-    ]
+    ],
+    "worker_lifecycle_tests": "3 passed: serialization, cancellation/recovery, timeout/crash cleanup; mocked workers, not model inference",
+    "cloudflare_api_tests": "6 passed with mocked provider and storage contracts; no live inference"
+  },
+  "recovery_2026_11_28": [
+    {
+      "path": "/a/workflow-rapiwha",
+      "source": "https://www.remove.bg/a/workflow-rapiwha",
+      "final_source": "https://www.remove.bg/a/workflow-rapiwha",
+      "title": "RapiWha – remove.bg"
+    },
+    {
+      "url": "https://www.remove.bg/g/smart-brush",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "url": "https://www.remove.bg/help/a/help%2Fa",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "url": "https://www.remove.bg/help/a/what-images-are-supported",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "url": "https://www.remove.bg/help/help%2Fc",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "url": "https://www.remove.bg/languages",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.remove.bg/t/change-background%20-%20general%20template",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.remove.bg/supported-images",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "path": "/ipc",
+      "source": "https://www.remove.bg/ipc",
+      "final_source": "https://www.remove.bg/ipc",
+      "title": "Improvement Program Conditions – remove.bg"
+    },
+    {
+      "path": "/de/b/what-is-color-correction",
+      "source": "https://www.remove.bg/de/b/what-is-color-correction",
+      "final_source": "https://www.remove.bg/de/b/what-is-color-correction",
+      "title": "What Is Color Correction and How to Change the Mood of Your Images? – remove.bg Blog"
+    },
+    {
+      "path": "/de/b/how-to-create-custom-app-icons-for-desktop-mobile",
+      "source": "https://www.remove.bg/de/b/how-to-create-custom-app-icons-for-desktop-mobile",
+      "final_source": "https://www.remove.bg/de/b/how-to-create-custom-app-icons-for-desktop-mobile",
+      "title": "How to Create Custom App Icons — for Desktop & Mobile – remove.bg Blog"
+    },
+    {
+      "path": "/es/b/how-to-use-remove-bg-s-desktop-app",
+      "source": "https://www.remove.bg/es/b/how-to-use-remove-bg-s-desktop-app",
+      "final_source": "https://www.remove.bg/es/b/how-to-use-remove-bg-s-desktop-app",
+      "title": "How to Use remove.bg’s Desktop App  – remove.bg Blog"
+    },
+    {
+      "path": "/de/b/how-to-nail-your-christmas-and-fairy-light-photography",
+      "source": "https://www.remove.bg/de/b/how-to-nail-your-christmas-and-fairy-light-photography",
+      "final_source": "https://www.remove.bg/de/b/how-to-nail-your-christmas-and-fairy-light-photography",
+      "title": "How to Nail your Christmas and Fairy Light Photography – remove.bg Blog"
+    },
+    {
+      "path": "/de/b/how-to-shoot-and-edit-product-photos",
+      "source": "https://www.remove.bg/de/b/how-to-shoot-and-edit-product-photos",
+      "final_source": "https://www.remove.bg/de/b/how-to-shoot-and-edit-product-photos",
+      "title": "Product Photo Editing: How to Shoot & Edit to Speed up Your Workflow – remove.bg Blog"
+    },
+    {
+      "path": "/blog/b/best-bulk-image-background-remover",
+      "source": "https://www.remove.bg/blog/b/best-bulk-image-background-remover",
+      "final_source": "https://www.remove.bg/blog/b/best-bulk-image-background-remover",
+      "title": "Best Bulk Image Background Remover: remove.bg – remove.bg Blog"
+    },
+    {
+      "path": "/blog/b/how-to-remove-background-from-image-on-iphone",
+      "source": "https://www.remove.bg/blog/b/how-to-remove-background-from-image-on-iphone",
+      "final_source": "https://www.remove.bg/blog/b/how-to-remove-background-from-image-on-iphone",
+      "title": "How to Remove Backgrounds from Images on iPhone: remove.bg – remove.bg Blog"
+    },
+    {
+      "path": "/blog/b/best-background-remover-app-on-android",
+      "source": "https://www.remove.bg/blog/b/best-background-remover-app-on-android",
+      "final_source": "https://www.remove.bg/blog/b/best-background-remover-app-on-android",
+      "title": "remove.bg: The Best Background Remover App on Android – remove.bg Blog"
+    },
+    {
+      "path": "/blog/b/how-to-remove-background-image-in-photoshop",
+      "source": "https://www.remove.bg/blog/b/how-to-remove-background-image-in-photoshop",
+      "final_source": "https://www.remove.bg/blog/b/how-to-remove-background-image-in-photoshop",
+      "title": "5 Different Ways to Remove Background in Photoshop – remove.bg Blog"
+    },
+    {
+      "path": "/de/b/how-to-remove-background-image-in-photoshop",
+      "source": "https://www.remove.bg/de/b/how-to-remove-background-image-in-photoshop",
+      "final_source": "https://www.remove.bg/de/b/how-to-remove-background-image-in-photoshop",
+      "title": "5 Different Ways to Remove Background in Photoshop – remove.bg Blog"
+    },
+    {
+      "path": "/de/b/how-to-make-youtube-thumbnails",
+      "source": "https://www.remove.bg/de/b/how-to-make-youtube-thumbnails",
+      "final_source": "https://www.remove.bg/de/b/how-to-make-youtube-thumbnails",
+      "title": "How to Make the Best YouTube Thumbnail to Boost Video Views – remove.bg Blog"
+    },
+    {
+      "path": "/sl/s/aston-barclay",
+      "source": "https://www.remove.bg/sl/s/aston-barclay",
+      "final_source": "https://www.remove.bg/sl/s/aston-barclay",
+      "title": "Aston Barclay – remove.bg"
+    },
+    {
+      "path": "/es/b/realistic-images-with-the-new-ai-shadow-feature",
+      "source": "https://www.remove.bg/es/b/realistic-images-with-the-new-ai-shadow-feature",
+      "final_source": "https://www.remove.bg/es/b/realistic-images-with-the-new-ai-shadow-feature",
+      "title": "More Realistic Images with the New AI Shadow Feature – remove.bg Blog"
+    },
+    {
+      "path": "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva",
+      "source": "https://www.remove.bg/de/b/how-to-create-a-podcast-cover-with-designify-and-canva",
+      "final_source": "https://www.remove.bg/de/b/how-to-create-a-podcast-cover-with-designify-and-canva",
+      "title": "How to Create a Podcast Cover – remove.bg Blog"
+    },
+    {
+      "path": "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva",
+      "source": "https://www.remove.bg/de/b/ecommerce-photo-editing-with-remove-bg-and-canva",
+      "final_source": "https://www.remove.bg/de/b/ecommerce-photo-editing-with-remove-bg-and-canva",
+      "title": "Ecommerce Photo Editing — With remove.bg & Canva – remove.bg Blog"
+    },
+    {
+      "path": "/blog/resources",
+      "source": "https://www.remove.bg/blog/resources",
+      "final_source": "https://www.remove.bg/blog/resources",
+      "title": "Blog - Resources - remove.bg"
+    },
+    {
+      "path": "/blog/tips-ideas",
+      "source": "https://www.remove.bg/blog/tips-ideas",
+      "final_source": "https://www.remove.bg/blog/tips-ideas",
+      "title": "Blog - Tips & Ideas - remove.bg"
+    },
+    {
+      "path": "/blog/image-editing",
+      "source": "https://www.remove.bg/blog/image-editing",
+      "final_source": "https://www.remove.bg/blog/image-editing",
+      "title": "Blog - Image Editing - remove.bg"
+    },
+    {
+      "path": "/dpa",
+      "source": "https://www.remove.bg/dpa",
+      "final_source": "https://www.remove.bg/dpa",
+      "title": "Data Processing Addendum – remove.bg"
+    },
+    {
+      "path": "/subprocessors",
+      "source": "https://www.remove.bg/subprocessors",
+      "final_source": "https://www.remove.bg/subprocessors",
+      "title": "Subprocessors – remove.bg"
+    }
+  ],
+  "backend": {
+    "provider": "Cloudflare Workers + Workers AI",
+    "state": "Prepared, not deployed; saved Cloudflare login expired",
+    "inference_enabled": false
   }
 }

@@ -1,12 +1,12 @@
 # PluckBG — Status
 
-Updated: 2026-11-27, America/Los_Angeles.
+Updated: 2026-11-28, America/Los_Angeles.
 
 ## Current result
 
 - Public site: https://background-studio-jv.mah-malik-0485.chatgpt.site/
 - GitHub destination: https://github.com/rankint360/PluckBG
-- Captured page routes reported by `dist/coverage.json`: **1,869 English routes**.
+- Captured page routes reported by `dist/coverage.json`: **1891 source routes, including selected linked localized URLs**.
 - Public access was verified with cookie-free HTTP requests; no ChatGPT sign-in gate was returned.
 - Latest published application source: `d863e1e47e36f0ac0ea94eea14ac1c0ba579b0c8`.
 - Latest successful Sites version: **3**, `appgprj_6b09957ba8c881918c5c20317d10c0b7~appgver_cb9ae96f33a88191817aa4eac4bf3390`.
@@ -63,16 +63,16 @@ No browser-wide or full-site test suite was run. Syntax checks are not evidence 
 
 ## Known gaps
 
-1. Translated page variants were not mirrored.
+1. The full translated sitemap remains incomplete; selected linked localized URLs were added on November 28.
 2. Remove.bg accounts, credits, payments, hosted API, AI scene generation, email/support delivery, and external native apps/integrations are not connected to equivalent hosted services here.
 3. The final worker-based AI pipeline still needs end-to-end validation in supported browsers and representative images.
 4. Some media and model assets continue to depend on external providers. The media fallback is not proof that every asset was audited.
 5. The capture report contains 12 failed asset candidates. Several are strings extracted from JavaScript templates rather than real asset URLs; the whole list has not been individually resolved.
-6. Eight source target URLs failed during capture. They are represented by explicit unavailable-page notices, not reconstructed source content.
+6. Seven source target URLs still fail after retrying all eight; RapiWha was recovered. These failures include source HTTP 404/500 responses. They are represented by explicit unavailable-page notices, not reconstructed source content.
 
 | Source target | Recorded failure |
 | --- | --- |
-| `/a/workflow-rapiwha` | DNS resolution failure |
+| `/a/workflow-rapiwha` | Recovered on November 28; source HTTP 200 |
 | `/g/smart-brush` | HTTP 500 |
 | `/help/a/help%2Fa` | HTTP 500 |
 | `/help/a/what-images-are-supported` | HTTP 500 |
@@ -83,7 +83,7 @@ No browser-wide or full-site test suite was run. Syntax checks are not evidence 
 
 ## Next work
 
-- Finish and verify the GitHub upload requested in this task.
+- Publish and verify the current repair release and refresh its GitHub records.
 - Validate a complete upload → worker inference → edit → download flow without taking the transparent-image shortcut.
 - Audit actual widgets and media, especially template actions, brushes, photo backgrounds, effects, and navigation across page families.
 - Revisit failed source URLs and translated variants if they remain in scope.
@@ -100,3 +100,24 @@ The four original Sites source commits are retained locally and recorded in the 
 ## GitHub synchronization receipt
 
 The initial complete payload is commit `c43175199c600f8a75703e440ab0e22a6a03f8fd` with byte-preserving tree `b8daa227daccfafee760e71a6a7056b2332c777c`. See `GITHUB_SYNC_RECEIPT.json` for object acknowledgements. Original Sites history remains on the local `sites-history` branch; GitHub uses its own import history. No website redeployment was performed for this documentation task.
+
+
+## November 28 repair release
+
+The request to finish every page and tool is **not complete**. This release improves source coverage and stability; it does not establish full parity.
+
+- Recovered RapiWha and 21 linked source routes, including blog categories, selected localized URLs, and legal documents.
+- Repaired malformed links and email decoding; restored the shared integration icon and account-page presentation assets. Native download links retain the official provider destination.
+- Added safe routes for account recovery, usage, and training links. These explain the independent account-free service; they are not equivalent account backends.
+- Moved both editors to bounded AI workers: one logical thread, cancellation, three-minute timeout, crash cleanup and queue recovery.
+- Worker lifecycle tests: **3 passed** with mocked Workers. Cloudflare API tests: **6 passed** with mocked model/storage contracts. Changed browser scripts passed syntax checks. These are not real model-inference results.
+- Static audit scans every HTML file for titles, local references and widget instances. Its exact current findings are in `tests/static-audit.json`; it does not execute widgets or test external resources.
+- Browser inspection reached the public homepage and its controls. Sample inference timed out; later browser automation became unresponsive. A full interactive regression and all-widget validation remain outstanding.
+- Independent Cloudflare Worker source is in `backend/cloudflare/`. The saved Cloudflare login is expired. Backend deployment and actual provider inference are blocked on account authentication. Inference remains disabled by default; paid removal requires a separate explicit setting and budget review.
+- Full translated coverage, scene-generation frontend integration, hosted background-removal validation, account/billing/email equivalents and native applications remain open.
+
+GitHub synchronization and the Sites publication for this repair release are in progress. Previous deployment receipts above remain historical until a new successful receipt is appended.
+
+Cloudflare packaging dry runs were blocked by Windows ancestor-directory access errors in the CLI bundler, including with `--no-bundle`. Unit/contract tests passed; the Cloudflare build and live deployment are not verified in this environment.
+
+Latest static audit: **1910 HTML files**, **0 missing titles**, **99 unresolved local targets**. Of those targets, 98 are in incomplete localized page sets and one is the source-failing sample image.

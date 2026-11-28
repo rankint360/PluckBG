@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-28",
+  "worker_lifecycle": {
+    "passed": 3,
+    "failed": 0,
+    "scope": "Mocked worker lifecycle, not inference"
+  },
+  "cloudflare_api": {
+    "passed": 6,
+    "failed": 0,
+    "scope": "Mocked provider and storage contracts, not deployed inference"
+  },
+  "syntax_checked": [
+    "dist/engine.js",
+    "dist/ai-worker.js",
+    "dist/replica.js",
+    "dist/studio/app.js"
+  ],
+  "unverified": [
+    "Complete revised AI inference",
+    "All widgets and responsive layouts",
+    "Cloudflare deployment/provider inference",
+    "Full translated sitemap"
+  ],
+  "source_routes": 1891,
+  "static_audit": {
+    "html_files": 1910,
+    "missing_titles": 0,
+    "unresolved_local_targets": 99,
+    "scope": "Does not execute widgets"
+  },
+  "cloudflare_packaging": "Blocked by Windows ancestor-directory access errors"
+}

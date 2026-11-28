@@ -8,7 +8,7 @@ Independent remove.bg-style website snapshot and browser-side background-removal
 - **Record Register:** [RECORD_REGISTER.md](RECORD_REGISTER.md)
 - **File inventory:** [FILE_REGISTER.json](FILE_REGISTER.json)
 
-The project reports **1,869 captured English page routes**. It is not a verified 100% recreation of remove.bg, and it is not affiliated with remove.bg or Canva. The original public presentation and editor interface are retained where captured; private-service operations are guarded or replaced with independent browser behavior.
+The project reports **1,891 captured source routes, including selected localized URLs**. It is not a verified 100% recreation of remove.bg, and it is not affiliated with remove.bg or Canva. The original public presentation and editor interface are retained where captured; private-service operations are guarded or replaced with independent browser behavior.
 
 ## Run locally
 
@@ -26,7 +26,7 @@ This is a static payload; no npm install or build is required for preview. Inter
 
 | Path | Contents |
 | --- | --- |
-| `dist/index.html` and route directories | Captured English pages |
+| `dist/index.html` and route directories | Captured source pages |
 | `dist/_reference/` | Captured presentation assets and adapted reference client bundle |
 | `dist/replica.js`, `dist/replica.css` | Independent interface adapters and disclosures |
 | `dist/engine.js` | Browser-side editor layer integration |
@@ -64,3 +64,5 @@ python tools/update_file_register.py
 ```
 
 The inventory excludes its own JSON file to avoid a self-referential hash. `.gitattributes` preserves file bytes instead of normalizing line endings. The original Sites source commit IDs are documented in the Record Register; the authenticated-connector import into GitHub has a separate commit history.
+
+The November 28 repair release and its open findings are recorded in STATUS.md. Cloudflare backend source is in [backend/cloudflare](backend/cloudflare/README.md); it is not deployed or connected to the frontend yet. Run `node --test tests/worker-jobs.test.cjs tests/cloudflare-api.test.mjs` for the mocked lifecycle/API tests, and `python tools/audit_site.py` for the static audit.

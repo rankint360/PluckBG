@@ -1,0 +1,11 @@
+{
+  "name": "pluckbg-cloudflare-api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test ../../tests/cloudflare-api.test.mjs",
+    "deploy": "wrangler deploy --no-bundle"
+  },
+  "devDependencies": { "wrangler": "4.169.0" }
+}

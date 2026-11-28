@@ -1,0 +1,183 @@
+{
+  "changed_html_files": [
+    "a/background-remover-windows-mac-linux/index.html",
+    "b/a-fresh-remove-bg-site/index.html",
+    "b/add-new-backgrounds/index.html",
+    "b/add-shadow-to-images/index.html",
+    "b/add-shadows-to-car-photos/index.html",
+    "b/ai-background-removal-for-digital-media/index.html",
+    "b/best-background-remover-app-on-android/index.html",
+    "b/best-bulk-image-background-remover/index.html",
+    "b/black-friday-e-commerce-tips-for-your-online-store/index.html",
+    "b/car-background-removal/index.html",
+    "b/cats-animals-more/index.html",
+    "b/e-commerce-background-remover/index.html",
+    "b/editor-improvements/index.html",
+    "b/free-instagram-tools-to-improve-your-content/index.html",
+    "b/green-screen-epoch/index.html",
+    "b/how-remove-bgs-api-helps-big-brands-increase-their-bottom-line/index.html",
+    "b/how-to-create-custom-engagement-wedding-cards/index.html",
+    "b/how-to-make-a-background-transparent-in-paint-and-paint-3d/index.html",
+    "b/how-to-make-background-transparent-google-slides/index.html",
+    "b/how-to-remove-background-from-picture-in-powerpoint/index.html",
+    "b/how-to-remove-background-image-in-photoshop/index.html",
+    "b/how-to-remove-image-backgrounds/index.html",
+    "b/how-to-use-remove-bg-s-desktop-app/index.html",
+    "b/introducing-designify-bulk-create-designs/index.html",
+    "b/introducing-remove-bg-for-windows-mac-linux/index.html",
+    "b/introducing-remove-bg-new-magic-brush-feature/index.html",
+    "b/introducing-remove-bg-x2/index.html",
+    "b/mastering-remove-bg-api/index.html",
+    "b/new-android-app/index.html",
+    "b/new-easter-greeting-cards/index.html",
+    "b/new-editor-design/index.html",
+    "b/product-image-cutouts-now-available/index.html",
+    "b/realistic-images-with-the-new-ai-shadow-feature/index.html",
+    "b/remove-bg-gets-a-fresh-new-look/index.html",
+    "b/remove-bg-photoshop/index.html",
+    "b/remove-logo-backgrounds/index.html",
+    "b/remove-more-backgrounds-for-less-credits/index.html",
+    "b/retouch4me-and-remove-bg/index.html",
+    "b/winter-sales-ecommerce-tips/index.html",
+    "b/zapier-integromat-integration/index.html",
+    "blog/b/best-background-remover-app-on-android/index.html",
+    "blog/b/best-bulk-image-background-remover/index.html",
+    "blog/b/how-to-remove-background-image-in-photoshop/index.html",
+    "cookies/index.html",
+    "de/b/how-to-remove-background-image-in-photoshop/index.html",
+    "dpa/index.html",
+    "es/b/how-to-use-remove-bg-s-desktop-app/index.html",
+    "es/b/realistic-images-with-the-new-ai-shadow-feature/index.html",
+    "g/marketing/index.html",
+    "giveaways/social-media-giveaway-2024/index.html",
+    "gtc/index.html",
+    "help/a/common-errors/index.html",
+    "help/a/how-to-enhance-your-background-with-the-new-magic-background-feature/index.html",
+    "help/a/how-to-install-remove-bg-for-windows-mac-linux/index.html",
+    "help/a/how-to-use-magic-brush/index.html",
+    "help/a/troubleshooting-installation-issues/index.html",
+    "help/a/where-are-my-credits/index.html",
+    "help/a/which-photos-work-best-for-high-quality-background-removal/index.html",
+    "help/a/why-was-i-billed/index.html",
+    "i/desktop-app/index.html",
+    "imprint/index.html",
+    "press/index.html",
+    "privacy/index.html",
+    "tos/index.html",
+    "windows-mac-linux/help/index.html",
+    "windows-mac-linux/index.html"
+  ],
+  "assets": [
+    {
+      "path": "/images/tools/generic_integration_icon.svg",
+      "source": "https://www.remove.bg/images/tools/generic_integration_icon.svg",
+      "bytes": 1032,
+      "result": "recovered"
+    },
+    {
+      "path": "/images/samples/combined/s5.jpg",
+      "result": "unresolved",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "path": "/assets/favicon/favicon-764ea254b822a4dc06cc3872aada4fbc47822a77134389572ef7ac645d06e291.ico",
+      "source": "https://accounts.kaleido.ai/assets/favicon/favicon-764ea254b822a4dc06cc3872aada4fbc47822a77134389572ef7ac645d06e291.ico",
+      "bytes": 5430,
+      "result": "recovered"
+    },
+    {
+      "path": "/assets/favicon/favicon-32x32-e720ebfd8f52c3f1d7368f251bee6a255d6fb7a28dd781f55a8a3aeeec0374f3.png",
+      "source": "https://accounts.kaleido.ai/assets/favicon/favicon-32x32-e720ebfd8f52c3f1d7368f251bee6a255d6fb7a28dd781f55a8a3aeeec0374f3.png",
+      "bytes": 810,
+      "result": "recovered"
+    },
+    {
+      "path": "/assets/favicon/favicon-16x16-68b0adb5d6c1d9f10a8c6a3689f7b918a46e289df768668c3d24693c2192d220.png",
+      "source": "https://accounts.kaleido.ai/assets/favicon/favicon-16x16-68b0adb5d6c1d9f10a8c6a3689f7b918a46e289df768668c3d24693c2192d220.png",
+      "bytes": 453,
+      "result": "recovered"
+    },
+    {
+      "path": "/assets/application-4a78bcd168884b333d0e79e3fb0bd094485c06acba63b5a644619f1de93db788.css",
+      "source": "https://accounts.kaleido.ai/assets/application-4a78bcd168884b333d0e79e3fb0bd094485c06acba63b5a644619f1de93db788.css",
+      "bytes": 235569,
+      "result": "recovered"
+    },
+    {
+      "path": "/packs/css/fonts-4088dac1.css",
+      "source": "https://accounts.kaleido.ai/packs/css/fonts-4088dac1.css",
+      "bytes": 83797,
+      "result": "recovered"
+    },
+    {
+      "path": "/packs/css/application-006e63cf.css",
+      "source": "https://accounts.kaleido.ai/packs/css/application-006e63cf.css",
+      "bytes": 3207,
+      "result": "recovered"
+    },
+    {
+      "path": "/assets/logo-kaleido-ce2f060df70edf31cb095b7e81375b7f6e3392796b7e2b296eb572b10a780398.png",
+      "source": "https://accounts.kaleido.ai/assets/logo-kaleido-ce2f060df70edf31cb095b7e81375b7f6e3392796b7e2b296eb572b10a780398.png",
+      "bytes": 12700,
+      "result": "recovered"
+    },
+    {
+      "path": "/assets/logo-kaleido-small-eac541164956a91b30573ad25f579631e904e16e57380ffefd11fc6a2420779f.svg",
+      "source": "https://accounts.kaleido.ai/assets/logo-kaleido-small-eac541164956a91b30573ad25f579631e904e16e57380ffefd11fc6a2420779f.svg",
+      "bytes": 476,
+      "result": "recovered"
+    },
+    {
+      "path": "/assets/login_google-2cb4e02cffa10e473b6e3549e711d537a2311783b8ddf497d3f2616a2784d41f.svg",
+      "source": "https://accounts.kaleido.ai/assets/login_google-2cb4e02cffa10e473b6e3549e711d537a2311783b8ddf497d3f2616a2784d41f.svg",
+      "bytes": 717,
+      "result": "recovered"
+    },
+    {
+      "path": "/images/tools/generic_integration_icon.svg",
+      "result": "already present"
+    },
+    {
+      "path": "/images/samples/combined/s5.jpg",
+      "result": "unresolved",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "path": "/assets/favicon/favicon-764ea254b822a4dc06cc3872aada4fbc47822a77134389572ef7ac645d06e291.ico",
+      "result": "already present"
+    },
+    {
+      "path": "/assets/favicon/favicon-32x32-e720ebfd8f52c3f1d7368f251bee6a255d6fb7a28dd781f55a8a3aeeec0374f3.png",
+      "result": "already present"
+    },
+    {
+      "path": "/assets/favicon/favicon-16x16-68b0adb5d6c1d9f10a8c6a3689f7b918a46e289df768668c3d24693c2192d220.png",
+      "result": "already present"
+    },
+    {
+      "path": "/assets/application-4a78bcd168884b333d0e79e3fb0bd094485c06acba63b5a644619f1de93db788.css",
+      "result": "already present"
+    },
+    {
+      "path": "/packs/css/fonts-4088dac1.css",
+      "result": "already present"
+    },
+    {
+      "path": "/packs/css/application-006e63cf.css",
+      "result": "already present"
+    },
+    {
+      "path": "/assets/logo-kaleido-ce2f060df70edf31cb095b7e81375b7f6e3392796b7e2b296eb572b10a780398.png",
+      "result": "already present"
+    },
+    {
+      "path": "/assets/logo-kaleido-small-eac541164956a91b30573ad25f579631e904e16e57380ffefd11fc6a2420779f.svg",
+      "result": "already present"
+    },
+    {
+      "path": "/assets/login_google-2cb4e02cffa10e473b6e3549e711d537a2311783b8ddf497d3f2616a2784d41f.svg",
+      "result": "already present"
+    }
+  ],
+  "scope": "Malformed link and email decoding repairs; CSS resource URLs retain their source origin."
+}

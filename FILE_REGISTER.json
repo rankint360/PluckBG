@@ -4,8 +4,8 @@
   "scope": "All tracked and non-ignored new project files, excluding FILE_REGISTER.json itself",
   "self_exclusion_reason": "Avoid a self-referential content hash",
   "byte_preservation": ".gitattributes disables line-ending conversion",
-  "file_count": 1991,
-  "total_bytes": 192012462,
+  "file_count": 2042,
+  "total_bytes": 193803400,
   "files": [
     {
       "path": ".gitattributes",
@@ -49,25 +49,65 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 4093,
-      "sha256": "5b57a46670855d8ab63c939831547c04bf7583bd300f6ad14b638b7463dc0464",
-      "git_blob_sha1": "7610991c149740784831172b98765bb1432a8635",
+      "size_bytes": 4573,
+      "sha256": "cdd510fc33505cf2cbfa636a8ae70d3cc023aab710738c1a1de3a68becd488c5",
+      "git_blob_sha1": "5c2ea57663f26bf181adcb33ee871edef8239094",
       "encoding": "utf-8",
       "category": "project-support"
     },
     {
       "path": "RECORD_REGISTER.md",
-      "size_bytes": 20668,
-      "sha256": "c6848be2ca6e95b906950feee4d3981291ca975a5d0b12aebb0e687b0333db60",
-      "git_blob_sha1": "78445b908b62b9339f07ae9d5cb7a8c686cfde47",
+      "size_bytes": 25742,
+      "sha256": "5d8a5db657cb6d2607d5820450a8c4c00da8b1ac6fa8207508268cfa9f3fee0b",
+      "git_blob_sha1": "fd8eb1299f1fb96d38b4cacd0d72677a62c0f44e",
       "encoding": "utf-8",
       "category": "project-support"
     },
     {
       "path": "STATUS.md",
-      "size_bytes": 7894,
-      "sha256": "4c694d1865cfbad420251431600f0b814a9f8194c4fa876a4b7550eb3c606abd",
-      "git_blob_sha1": "13c61c91be427dc1f0049e85b5f344f02d863c06",
+      "size_bytes": 10794,
+      "sha256": "3ba2f26194b4739acd75e8dd3111ac03439f7cc6274db4e66adcb2950e395945",
+      "git_blob_sha1": "761c103f1eadeb606542455886af81217a10fb65",
+      "encoding": "utf-8",
+      "category": "project-support"
+    },
+    {
+      "path": "backend/cloudflare/.gitignore",
+      "size_bytes": 59,
+      "sha256": "fd5f1db8c53e2d5f825e547196a2181a6c9e1c78d5cd404c02175976ba6026b2",
+      "git_blob_sha1": "8213f9918a712caeb097af0ae26a09e0b1d33d2a",
+      "encoding": "utf-8",
+      "category": "project-support"
+    },
+    {
+      "path": "backend/cloudflare/README.md",
+      "size_bytes": 2359,
+      "sha256": "81e208f68487655a1464c5aa0420a6232e80f70d51e22ec33b7994e6e509a670",
+      "git_blob_sha1": "a19d68265c823016c2e9d33e49fc11e658c5fbc9",
+      "encoding": "utf-8",
+      "category": "project-support"
+    },
+    {
+      "path": "backend/cloudflare/package.json",
+      "size_bytes": 275,
+      "sha256": "e724cec219b2629cc80699e979f3bfe69619948ad41a6ab7763b03d9cd8186c0",
+      "git_blob_sha1": "39685389a3821291d0bd43aa2ad82ba421523dfa",
+      "encoding": "utf-8",
+      "category": "project-support"
+    },
+    {
+      "path": "backend/cloudflare/src/index.mjs",
+      "size_bytes": 5743,
+      "sha256": "5345cfb063e4eeef42e68f6c3444a15d900c080db523ba5ef26c2ae264a3e7ce",
+      "git_blob_sha1": "cd05f5c4c6e312502d8a77e6e0f2ce874cf62965",
+      "encoding": "utf-8",
+      "category": "project-support"
+    },
+    {
+      "path": "backend/cloudflare/wrangler.jsonc",
+      "size_bytes": 609,
+      "sha256": "b8378431f72fc30e40c76a62859299c48b6d86e75f7974d0192ccb031e829ce5",
+      "git_blob_sha1": "dd982bbd5c5a907f137fbd749d6eccf2c9a80d09",
       "encoding": "utf-8",
       "category": "project-support"
     },
@@ -745,9 +785,9 @@
     },
     {
       "path": "dist/a/background-remover-windows-mac-linux/index.html",
-      "size_bytes": 93735,
-      "sha256": "b20d553c42754d6869611d0e0dbcc7f467e65b9557fe57918a2c4818869a8dda",
-      "git_blob_sha1": "fac30f14527d446017045bf010faee78c1236a75",
+      "size_bytes": 93777,
+      "sha256": "e36078d0250823173d68570a46922bb403a8470a1194b8f97822bb7f232e5032",
+      "git_blob_sha1": "4bfa9c0e0c6a27e160b168f42c08a9f4da200105",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -8833,9 +8873,9 @@
     },
     {
       "path": "dist/a/workflow-rapiwha/index.html",
-      "size_bytes": 563,
-      "sha256": "e54efd43f5ad1205ebed661b9c4d19465f7b2e878cbd62f84325d1b3a6dd5730",
-      "git_blob_sha1": "7d4a3c3c9d4574f5b72551f628c82a0ab3ef8daf",
+      "size_bytes": 83358,
+      "sha256": "e681d1070c5735cca990aceebfd109564f4477f7e2d9d8db660243f0971ba435",
+      "git_blob_sha1": "5f996e977e2218a8da36a962de4ea0b6f6ba65a9",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -12521,9 +12561,9 @@
     },
     {
       "path": "dist/ai-worker.js",
-      "size_bytes": 462,
-      "sha256": "58c59092f8c0d6b462937dcda30738b48415224e98064bffc9ba692a21530c5b",
-      "git_blob_sha1": "9544db5ffe4dceb57a9fc36de097222bb86fd43e",
+      "size_bytes": 780,
+      "sha256": "b67002c790e4e72eac20779ef64810102f486dc9f693ed99a6f2265559d6ad35",
+      "git_blob_sha1": "b799a3e46ff86aedc41fb149d49128c1ff583796",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -12552,6 +12592,62 @@
       "category": "website"
     },
     {
+      "path": "dist/assets/application-4a78bcd168884b333d0e79e3fb0bd094485c06acba63b5a644619f1de93db788.css",
+      "size_bytes": 235574,
+      "sha256": "e929a8b8d1ddf19558793a7744983fbbeb17bdeba4581b785f92f34494c6f295",
+      "git_blob_sha1": "ec1e5c9cb9ad4415dfc2c326079e2a3f2b82577e",
+      "encoding": "utf-8",
+      "category": "website"
+    },
+    {
+      "path": "dist/assets/favicon/favicon-16x16-68b0adb5d6c1d9f10a8c6a3689f7b918a46e289df768668c3d24693c2192d220.png",
+      "size_bytes": 453,
+      "sha256": "b95d8e7a79e16f0916b673f5504e9e90781cdc78e4b5a3fa3e82e148f007967f",
+      "git_blob_sha1": "b3151ebc30642915138c318aab1e1a98bc822090",
+      "encoding": "binary",
+      "category": "website"
+    },
+    {
+      "path": "dist/assets/favicon/favicon-32x32-e720ebfd8f52c3f1d7368f251bee6a255d6fb7a28dd781f55a8a3aeeec0374f3.png",
+      "size_bytes": 810,
+      "sha256": "c70d7f8ff971a88d42aa030882ae581f496369925981a49d669724d8c9dd76e2",
+      "git_blob_sha1": "fda2f76b986587129287080f1336e163a0f1bc8f",
+      "encoding": "binary",
+      "category": "website"
+    },
+    {
+      "path": "dist/assets/favicon/favicon-764ea254b822a4dc06cc3872aada4fbc47822a77134389572ef7ac645d06e291.ico",
+      "size_bytes": 5430,
+      "sha256": "7f3864ff42725a7c57f94551d5c4d3fa6ec527773eea3f6d1479130110430301",
+      "git_blob_sha1": "07d7caa0d554554b51d064bd5dea1640094dc76e",
+      "encoding": "binary",
+      "category": "website"
+    },
+    {
+      "path": "dist/assets/login_google-2cb4e02cffa10e473b6e3549e711d537a2311783b8ddf497d3f2616a2784d41f.svg",
+      "size_bytes": 717,
+      "sha256": "028420932ffacaba8eb765460eb5e55ed099d361689234574132bab764c94f48",
+      "git_blob_sha1": "6051bd3ad298a87c4e5166e6fb2e7363605982c8",
+      "encoding": "utf-8",
+      "category": "website"
+    },
+    {
+      "path": "dist/assets/logo-kaleido-ce2f060df70edf31cb095b7e81375b7f6e3392796b7e2b296eb572b10a780398.png",
+      "size_bytes": 12700,
+      "sha256": "408ae9998bf3cae04d97284ed5345d6c32a409d5c12e16f3624a5f6eb3578c69",
+      "git_blob_sha1": "86c3eb0c05b58514d95eec0df154095b93a6b461",
+      "encoding": "binary",
+      "category": "website"
+    },
+    {
+      "path": "dist/assets/logo-kaleido-small-eac541164956a91b30573ad25f579631e904e16e57380ffefd11fc6a2420779f.svg",
+      "size_bytes": 476,
+      "sha256": "863a35dddee2b622a26ebba16ad31b616b95b73353d7f8a0dc1b683d37669257",
+      "git_blob_sha1": "a0c645d4f2b26ef6764615e441a1d180253db23b",
+      "encoding": "utf-8",
+      "category": "website"
+    },
+    {
       "path": "dist/b/4k-ultra-hd-support/index.html",
       "size_bytes": 66231,
       "sha256": "08649b4a60ba94efecb173bb86e7ad4ad66e8c5990838f18ea060f33f326a866",
@@ -12569,41 +12665,41 @@
     },
     {
       "path": "dist/b/a-fresh-remove-bg-site/index.html",
-      "size_bytes": 42312,
-      "sha256": "d0c16007ad51675eb78d4f7619c03e4ad21df561b4f87bbe8e6f1150a035df32",
-      "git_blob_sha1": "847f8aecbd9b50f416d4c515fc27b3d0f5d6a8ae",
+      "size_bytes": 42275,
+      "sha256": "0580bf2598543396d37fb5af1159eeefb6ec826e3daaf8df0e810bfc951e4de9",
+      "git_blob_sha1": "be6c338b05d1c39aaeaa9d1552c3736760c3fe4f",
       "encoding": "utf-8",
       "category": "website"
     },
     {
       "path": "dist/b/add-new-backgrounds/index.html",
-      "size_bytes": 65745,
-      "sha256": "56a192ca8c7202be9fd87ecfa4e275efdea2a961b1dd98d60303c8031fc43216",
-      "git_blob_sha1": "15dfd7ec7c5daff6b2353cb107da7d0abb08c48a",
+      "size_bytes": 65678,
+      "sha256": "60d664d9791170f6083a7cb753e79e5367e6715635136811a9fe13dd353480bf",
+      "git_blob_sha1": "c6f66e7824b346a47d9e3f3afa0df24dc79762af",
       "encoding": "utf-8",
       "category": "website"
     },
     {
       "path": "dist/b/add-shadow-to-images/index.html",
-      "size_bytes": 70988,
-      "sha256": "cc3ab3135f6794ff6ee4030a2ccd6a9d380c916bae8f2b9ec2cd39acabc15c1b",
-      "git_blob_sha1": "ddd4a946663eb31aa4673f2228cf64444b831bf6",
+      "size_bytes": 70576,
+      "sha256": "3e47d43915d24b624a6816bb2b79462486289abae62c9b2f5afbf351210076de",
+      "git_blob_sha1": "e3086668d98734bf380cc737c925487f1ab8b961",
       "encoding": "utf-8",
       "category": "website"
     },
     {
       "path": "dist/b/add-shadows-to-car-photos/index.html",
-      "size_bytes": 52158,
-      "sha256": "acb3645e420eb1468da8ec3dae9dbb1e145790a4af660c5d220358c318ae6d98",
-      "git_blob_sha1": "1351fa03159f61a0d4e8a2edc2708940be50e273",
+      "size_bytes": 52142,
+      "sha256": "781afd87283a93457183f54ff0de116afdf25db4dfccd242e0b1a2327316c15d",
+      "git_blob_sha1": "3f85c834e4541afc045f8305cbe577f6a2e67c0c",
       "encoding": "utf-8",
       "category": "website"
     },
     {
       "path": "dist/b/ai-background-removal-for-digital-media/index.html",
-      "size_bytes": 60837,
-      "sha256": "fd15e7475eb33a3c47a79c0d3e5ee4bfd774d107112fb7eb2c81799d25badfa5",
-      "git_blob_sha1": "5027d52d00ebff3c250c9129ed10de3bd197bef4",
+      "size_bytes": 60734,
+      "sha256": "15a9cc97fc7a42c89b39244d32524f81e7d14cd819263c968358262b67bb4ebf",
+      "git_blob_sha1": "496a756aea728e0ba592e7673275e2101caf231e",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -12649,9 +12745,9 @@
     },
     {
       "path": "dist/b/best-background-remover-app-on-android/index.html",
-      "size_bytes": 71844,
-      "sha256": "7c534a2c6537644c35b7c01e7c165f893f0ec8387506362e0c8e77a10111612e",
-      "git_blob_sha1": "a0fac9f45c2f2136860594d2cb9b8d6b2e14352c",
+      "size_bytes": 71744,
+      "sha256": "eb48e15dcceb1b2e8a0bc6b5238808410189a28b08d95d3f3c3da21a913b421e",
+      "git_blob_sha1": "8011ac354220fd72468c6e175a839aacca371e88",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -12665,9 +12761,9 @@
     },
     {
       "path": "dist/b/best-bulk-image-background-remover/index.html",
-      "size_bytes": 88953,
-      "sha256": "c79d2cbc35f81de08e36b0ebb45d319e1114ee34b2ccac3d4619cc0b1f0895e9",
-      "git_blob_sha1": "9ff476a81dc5c5743b2146892afb82af903c30ac",
+      "size_bytes": 88850,
+      "sha256": "72ec5bedef4c0057d27a12d1b7a73bc3f4c16300b6e993df389236acfe4a18e1",
+      "git_blob_sha1": "8d3c7dada3fddce87ee12f84268f413f9795b07c",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -12705,9 +12801,9 @@
     },
     {
       "path": "dist/b/black-friday-e-commerce-tips-for-your-online-store/index.html",
-      "size_bytes": 61068,
-      "sha256": "6ebd775519eb51c41c9a01f39c5fd0a66f1dee300fcb9be1c1d74380f35cb08c",
-      "git_blob_sha1": "251e45066fab0a4b3ed00a0f677170cb17af6d6e",
+      "size_bytes": 61089,
+      "sha256": "8b6494b2369b9f858d449d059bb4f22c75728f4519053adcbdcce3b96971a457",
+      "git_blob_sha1": "296c0d8e30a4101b9825eeb447317dacf70425ad",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -12753,9 +12849,9 @@
     },
     {
       "path": "dist/b/car-background-removal/index.html",
-      "size_bytes": 47548,
-      "sha256": "338e0dfe60267e469c3295e3eb172b9e304c6567154393b0fd5773906cb730ae",
-      "git_blob_sha1": "125538e730bd7776c820421c05361ab6dd78ac17",
+      "size_bytes": 47511,
+      "sha256": "bfd679e6ee39f3626e14533897dfdd3da472080aafd48e544e415c11dc123c9c",
+      "git_blob_sha1": "4cba3aa0f6afc157377bfcaba0016e3df0cce73f",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -12777,9 +12873,9 @@
     },
     {
       "path": "dist/b/cats-animals-more/index.html",
-      "size_bytes": 48057,
-      "sha256": "c09b6443b8741644c63a9bf8f0ad9a63991c55372663cebb951aaafde934aaf8",
-      "git_blob_sha1": "9640241c75287ea7ff8a24b0039db80eaf6f6390",
+      "size_bytes": 48020,
+      "sha256": "707044341514fb3be359ef36706f6c726281f43f22452a557222741b036f6c2b",
+      "git_blob_sha1": "138f69f088794edd387a0eacfe5704afb67c14c8",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -12833,9 +12929,9 @@
     },
     {
       "path": "dist/b/e-commerce-background-remover/index.html",
-      "size_bytes": 63317,
-      "sha256": "f80e1df92da69bad15539244bdbc3d523f173a9bb7972d541544fca5406e2a23",
-      "git_blob_sha1": "be6e37e175215fc9b5c8c612c6e107bc5a38f0b5",
+      "size_bytes": 63338,
+      "sha256": "5049b7dddbcb0871807dbb95f7d4fac236261de70d73052a10543355f3edbae5",
+      "git_blob_sha1": "1df9cd61666b18f8ebc0f12ba65be949f923b6b0",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -12857,9 +12953,9 @@
     },
     {
       "path": "dist/b/editor-improvements/index.html",
-      "size_bytes": 66151,
-      "sha256": "b6b0f6b054fe3d81f9de13e025d86c937af10c2152ef28a8b416c6a91ec845b4",
-      "git_blob_sha1": "924001505b66d2a7d31c9b1d5741b3272995c497",
+      "size_bytes": 65805,
+      "sha256": "511585edbb7013444b99709af8e364f61c345990412b11b01a01beaa3345c313",
+      "git_blob_sha1": "2b78646f2dbda5db5c12570e787c189d32399632",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -12889,9 +12985,9 @@
     },
     {
       "path": "dist/b/free-instagram-tools-to-improve-your-content/index.html",
-      "size_bytes": 54039,
-      "sha256": "7a5fd27e4252ccdcee8715fb853e4ee32f0c9e906ac10001bb4b6d5b7a782220",
-      "git_blob_sha1": "03e2b39067ae25b4dba58b2f7e52c0359e6d2164",
+      "size_bytes": 54002,
+      "sha256": "48e3125568c28ec6b898e3dbabfad576b533410be64da9804aaebbf5fd8aa479",
+      "git_blob_sha1": "80dab484eb1c019f07810de4860e73a520917624",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -12905,9 +13001,9 @@
     },
     {
       "path": "dist/b/green-screen-epoch/index.html",
-      "size_bytes": 67232,
-      "sha256": "f61dae6c91c8f0b555723d9258ca50879a68af8a0dfe9ffa1436c2f516d11c61",
-      "git_blob_sha1": "27f02b6a363bb39fc22905fe6fb01d41b581db74",
+      "size_bytes": 67195,
+      "sha256": "7a8f87bc3e983f8a8a4c257220ae12ec81ac053722e69fe77f5a794297be2651",
+      "git_blob_sha1": "a432222dec1eb1262fb22b66bd2235b325efed43",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -12929,9 +13025,9 @@
     },
     {
       "path": "dist/b/how-remove-bgs-api-helps-big-brands-increase-their-bottom-line/index.html",
-      "size_bytes": 77335,
-      "sha256": "a521774abf7276793d0c2b59e75b9b6977cae3aaf78f19d920b2caa20e5043e3",
-      "git_blob_sha1": "1cb208f479825b8d5af2279ef4ef52667389f339",
+      "size_bytes": 77129,
+      "sha256": "20cfaa912a50c931e1fc601fcd2208fe3802e9c9dc029cfd9fc315cb0822d3b4",
+      "git_blob_sha1": "090928f01751173d924b571239ac1152d61b22a9",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -13057,9 +13153,9 @@
     },
     {
       "path": "dist/b/how-to-create-custom-engagement-wedding-cards/index.html",
-      "size_bytes": 67824,
-      "sha256": "3d359798ac7b0b7c9b2e0b99252dbd5fe3a6ea5e62df02ea8a21c246dadffa24",
-      "git_blob_sha1": "5e5a75c787268f1e036acbe4db9eef320e788b8d",
+      "size_bytes": 67837,
+      "sha256": "2d8ff737d50d304362a02c022de9e72d288adcd1a88c739c7e0d08aaedd286de",
+      "git_blob_sha1": "088cccc9ea046017076ce4d095982b426743f6e7",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -13105,17 +13201,17 @@
     },
     {
       "path": "dist/b/how-to-make-a-background-transparent-in-paint-and-paint-3d/index.html",
-      "size_bytes": 70090,
-      "sha256": "a09b9d8eb652e50b64a3825a087ee4206b884dc084d3e45d99771ad556c5f5e1",
-      "git_blob_sha1": "226c4aaa68124166ee1a08c732b0330714ff68ec",
+      "size_bytes": 69787,
+      "sha256": "49bc0ee3ff847c1a95359e5b77180abeec7fb39edf3b4f4f39fed9e0aace06c2",
+      "git_blob_sha1": "bf30cee10041802dc588ec50b926cd6661b15a86",
       "encoding": "utf-8",
       "category": "website"
     },
     {
       "path": "dist/b/how-to-make-background-transparent-google-slides/index.html",
-      "size_bytes": 69718,
-      "sha256": "287eaa032aff1f683cd2621c9f47d26bbef40259a70185e8b5b250314ed0e415",
-      "git_blob_sha1": "f7a9b3a7912d802f98b327d73cafc47a07d03d7e",
+      "size_bytes": 69688,
+      "sha256": "fb7bf01390b770068077cabc8248696ba37c7e0fe478163952b2f34dd3ac6355",
+      "git_blob_sha1": "a047c54792c3d45e7a8cbf8c8bd13ea3e31060a2",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -13185,9 +13281,9 @@
     },
     {
       "path": "dist/b/how-to-remove-background-from-picture-in-powerpoint/index.html",
-      "size_bytes": 77543,
-      "sha256": "582050be4ea3bdb4a73a14f18bfc331cc45fccc648cea8d0c6e7c9f9d989938a",
-      "git_blob_sha1": "a719466edc08ae1a466acef32ee03a2e8b970515",
+      "size_bytes": 77440,
+      "sha256": "8c7cd931f3387256d34287e925549650658174715da0666e70d27652ec61cb01",
+      "git_blob_sha1": "09e250a5c869ed40e1f49d055fe00452020fbb77",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -13201,9 +13297,9 @@
     },
     {
       "path": "dist/b/how-to-remove-background-image-in-photoshop/index.html",
-      "size_bytes": 76339,
-      "sha256": "eab90d8748edee0ceed8be566a599a065c4db35f02ed65ff9a39f651c75cad30",
-      "git_blob_sha1": "e8c2774fc465dfcc192c4c11bab10f2f7320c8ba",
+      "size_bytes": 76139,
+      "sha256": "66dbfb899b495f74c02506ad22b35c5935413e4b930d24b97f2f6d4d1e2b127f",
+      "git_blob_sha1": "e746b7067b7223a0bb7afd660a44a9cc567142e4",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -13217,9 +13313,9 @@
     },
     {
       "path": "dist/b/how-to-remove-image-backgrounds/index.html",
-      "size_bytes": 61984,
-      "sha256": "bec1982115ab300441541c4f563d1b852e83d35048df590ebbd0c472e2edd6ce",
-      "git_blob_sha1": "b828bfd27f816d8088fdce61eca75418d53cca1b",
+      "size_bytes": 61778,
+      "sha256": "db69eace8f5b2648e03bdf37eb026c274f47c7ec27930fe04b7b0a5f924689cf",
+      "git_blob_sha1": "2b71c7da348dcdbbbfcfac6e09d666bbd44814d7",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -13337,9 +13433,9 @@
     },
     {
       "path": "dist/b/how-to-use-remove-bg-s-desktop-app/index.html",
-      "size_bytes": 63077,
-      "sha256": "50c9071d9531513eeb7ba04aaeb19c0557688a5194474a788539bf400360c4ef",
-      "git_blob_sha1": "b2535b8c25839626897344dde511ddac44626d92",
+      "size_bytes": 63098,
+      "sha256": "1eadc656d56bc70391b1b0066787539f5f887658230bca1f701b3fb9e64ed48f",
+      "git_blob_sha1": "d472d0a07104e9446c0a6538716c01f555ab27c1",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -13361,9 +13457,9 @@
     },
     {
       "path": "dist/b/introducing-designify-bulk-create-designs/index.html",
-      "size_bytes": 51225,
-      "sha256": "c8b23fd42f1809098933ad3e1667b6c7de8bee63dac4e5297df8d7a275294bc5",
-      "git_blob_sha1": "19c3dfc32180e7c48db4dee51ed2b833e67962d5",
+      "size_bytes": 51137,
+      "sha256": "f161d74bb2e56bd18b274e22d6df01509e03c464636d389a660317d7c69d52cb",
+      "git_blob_sha1": "8f3a76d91acda49eb7758f62835798f1c1c832fa",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -13393,25 +13489,25 @@
     },
     {
       "path": "dist/b/introducing-remove-bg-for-windows-mac-linux/index.html",
-      "size_bytes": 41905,
-      "sha256": "242ccd26cbe735301aeed35d9af3d7a96da4752148f800635c0c89c924238aa6",
-      "git_blob_sha1": "01b60367bc8c749a9e360d4fa8d1ecaaf020a7f3",
+      "size_bytes": 41994,
+      "sha256": "b94a9b7f9f488c98be158a0e107c64b6f176ff6e6d92599d615ed1be3b7b3129",
+      "git_blob_sha1": "00ba0e553480fda2b9fd919aa6a4a87128e97b5e",
       "encoding": "utf-8",
       "category": "website"
     },
     {
       "path": "dist/b/introducing-remove-bg-new-magic-brush-feature/index.html",
-      "size_bytes": 55218,
-      "sha256": "deb51d0f1fb5a8ee15ac06cb91f937eef3d872245c3e0b90853f6869b86dad35",
-      "git_blob_sha1": "53441dce1453d49578ff6560b82a5f314f237c60",
+      "size_bytes": 55012,
+      "sha256": "73680c842b8a7a83329686294d99090c789e122bf5f6ee3b0476612a2a4c68fa",
+      "git_blob_sha1": "d8bd54fe7dceae506e8f0fcc2c59438e84303515",
       "encoding": "utf-8",
       "category": "website"
     },
     {
       "path": "dist/b/introducing-remove-bg-x2/index.html",
-      "size_bytes": 66360,
-      "sha256": "901b901ba6379ac751c93aab04d692416d2a2400ff6603ba67b404a7742e98cf",
-      "git_blob_sha1": "6e64111d4dcb21008402a6288f324641f31d3286",
+      "size_bytes": 66323,
+      "sha256": "8729bfe5ed476a861f58e4d7186bdd0753b13b37d8eb4e8124b162f7c1adefeb",
+      "git_blob_sha1": "4cac22b17f2f430bd29b105174bbaf5c108d62f6",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -13441,9 +13537,9 @@
     },
     {
       "path": "dist/b/mastering-remove-bg-api/index.html",
-      "size_bytes": 65768,
-      "sha256": "d51845d9f36b566ebf3eff25a350b7b92c09b4b94d1c5cb334d25c11277118ae",
-      "git_blob_sha1": "0fe28c4a9db7ec9af096eb0043973157c018e038",
+      "size_bytes": 65665,
+      "sha256": "c77154a1d6a7cf8d56c622664195b901bc5a55fbcebf7ace092753e99a97cd3b",
+      "git_blob_sha1": "bd7b82e1d16f1539ff8fd707d0835b4fe629412e",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -13457,9 +13553,9 @@
     },
     {
       "path": "dist/b/new-android-app/index.html",
-      "size_bytes": 44482,
-      "sha256": "26fad1c13a1816dc31eca56214ed3d9019198083ac27b7bdca325e47b25d96ed",
-      "git_blob_sha1": "1a1b0c2ad817c09c154591bf2a9a6d2b8801e3df",
+      "size_bytes": 44338,
+      "sha256": "0e991c1559687fefe5f2898229e33656c5a31af85b1e57fe9861b80152214fc6",
+      "git_blob_sha1": "a19c6ffd8e6c3a25956879cfd0417f780eedc2d7",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -13473,17 +13569,17 @@
     },
     {
       "path": "dist/b/new-easter-greeting-cards/index.html",
-      "size_bytes": 39784,
-      "sha256": "452952de79f93a719fecb407497647ee4ed754e47280becc0afdecde553c02e8",
-      "git_blob_sha1": "75c06944866f4e6915293c8deb55882e1af3824c",
+      "size_bytes": 39747,
+      "sha256": "7fb64a7a237b527d9981504af8c15cba838ed432a88f2bec5a93ff6409efba78",
+      "git_blob_sha1": "616d1fec73a18ebc3ceed832fee2d0210c8e8bc3",
       "encoding": "utf-8",
       "category": "website"
     },
     {
       "path": "dist/b/new-editor-design/index.html",
-      "size_bytes": 44552,
-      "sha256": "0de5097435a070da90fbd72ac927824cfbbcae26b495a7beaeda47ead3f7cba5",
-      "git_blob_sha1": "54306fbfbe770d07096e2493637bebbd9fa20d34",
+      "size_bytes": 44515,
+      "sha256": "0c09d00b75e249d04de895ca4a9638348df3048856835847ba1c6e64b287313b",
+      "git_blob_sha1": "cb4e412fde6b75a4ce205ab8896b9a01c11079a8",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -13577,9 +13673,9 @@
     },
     {
       "path": "dist/b/product-image-cutouts-now-available/index.html",
-      "size_bytes": 43160,
-      "sha256": "bf48e8e4e4ade163d7c32f8ce21b83dc9eb8a673c0fcd778eb20e72f5d13adf1",
-      "git_blob_sha1": "c1620086c47002eb571af88570248d7607864cb5",
+      "size_bytes": 43106,
+      "sha256": "12e82a57b1e0b6bc6a95ce828e29749781c93752639e5212db5863647e1abdd1",
+      "git_blob_sha1": "2ab2c93ee001aa1a5b7450634eee48c633d833cc",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -13593,17 +13689,17 @@
     },
     {
       "path": "dist/b/realistic-images-with-the-new-ai-shadow-feature/index.html",
-      "size_bytes": 67376,
-      "sha256": "8a9ff8de611d56bc51558ec097f23e1a25ea43d83c0e820c19a16de2bc8fde76",
-      "git_blob_sha1": "66f2ccd03b8071f7bfa4c8b919c084c083d50b13",
+      "size_bytes": 67273,
+      "sha256": "b3a14aca8dd0ff87c205dc1997f4b03ff7235c44e8a90ac97c213c9e919b4b9e",
+      "git_blob_sha1": "342fbbb066e6dbef71f1eda0da1823ba338e246d",
       "encoding": "utf-8",
       "category": "website"
     },
     {
       "path": "dist/b/remove-bg-gets-a-fresh-new-look/index.html",
-      "size_bytes": 56196,
-      "sha256": "376e1bbd3164eef49a3b74bb8df664dc2fe59b5d0a5b8701fc1728a519e4540b",
-      "git_blob_sha1": "bcc8ee9db6c060eeea74730498f77314554824b3",
+      "size_bytes": 55887,
+      "sha256": "34022ead31d6644fe72aa0999248b829eeeb7cb87921c5456390c78ba611ef91",
+      "git_blob_sha1": "46233f29a6d8a37e36875097f66138da4bf05f0f",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -13617,9 +13713,9 @@
     },
     {
       "path": "dist/b/remove-bg-photoshop/index.html",
-      "size_bytes": 40733,
-      "sha256": "cfa796d179a3489e11550966adbedf1f905b2a75bf75fbad5729de63f104ac4e",
-      "git_blob_sha1": "d1350cefddad48e26bd75f1f76112c1960450c9f",
+      "size_bytes": 40696,
+      "sha256": "f5dd5fb072d44f1c6e731e07d6d03af80f92c13201c833dff414ac648f9f5920",
+      "git_blob_sha1": "856e80d692dbe3d9b5a93990d9721a2c94ec04ea",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -13633,17 +13729,17 @@
     },
     {
       "path": "dist/b/remove-logo-backgrounds/index.html",
-      "size_bytes": 66678,
-      "sha256": "2c84e158861df4eafd0753b569043402837a07674b019ace7aca4aa141fb353d",
-      "git_blob_sha1": "201decb825cc23250efb117f1c31b15e93afb24e",
+      "size_bytes": 66641,
+      "sha256": "844085d0824165f7612d85cdd2977221e07d27beb565d33258d7c7ca96f4aa95",
+      "git_blob_sha1": "02903ee6db4d1a505eec191a9b5c73f109a3cee3",
       "encoding": "utf-8",
       "category": "website"
     },
     {
       "path": "dist/b/remove-more-backgrounds-for-less-credits/index.html",
-      "size_bytes": 42827,
-      "sha256": "a391a2510afb154569691825e88edffdf258a2b84cc95e21b9411850cd574336",
-      "git_blob_sha1": "9d6b8b982a3e1aebe34d7bb6940524f41a86328e",
+      "size_bytes": 42790,
+      "sha256": "68d39127ee018d2bd6d801d01c2acef169b1aa2d96de89a136a3c8d2a66dfdf0",
+      "git_blob_sha1": "47318b9e18fbd10c67cca063a473b7935ac1cdb4",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -13681,9 +13777,9 @@
     },
     {
       "path": "dist/b/retouch4me-and-remove-bg/index.html",
-      "size_bytes": 62994,
-      "sha256": "a8c502fd2522708e13bc1c817b7ee458e37f1bfb50d51457734db282dc0b6d3a",
-      "git_blob_sha1": "0c521f37f03576b5acf62f2c8e64229b3a2a409f",
+      "size_bytes": 62782,
+      "sha256": "0a7d53d7d1f361f9211ea3c4d398cf9cb1db7380fcfb9fcaf401225c008051e7",
+      "git_blob_sha1": "1a8fc8fd45be1707d4693593fad949df00a57185",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -13857,17 +13953,17 @@
     },
     {
       "path": "dist/b/winter-sales-ecommerce-tips/index.html",
-      "size_bytes": 52289,
-      "sha256": "6a26e0bf7a608b884aea3538c12d974e0f244724cb73065616063e48907c6d8a",
-      "git_blob_sha1": "4c8c7932eeddb08117cd50e862bd4fcd5c85873c",
+      "size_bytes": 52310,
+      "sha256": "5a8a3b9705dd0c9370453bc3e6e595761c62cc8ab3f77a0f5d4d311af19c7caa",
+      "git_blob_sha1": "b82e34a6d1b8c63436cf0bf3d6e29b27b3e335e2",
       "encoding": "utf-8",
       "category": "website"
     },
     {
       "path": "dist/b/zapier-integromat-integration/index.html",
-      "size_bytes": 50344,
-      "sha256": "6b7acccec5269dd65304eaf5279e89f4253822c7fca2564fae51eeb8110f0866",
-      "git_blob_sha1": "82a305bc67eac6bba000d9567fba13167c2cc694",
+      "size_bytes": 50307,
+      "sha256": "741d316e5d6305d9a98e2871f397f7594126a00b4eb197d9a55d52afe6ba63ac",
+      "git_blob_sha1": "5d7eaacf814ad57b800ed9eec5140f9a2e122e7b",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -13876,6 +13972,46 @@
       "size_bytes": 1168715,
       "sha256": "a35c30b6c9694b8d60a2fc66b60f2a85a3c1cd3e1945d9db8de295c5928df914",
       "git_blob_sha1": "088b9ebf5a2e3c3790b6d8d3f0d393a1251f970f",
+      "encoding": "utf-8",
+      "category": "website"
+    },
+    {
+      "path": "dist/blog/b/best-background-remover-app-on-android/index.html",
+      "size_bytes": 71139,
+      "sha256": "b840fe46cc427fa676bb2964e7d0ca2a6618e1a1b33f39160382e859900092b6",
+      "git_blob_sha1": "4b2297e9a7935888ce8d539d0cd4a7ce1fe63888",
+      "encoding": "utf-8",
+      "category": "website"
+    },
+    {
+      "path": "dist/blog/b/best-bulk-image-background-remover/index.html",
+      "size_bytes": 88245,
+      "sha256": "d7a44d8cbc8dc834f188e68514a376ab057c8d50260f8ff505eb9d4031a3cf32",
+      "git_blob_sha1": "2f72d9e0e163cefd040c455f7296fc007cff0aa1",
+      "encoding": "utf-8",
+      "category": "website"
+    },
+    {
+      "path": "dist/blog/b/how-to-remove-background-from-image-on-iphone/index.html",
+      "size_bytes": 53499,
+      "sha256": "73dd34ac72296eeb99dcb5f32663568cd952dfa5a1660659f9bb173f8d3095aa",
+      "git_blob_sha1": "acf03c2d20aff572a2154330678516d67d6d8313",
+      "encoding": "utf-8",
+      "category": "website"
+    },
+    {
+      "path": "dist/blog/b/how-to-remove-background-image-in-photoshop/index.html",
+      "size_bytes": 75534,
+      "sha256": "3f86d4ce7c4b9f26b077870b883ae23082143a0d4a8beb82ac6d8e72bd05ce34",
+      "git_blob_sha1": "9d24f92e9c946aeaa76c55373bfd19b9ff13f57f",
+      "encoding": "utf-8",
+      "category": "website"
+    },
+    {
+      "path": "dist/blog/image-editing/index.html",
+      "size_bytes": 41208,
+      "sha256": "20bcafbf14ecdc579d2205fceec8e9d166c7f0f60cc8383a53d7c6166d0799f7",
+      "git_blob_sha1": "ed5a0255b70aba02e50b764a068d2b9fe1db2e75",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -13928,18 +14064,34 @@
       "category": "website"
     },
     {
+      "path": "dist/blog/resources/index.html",
+      "size_bytes": 34508,
+      "sha256": "27d2857bcde2702552c504773c79f016571e0b0fc9a4a6ac42c07794544bff44",
+      "git_blob_sha1": "3655834d6d1cebc426bb9da46b5d1c5af111fcf8",
+      "encoding": "utf-8",
+      "category": "website"
+    },
+    {
+      "path": "dist/blog/tips-ideas/index.html",
+      "size_bytes": 41118,
+      "sha256": "7e6549741f5f6166452008f0d9608b19e2f3589345d1484e9d0a43fe115dd4cb",
+      "git_blob_sha1": "b215ba9217c17b3a17c0592ebfe4e551fa9ef5c3",
+      "encoding": "utf-8",
+      "category": "website"
+    },
+    {
       "path": "dist/cookies/index.html",
-      "size_bytes": 70918,
-      "sha256": "3d98afe73368922694b69292777e69b54d4cc54ed48f863875a28513216a8902",
-      "git_blob_sha1": "216def07ee70657bfc87ccff94cb623c5051be8a",
+      "size_bytes": 70449,
+      "sha256": "6f0bbdbd70ead056b9bcc4d8c7a35a14c407640ee5551d13672101ed363d8b86",
+      "git_blob_sha1": "46f300b274e409ae2f0b2487ffba3f9891981507",
       "encoding": "utf-8",
       "category": "website"
     },
     {
       "path": "dist/coverage.json",
-      "size_bytes": 327787,
-      "sha256": "cb470a7bc4d8e9b22bfcbd764a41036c52d4aa60b58e1f87955d3ad83dc35ed9",
-      "git_blob_sha1": "b24cc0606b92a296c493e8add1e804a57ab6d170",
+      "size_bytes": 342512,
+      "sha256": "65db0ae14c24ffd7230c6f6ee7a1fd7ca1dffb35ecfbd951a58d0a3dc676271c",
+      "git_blob_sha1": "e569d00fa850346253c84520d2aad5175a217772",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -13952,6 +14104,70 @@
       "category": "website"
     },
     {
+      "path": "dist/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/index.html",
+      "size_bytes": 59849,
+      "sha256": "2b2f141c6d536afcbca8f3cda12997c782048d2b5aa557465cd0d5bfae1ab108",
+      "git_blob_sha1": "c820a16ac7228c3fddca12917794f363f01e8c78",
+      "encoding": "utf-8",
+      "category": "website"
+    },
+    {
+      "path": "dist/de/b/how-to-create-a-podcast-cover-with-designify-and-canva/index.html",
+      "size_bytes": 62676,
+      "sha256": "7b4ec9404ad4574c004f51c3d76729ea4d9eddf5f89376efdcc083e8628c932a",
+      "git_blob_sha1": "95437dbe915459b5ae48ac1736338e551b16950b",
+      "encoding": "utf-8",
+      "category": "website"
+    },
+    {
+      "path": "dist/de/b/how-to-create-custom-app-icons-for-desktop-mobile/index.html",
+      "size_bytes": 73259,
+      "sha256": "d0faecd11b04705d165aa1a94dc99881bbaf057320b06a6e40b36d38f041f342",
+      "git_blob_sha1": "638871b40f7a507f757d2f7272baa3eb50e1a0c3",
+      "encoding": "utf-8",
+      "category": "website"
+    },
+    {
+      "path": "dist/de/b/how-to-make-youtube-thumbnails/index.html",
+      "size_bytes": 68705,
+      "sha256": "45c44e79a757e8806ab06e49594b2be432edf63c1ae21284fe121120bb9f9869",
+      "git_blob_sha1": "74fb01f73ad67e9dc6ef5b0406018d055d602440",
+      "encoding": "utf-8",
+      "category": "website"
+    },
+    {
+      "path": "dist/de/b/how-to-nail-your-christmas-and-fairy-light-photography/index.html",
+      "size_bytes": 48251,
+      "sha256": "d8cb51b5bfb23e87c043daf9d0bcc0933c02463f015f69785fdb38258a38e4b3",
+      "git_blob_sha1": "0701eca508c2973015541b205101f14a75a1d672",
+      "encoding": "utf-8",
+      "category": "website"
+    },
+    {
+      "path": "dist/de/b/how-to-remove-background-image-in-photoshop/index.html",
+      "size_bytes": 77628,
+      "sha256": "a58e5b3d3212241b49e5688518dd37a4f3a0a342aac892306e63be31a3e5bfc6",
+      "git_blob_sha1": "9c91e5e7ccf65c557935fcef43d26b94ebabf69b",
+      "encoding": "utf-8",
+      "category": "website"
+    },
+    {
+      "path": "dist/de/b/how-to-shoot-and-edit-product-photos/index.html",
+      "size_bytes": 77885,
+      "sha256": "c95dc839f61b8dbfd5a1a749c9e24a755d7290cdbda3b30c58e8b78838e8e7ad",
+      "git_blob_sha1": "38c1564058d9cfbe58764202edc7398010c4b6c8",
+      "encoding": "utf-8",
+      "category": "website"
+    },
+    {
+      "path": "dist/de/b/what-is-color-correction/index.html",
+      "size_bytes": 53348,
+      "sha256": "c53e6ca421ac5a98a7411b2c683d4d09047f1ec53274b70262998c9db6f64618",
+      "git_blob_sha1": "93a45087143533f5a194103b8f6fefbb9e37fff7",
+      "encoding": "utf-8",
+      "category": "website"
+    },
+    {
       "path": "dist/design_templates/index.html",
       "size_bytes": 74403,
       "sha256": "3eca75f7985680692fffcdac840f41546aa13c3c1ccd65f40daf2a10532a2e98",
@@ -13960,18 +14176,26 @@
       "category": "website"
     },
     {
+      "path": "dist/dpa/index.html",
+      "size_bytes": 68608,
+      "sha256": "25922193e32fd06f5c561afc4acf95378b185922da0109e50b3bc220dad56f5a",
+      "git_blob_sha1": "d480198a0a8a19672a10d1041aa6ef0a514ba3d4",
+      "encoding": "utf-8",
+      "category": "website"
+    },
+    {
       "path": "dist/editor-source.zip",
-      "size_bytes": 18283,
-      "sha256": "7a6a5c8c5c49ceec6f0f49a8eb1e4eaeb74487ed670af1ae3c15fad663600930",
-      "git_blob_sha1": "3d2f2ff8769f2e6d74437d221876285e10a811ec",
+      "size_bytes": 19096,
+      "sha256": "877f10e76c64aacc14b0e89ccbc8f54de188d723cd093a95fed15f0aa6ff728c",
+      "git_blob_sha1": "1350b703322ca6e5240d958bda1ffbe1371f1740",
       "encoding": "binary",
       "category": "website"
     },
     {
       "path": "dist/engine.js",
-      "size_bytes": 7847,
-      "sha256": "7fab0a54718a17ce27ae479e658b1cf8d6216d6fa246d77a4476a422c23e68e0",
-      "git_blob_sha1": "7b82f7ec05d9c2b4b7b6826a989be27efb55b7dd",
+      "size_bytes": 8809,
+      "sha256": "47c97c9eeefd385dbe5fdfb954ae824ac4e62813d917a6438df069573d91b3c5",
+      "git_blob_sha1": "435d2d7ed9d3ccadd6569589aa805b396d06ede5",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -13996,6 +14220,22 @@
       "size_bytes": 59284,
       "sha256": "322c31fd54bb94e79a57a9115558e28d7f214f1ec2652e79b8567b560b8ba3b2",
       "git_blob_sha1": "d978cf46d99aaca155b567e23c205a0809bc4a85",
+      "encoding": "utf-8",
+      "category": "website"
+    },
+    {
+      "path": "dist/es/b/how-to-use-remove-bg-s-desktop-app/index.html",
+      "size_bytes": 62555,
+      "sha256": "f791ddadf2c1c5908d156440daed3b8f136cd44e08a0d22734caccfd42aaf729",
+      "git_blob_sha1": "01dc5295a2d94b1479d72c690391f46419c7dd93",
+      "encoding": "utf-8",
+      "category": "website"
+    },
+    {
+      "path": "dist/es/b/realistic-images-with-the-new-ai-shadow-feature/index.html",
+      "size_bytes": 66846,
+      "sha256": "def4b3c105f6d3b42ab9a214aa4c9723f59cb2ea8874e2d429471317ec429e2a",
+      "git_blob_sha1": "f7cdc6f8b6bbd0ce53ab6d9e736e9db6a18aa04d",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -14577,9 +14817,9 @@
     },
     {
       "path": "dist/g/marketing/index.html",
-      "size_bytes": 41816,
-      "sha256": "e368123b1d4dbc2789e67aea2b6816d7e1376e5ad7765ac533bae6962743eee7",
-      "git_blob_sha1": "3a08d68f8138ab210b7e6a3c137377b8c773915d",
+      "size_bytes": 41837,
+      "sha256": "ccfab845b85725dc3ea03b5f68f80380932af0d7516869eaf65c5c539bc97e7a",
+      "git_blob_sha1": "e52681473d6124061f248fde99952f395eba9aa5",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -14609,17 +14849,17 @@
     },
     {
       "path": "dist/giveaways/social-media-giveaway-2024/index.html",
-      "size_bytes": 57111,
-      "sha256": "f736c73740bf43fba34e11f8cc5d162f5cd510ea4e501904cdfe1aa967f1a15b",
-      "git_blob_sha1": "9cbf9ca9078f218c478fe89eb330468acaa825b5",
+      "size_bytes": 56997,
+      "sha256": "e6455477451ab30942429fb0da6726eb24f7f6264685478611d58e104346912a",
+      "git_blob_sha1": "fd98df131c414104dde72bb69d0037a255f6f1bc",
       "encoding": "utf-8",
       "category": "website"
     },
     {
       "path": "dist/gtc/index.html",
-      "size_bytes": 59626,
-      "sha256": "40bdad2c93c3ef29d10b6fcdb89fd3449a8415d45d64500d94caa29a465f7b9f",
-      "git_blob_sha1": "2942235c1350e261502c741a54277b43c33ddea9",
+      "size_bytes": 59276,
+      "sha256": "5f29f523148e2aee94da4a5e1cadad656e0afa4f400afe8a3b3414cd1f39df29",
+      "git_blob_sha1": "3e57e13227d3ba2465370580c985ab91067fa774",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -14689,9 +14929,9 @@
     },
     {
       "path": "dist/help/a/common-errors/index.html",
-      "size_bytes": 135878,
-      "sha256": "ceb61e0d6eb4c041a65200f41ec1f7fc83230fd6c8a19b5fb8bfa272a0de3961",
-      "git_blob_sha1": "3f02d91022907290b03a5288aed745cc7eda5ca5",
+      "size_bytes": 135761,
+      "sha256": "e4e3fa30fa52d6fb9f278a795a713f3c3031b488b20fb01ec56cac86d1adacd3",
+      "git_blob_sha1": "269c6338e9bf837a5e281e87eafd238db025ee85",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -14809,9 +15049,9 @@
     },
     {
       "path": "dist/help/a/how-to-enhance-your-background-with-the-new-magic-background-feature/index.html",
-      "size_bytes": 133635,
-      "sha256": "8aa6a28f24addc1c22e83465fe12c0b9de5ef143d4a0e0a63d107031f83cc065",
-      "git_blob_sha1": "627ee0ad14b5c76185bcaf24c47a99ca8f8408d6",
+      "size_bytes": 133626,
+      "sha256": "23cdae6eee58360d35314a273d5435f18479420f5e6d21a46403d82ff266fb0d",
+      "git_blob_sha1": "2f8a6f60897778adb512ed96f1ab1c0414948a9d",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -14825,9 +15065,9 @@
     },
     {
       "path": "dist/help/a/how-to-install-remove-bg-for-windows-mac-linux/index.html",
-      "size_bytes": 128850,
-      "sha256": "c8d3666a3306b9002ccfe967c01e5f86b91f9d0824b3b5ea834f8ab12260f77b",
-      "git_blob_sha1": "979ee43e2ecfed1a2c40c3b5df22c84edba1c382",
+      "size_bytes": 128913,
+      "sha256": "b509f60466cab6c595250c499a940cc77bb55bac4693428bbdfe3c5026d4059d",
+      "git_blob_sha1": "245ebd6e8579dc33987ff189f08eaa303cd8d949",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -14865,9 +15105,9 @@
     },
     {
       "path": "dist/help/a/how-to-use-magic-brush/index.html",
-      "size_bytes": 131348,
-      "sha256": "e02c269af10801f4bb46275dc15ea7b0e4f351f38819b3ba88d51733d1048afa",
-      "git_blob_sha1": "2f316754e259ec6222414671ba7893765addcd69",
+      "size_bytes": 131240,
+      "sha256": "ada96fce47150683b8f6075ea53e11df39a1d4a740143ffc861a8a198566b15a",
+      "git_blob_sha1": "08df4565c2dbecf408412bcfbc3da63f1c2a0c79",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -14961,9 +15201,9 @@
     },
     {
       "path": "dist/help/a/troubleshooting-installation-issues/index.html",
-      "size_bytes": 128391,
-      "sha256": "957ab3d983a67987b9112691ac0d4a61ca8ef4969fb2fc84fb464aa0bc01bf42",
-      "git_blob_sha1": "f0357453b6ae100793c0845a62ab552bca4f4d6c",
+      "size_bytes": 128412,
+      "sha256": "6afa2d49c7350c616ef3cd4ef20eabdd37bce5074f2f278a24a602c3074494df",
+      "git_blob_sha1": "740fb36551756f80d7593a5a50f77ea0009f5af3",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -15105,17 +15345,17 @@
     },
     {
       "path": "dist/help/a/where-are-my-credits/index.html",
-      "size_bytes": 129935,
-      "sha256": "8e18fb8e7039318a4dcd301c2f5ee115413c7fe1146d049b863af7e887c340b4",
-      "git_blob_sha1": "3edaee59df84f481e0ce344514fb776ce390d588",
+      "size_bytes": 129864,
+      "sha256": "f8bef8d857044457b5f7a2fdf897f1acb7746c9ed223d888e52e5eefd819681c",
+      "git_blob_sha1": "16422a7ac79fce155fb3d51e7fec74c79a6ff22d",
       "encoding": "utf-8",
       "category": "website"
     },
     {
       "path": "dist/help/a/which-photos-work-best-for-high-quality-background-removal/index.html",
-      "size_bytes": 137798,
-      "sha256": "9cdf6fb2930def347cacf8fad26407ad47977dbc370d0ea2a5c7ee9bd01365bc",
-      "git_blob_sha1": "567ecc1aa419da364284c4d5b0db0472135ca40c",
+      "size_bytes": 137698,
+      "sha256": "b7b31e82b970ac77c75710f74541e51dca4804cd66a534cf23f2aa6a9bd71a19",
+      "git_blob_sha1": "0791cd145ad2a640c2a7166a322caaebae75d747",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -15129,9 +15369,9 @@
     },
     {
       "path": "dist/help/a/why-was-i-billed/index.html",
-      "size_bytes": 128604,
-      "sha256": "48a7d0522465d4d7fb150f5581a290173782f840f9f5fd654ae758cda085eaf9",
-      "git_blob_sha1": "e598b4576e1eeb79dbf358561b307c7b7c1d0ba4",
+      "size_bytes": 128531,
+      "sha256": "7b54cded0793c7bcb686b593daab1b0cf3924b84fbcd7d0dffea2435f457aadf",
+      "git_blob_sha1": "3d32d3c4dbbe3f6164b1ac9e467fafe5f4609f9a",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -15241,9 +15481,9 @@
     },
     {
       "path": "dist/i/desktop-app/index.html",
-      "size_bytes": 40988,
-      "sha256": "69728b8ec33f470b1ee7b8b9473c36e0ebc2b891bf75412dca58706d88dd511b",
-      "git_blob_sha1": "7c02f00c5f918d2519d941904c5f2c1aa710c369",
+      "size_bytes": 41009,
+      "sha256": "f05e00bb64ee401deeee37aa0cc4a95654d400675feb2824e77bc0f5eb8b43be",
+      "git_blob_sha1": "b99bef0f61e92f89a3eb46ceeca015079c5714ec",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -15312,10 +15552,18 @@
       "category": "website"
     },
     {
+      "path": "dist/images/tools/generic_integration_icon.svg",
+      "size_bytes": 1032,
+      "sha256": "e90130a46f561a79fb7172950a1f585d90dcf82ca8bce5bf1c9f7aac833c137b",
+      "git_blob_sha1": "3fd089810013f45d30ec5dd059b294739882d64d",
+      "encoding": "utf-8",
+      "category": "website"
+    },
+    {
       "path": "dist/imprint/index.html",
-      "size_bytes": 42457,
-      "sha256": "475a4e68e8b6a5bc758cbee4d4b2c3587f2346357b0532d2f35eb4f1a1b5d6f6",
-      "git_blob_sha1": "23418dae13f21c1544cf4b0c23a3f6ff733e553b",
+      "size_bytes": 42241,
+      "sha256": "d58cd2b2f86d62621ac69c0c99c33495e0060825321856827aa35c5276298cb2",
+      "git_blob_sha1": "0df6a6ebfa411d6064fa697f204c055633d03759",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -15324,6 +15572,14 @@
       "size_bytes": 46076,
       "sha256": "c6b2bcde19ab8a6726763f91793066340a0b294281dcd787ae5e13b703e61502",
       "git_blob_sha1": "6919c5a529e9f86df25ec3e5bbf5dca5d6473f56",
+      "encoding": "utf-8",
+      "category": "website"
+    },
+    {
+      "path": "dist/ipc/index.html",
+      "size_bytes": 45383,
+      "sha256": "c36dfdfffb2653ea37cfdcf5f6fc323243a1a1b0a627f992fba21d3c58cf75ed",
+      "git_blob_sha1": "0a12d9b70ebbd2aaa9262f8a93d0a51c38741211",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -15340,6 +15596,22 @@
       "size_bytes": 37684,
       "sha256": "03f7474ee67a4dd199c327e2e6d1d4cba7e1859efd46d4294080248c35b25715",
       "git_blob_sha1": "c6ea48ab97bfeb10c98e1007710296586d49150a",
+      "encoding": "utf-8",
+      "category": "website"
+    },
+    {
+      "path": "dist/packs/css/application-006e63cf.css",
+      "size_bytes": 3207,
+      "sha256": "d59a144f019e16e0505c95fdf1bdd1eff2a7bf91d9afbac1932e0c8e4b6a8ac6",
+      "git_blob_sha1": "83451a693e4614967cf0f87e9e1f771ea1174c08",
+      "encoding": "utf-8",
+      "category": "website"
+    },
+    {
+      "path": "dist/packs/css/fonts-4088dac1.css",
+      "size_bytes": 84328,
+      "sha256": "32aec25e98d0b50b57dad744e19e20aaa841af70dfe7238f2618e62c6371ce67",
+      "git_blob_sha1": "4a7f1df8043e3f3f2ca98a6f391ca0745b8755e2",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -15361,9 +15633,9 @@
     },
     {
       "path": "dist/press/index.html",
-      "size_bytes": 32807,
-      "sha256": "e00032a43f4b3c70e7c37af98bdd0260e0849c31c9ec922a274706c796da7a49",
-      "git_blob_sha1": "5e9eb91b53d2122d9b9cd5ce5c6bd09050f20c39",
+      "size_bytes": 32555,
+      "sha256": "d8791bab825bce6999028917b29cf0f987829c3d186359bc37e36a13e031039c",
+      "git_blob_sha1": "e18c251e370d6af8e355c3bed96737e01dcf22ee",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -15377,9 +15649,9 @@
     },
     {
       "path": "dist/privacy/index.html",
-      "size_bytes": 58325,
-      "sha256": "74e4113a7a56977f46474a15dcdc9b559fef5dc0941aba9c751434a75e23c165",
-      "git_blob_sha1": "25923c4edd886911837d1f4740eb9ba0b3edd3f3",
+      "size_bytes": 57649,
+      "sha256": "30983acb85d1116c12563e1c042ff582f85ba164e6109e083e9c62f6fbeddf17",
+      "git_blob_sha1": "52d6e1831d076ac5207fbb41e6c419d2d3085f7c",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -15417,9 +15689,9 @@
     },
     {
       "path": "dist/replica-coverage/index.html",
-      "size_bytes": 223705,
-      "sha256": "1d550ebaeea4e58322efff8920a8473c52e0b95cc0c9ba3c0a3694bc938d0bc6",
-      "git_blob_sha1": "1f68f31d39e8d22549ea5243167a0046de8d6f80",
+      "size_bytes": 227671,
+      "sha256": "2f35477400a1435b539adf07cf4b14cbcacd1a8e25c8ca4ce20a8771118463ff",
+      "git_blob_sha1": "005e41f3aba9d76f70e63e3a0817efce52993dd9",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -15433,9 +15705,9 @@
     },
     {
       "path": "dist/replica.js",
-      "size_bytes": 8833,
-      "sha256": "01ec4ec0635b801a6091eb0da2de50580c379bb4c6cc100a98fed6930e1951a8",
-      "git_blob_sha1": "031a909fcc71bea52efa57a84a7751a79d529436",
+      "size_bytes": 8991,
+      "sha256": "3120b128b636147f04458536d8fdaeff188a0bee92f847a627c371cc5adeb221",
+      "git_blob_sha1": "a64a073de62c8171aa64cba845d8dfbfb1434f7d",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -15656,10 +15928,18 @@
       "category": "website"
     },
     {
+      "path": "dist/sl/s/aston-barclay/index.html",
+      "size_bytes": 52116,
+      "sha256": "bdb1a2dd66399aaf41abff63f9e21f5918c4a9800c1e461fd894e1ad9b20e9df",
+      "git_blob_sha1": "249572ffb6adce0682ac541e2587faf90412eef3",
+      "encoding": "utf-8",
+      "category": "website"
+    },
+    {
       "path": "dist/studio/app.js",
-      "size_bytes": 10389,
-      "sha256": "fc5233649d6458846cf2ac0875fe5f8da93f9a5ee80e5950eade1bbf4450a122",
-      "git_blob_sha1": "eabf2311322639f31a5ed05863464ae85008d281",
+      "size_bytes": 11090,
+      "sha256": "dbf634f3885a64d932c795004fa5e2ea8924279ab0d8f1609a56930ac0b55793",
+      "git_blob_sha1": "3fc3d6d558e400c075b534c1352cc067efbf1087",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -15684,6 +15964,14 @@
       "size_bytes": 8727,
       "sha256": "743f4bdd6d3826249f1fbd9cf6e44f17b941bdb39a55671ac529d48e632f6d2b",
       "git_blob_sha1": "a0374d4c7f57fdfc914d3fdc5cfa15e3a517f576",
+      "encoding": "utf-8",
+      "category": "website"
+    },
+    {
+      "path": "dist/subprocessors/index.html",
+      "size_bytes": 43742,
+      "sha256": "d23066501e7244748e45c89c28e635b8f4d9779d058a11fffc24d77c93c52f55",
+      "git_blob_sha1": "b8866e3150baa1971cb4fdb02e6be00ac501491a",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -15873,9 +16161,17 @@
     },
     {
       "path": "dist/tos/index.html",
-      "size_bytes": 64386,
-      "sha256": "bfd16e21ad9adbd4891383cd1b0181f7ff6380ec9e76129149248d94e5cac565",
-      "git_blob_sha1": "5f3432b8aaee10c542929564f600fac6d29a3a87",
+      "size_bytes": 63476,
+      "sha256": "fabf65de8da60012b461f6cc4c4985ebb1513e904a4c3c7680290b30af68067f",
+      "git_blob_sha1": "81f369ad1e8b55ad8e2912861f68e04eeb937ce1",
+      "encoding": "utf-8",
+      "category": "website"
+    },
+    {
+      "path": "dist/training_images/index.html",
+      "size_bytes": 494,
+      "sha256": "a80b064f6d8eee26369b062998f523c78a7bfebc982690c337e6641e14cc92a5",
+      "git_blob_sha1": "4c8b88a46ea988dd574f54aa719e160dce1f3a88",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -15896,6 +16192,30 @@
       "category": "website"
     },
     {
+      "path": "dist/usage/index.html",
+      "size_bytes": 494,
+      "sha256": "a80b064f6d8eee26369b062998f523c78a7bfebc982690c337e6641e14cc92a5",
+      "git_blob_sha1": "4c8b88a46ea988dd574f54aa719e160dce1f3a88",
+      "encoding": "utf-8",
+      "category": "website"
+    },
+    {
+      "path": "dist/users/confirmation/new/index.html",
+      "size_bytes": 494,
+      "sha256": "a80b064f6d8eee26369b062998f523c78a7bfebc982690c337e6641e14cc92a5",
+      "git_blob_sha1": "4c8b88a46ea988dd574f54aa719e160dce1f3a88",
+      "encoding": "utf-8",
+      "category": "website"
+    },
+    {
+      "path": "dist/users/password/new/index.html",
+      "size_bytes": 494,
+      "sha256": "a80b064f6d8eee26369b062998f523c78a7bfebc982690c337e6641e14cc92a5",
+      "git_blob_sha1": "4c8b88a46ea988dd574f54aa719e160dce1f3a88",
+      "encoding": "utf-8",
+      "category": "website"
+    },
+    {
       "path": "dist/users/sign_in/index.html",
       "size_bytes": 494,
       "sha256": "a80b064f6d8eee26369b062998f523c78a7bfebc982690c337e6641e14cc92a5",
@@ -15912,20 +16232,108 @@
       "category": "website"
     },
     {
+      "path": "dist/users/unlock/new/index.html",
+      "size_bytes": 494,
+      "sha256": "a80b064f6d8eee26369b062998f523c78a7bfebc982690c337e6641e14cc92a5",
+      "git_blob_sha1": "4c8b88a46ea988dd574f54aa719e160dce1f3a88",
+      "encoding": "utf-8",
+      "category": "website"
+    },
+    {
       "path": "dist/windows-mac-linux/help/index.html",
-      "size_bytes": 128850,
-      "sha256": "326db416bc68ca96edac8fff59ed7c10aae36a0eefb2717a90b6590a8ffa41ad",
-      "git_blob_sha1": "74bdaa315ad68a5da2d6bb3b6f149cb9b14a0ac9",
+      "size_bytes": 128913,
+      "sha256": "6a54bb930d6b20987cbed28ceef035b5c8d24cf10864f7c37aa61382ebfe2d9b",
+      "git_blob_sha1": "b911ed4c9c2be12559090eec801ce8724b4b2a6e",
       "encoding": "utf-8",
       "category": "website"
     },
     {
       "path": "dist/windows-mac-linux/index.html",
-      "size_bytes": 93735,
-      "sha256": "b20d553c42754d6869611d0e0dbcc7f467e65b9557fe57918a2c4818869a8dda",
-      "git_blob_sha1": "fac30f14527d446017045bf010faee78c1236a75",
+      "size_bytes": 93777,
+      "sha256": "e36078d0250823173d68570a46922bb403a8470a1194b8f97822bb7f232e5032",
+      "git_blob_sha1": "4bfa9c0e0c6a27e160b168f42c08a9f4da200105",
       "encoding": "utf-8",
       "category": "website"
+    },
+    {
+      "path": "tests/cloudflare-api.test.mjs",
+      "size_bytes": 3562,
+      "sha256": "43a5563a0345991ceb9c50f581cbf43d8515c88143a219aa87642c5af09ddf97",
+      "git_blob_sha1": "0eddeeb80d6fc36d68897d0bf5b8ed938b5838d9",
+      "encoding": "utf-8",
+      "category": "project-support"
+    },
+    {
+      "path": "tests/link-repairs.json",
+      "size_bytes": 8199,
+      "sha256": "103fa3bec75df3877593da949348d37cc43654a64eae34e522099aad49c31aed",
+      "git_blob_sha1": "3556ed4769025c025d01c618bdd105c77e12edda",
+      "encoding": "utf-8",
+      "category": "project-support"
+    },
+    {
+      "path": "tests/source-recovery.json",
+      "size_bytes": 7310,
+      "sha256": "94451a432dd3c9fbb971a360f2d7864b36f84e1a5190ba099c682937b5db837c",
+      "git_blob_sha1": "1ca01e63c794f9664f2104f354dc3319a5e07cb6",
+      "encoding": "utf-8",
+      "category": "project-support"
+    },
+    {
+      "path": "tests/static-audit.json",
+      "size_bytes": 24844,
+      "sha256": "64146b189d5b4cf7b00bc425a4e7fea538bce4eadb8a153124e4c81e51964bdf",
+      "git_blob_sha1": "30345f44c796a1f3c383b0d8431748775f6c68f3",
+      "encoding": "utf-8",
+      "category": "project-support"
+    },
+    {
+      "path": "tests/verification.json",
+      "size_bytes": 873,
+      "sha256": "f0886ff5f2b31f3e998fc98dd56e57de167b9c2b6141f6b5942df1006ac93056",
+      "git_blob_sha1": "7382ad4d3545278b94ccc55bfd22931f0ecc653f",
+      "encoding": "utf-8",
+      "category": "project-support"
+    },
+    {
+      "path": "tests/worker-jobs.test.cjs",
+      "size_bytes": 2043,
+      "sha256": "26e453d4edfeb9f228aa7ba8b93dea99bdc3f3e173f68886fe775bd711c4d3de",
+      "git_blob_sha1": "977bc263ec27801db9dafe8e410225ae8ca195e5",
+      "encoding": "utf-8",
+      "category": "project-support"
+    },
+    {
+      "path": "tools/audit_site.py",
+      "size_bytes": 2779,
+      "sha256": "1511133bf9ca4c3b9812557ced16803cd8ce9d6cb28b16d8ff8b245f6cae540d",
+      "git_blob_sha1": "cddf0935435a26f7ab7d13abb3a5cd5953db5d6c",
+      "encoding": "utf-8",
+      "category": "project-support"
+    },
+    {
+      "path": "tools/recover_pages.py",
+      "size_bytes": 5151,
+      "sha256": "c09271e43acca5fc9c47a063d576d0f4cc116685aba6715f1732879f650a11d2",
+      "git_blob_sha1": "75ec88a792d94e144543351c0fb54d828233f67c",
+      "encoding": "utf-8",
+      "category": "project-support"
+    },
+    {
+      "path": "tools/repair_links.py",
+      "size_bytes": 3443,
+      "sha256": "71731919ada9bbb4e9ade53722c32a5aab0c219b88fabd7141bcbfe4a1845bc4",
+      "git_blob_sha1": "2fe1b47cf9299ded7ff31c55d288b81b32fb6ab8",
+      "encoding": "utf-8",
+      "category": "project-support"
+    },
+    {
+      "path": "tools/update_coverage.py",
+      "size_bytes": 4362,
+      "sha256": "8e384aecf5acca8af9d6b653fc098f13a1b5ec8b18ea8f9e9937423db4fda66a",
+      "git_blob_sha1": "f4fc6a452203f88b5a95ff88e19e6681af597ab4",
+      "encoding": "utf-8",
+      "category": "project-support"
     },
     {
       "path": "tools/update_file_register.py",

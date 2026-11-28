@@ -1,0 +1,708 @@
+<!DOCTYPE HTML>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<title>
+    Data Processing Addendum – remove.bg
+  </title>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<meta content="Kaleido" name="author"/>
+<meta content="Data Processing Addendum – remove.bg" property="og:title"/>
+<meta content="/images/remove_image_background.jpg" property="og:image"/>
+<meta content="/images/remove_image_background.jpg" property="twitter:image"/>
+<meta content="https://www.remove.bg" property="og:url"/>
+<meta content="remove.bg" property="og:site_name"/>
+<meta content="Remove Image Background: 100% automatically – in 5 seconds – without a single click – for free." property="og:description"/>
+<meta content="Data Processing Addendum – remove.bg" property="twitter:title"/>
+<meta content="https://www.remove.bg" property="twitter:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="52d097c5b981cc6d5407437bcff989ff867e5766" property="naver-site-verification"/>
+<meta content='{"enabled":true,"custom_events_enabled":true,"user_id":null,"events_endpoint":"https://api.canva.com/_spi/ae/snowplow/efbd3c6b-dc06-4bfc-a4ef-d4ed917a3e3b","events_identifier":"sp_pap","vcs_ref":"2b4540d","build_date":"2023-07-17","version":"0.0.1","rbg_feature_flags":[{"pricing_page_new_layout_experiment_enabled":false}],"rbg_experiments":[]}' property="snowplow"/>
+<meta content="production" property="canva-env"/>
+<meta content='{"zoom_events":false,"pricing_page_new_layout_experiment":false,"disable_credits_rollover":true,"black_friday":false,"edit_in_canva_widget":true,"sunset_announcement":true,"show_canva_bulk_info":true,"custom_volume_cta":false,"sunset_payments_disabled":true}' name="feature-flags"/>
+<meta content="{&quot;max_file_size_limit_mb&quot;:&quot;22&quot;,&quot;max_output_resolution_mp&quot;:50,&quot;banner&quot;:{&quot;name&quot;:&quot;sunset_announcement_banner&quot;,&quot;slug&quot;:&quot;sunset_announcement_banner&quot;,&quot;tone&quot;:&quot;neutral&quot;,&quot;remember_cta_action&quot;:true,&quot;html&quot;:&quot;\u003cspan\u003e\n  remove.bg's background removal is moving to \u003ca href=\&quot;https://www.canva.com/features/background-remover/?utm_source=RBG_website\u0026amp;utm_medium=removebg\u0026amp;utm_content=RBG_sunsetting_banner_page\&quot; target=\&quot;_blank\&quot; class=\&quot;underline\&quot;\u003eCanva\u003c/a\u003e. The standalone website will no longer be available from 1 December 2026 at 9:00am CET. You can \u003ca href=\&quot;/faq\&quot; target=\&quot;_blank\&quot; class=\&quot;underline\&quot;\u003elearn more here\u003c/a\u003e, and visit our updated \u003ca href=\&quot;/gtc\&quot; target=\&quot;_blank\&quot; class=\&quot;underline\&quot;\u003eGeneral Terms and Conditions\u003c/a\u003e.\n\u003c/span\u003e\n&quot;,&quot;dismissible&quot;:false}}" name="configs"/>
+<meta content='{"signed_in":false,"new_editor_url":"/upload","home_url":"/","mobile_app":false,"android_app_version":null,"mobile_app_supports_inline_editor":null,"credits_balance":"0","country":"PK"}' name="user"/>
+<meta content='{"root_url": "/", "signup_url": "/replica-account", "login_url": "/replica-account", "pricing_url": "/pricing", "credits_info_url": "/credits_info", "ipc_url": "/replica-service-disabled", "session_preferences_url": "/replica-service-disabled", "tos_url": "/tos", "translations": "/_reference/assets/locales/en-0495591aff9451a37309a4fb827694fd020dde4edc4f0f026b86c47b13ad2b04.json", "editor_translations": "/_reference/assets/locales/editor/en-f29dc47524d20754ea4cf201282a87467f8709ad0c288292814c1744f6b0c16c.json"}' name="routes"/>
+<meta content="noindex, follow" name="robots"/>
+<link href="/apple-touch-icon.png?v=fc0bfce6e1310f1539afec9729716721" rel="apple-touch-icon" sizes="180x180"/>
+<link href="/favicon-32x32.png?v=fc0bfce6e1310f1539afec9729716721" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/favicon-16x16.png?v=fc0bfce6e1310f1539afec9729716721" rel="icon" sizes="16x16" type="image/png"/>
+
+<link color="#009af6" href="/safari-pinned-tab.svg?v=fc0bfce6e1310f1539afec9729716721" rel="mask-icon"/>
+<link href="/favicon.ico?v=fc0bfce6e1310f1539afec9729716721" rel="shortcut icon"/>
+<meta content="remove.bg" name="apple-mobile-web-app-title"/>
+<meta content="remove.bg" name="application-name"/>
+<meta content="#ffc83e" name="msapplication-TileColor"/>
+<meta content="#f7f9fa" name="theme-color"/>
+<link href="https://fonts.googleapis.com/css?family=Poppins:700" rel="stylesheet"/>
+<meta content="{&quot;current_locale&quot;: &quot;en&quot;, &quot;url&quot;: &quot;/uploads&quot;, &quot;new_editor_url&quot;: &quot;/upload&quot;, &quot;trust_tokens_url&quot;: &quot;/replica-service-disabled&quot;, &quot;images_url&quot;: &quot;/replica-service-disabled&quot;, &quot;title&quot;: &quot;Upload Image – remove.bg&quot;, &quot;mobile_app_supports_login&quot;: null, &quot;meta_description&quot;: &quot;Select an image &amp; remove the background – 100% automatically – in 5 seconds – without a single click – for free.&quot;, &quot;upload_image&quot;: &quot;Upload Image&quot;, &quot;or_drop_a_file&quot;: &quot;or drop a file&quot;, &quot;paste_text_start&quot;: &quot;Paste image or&quot;, &quot;paste_text_url&quot;: &quot;URL&quot;, &quot;paste_text_end&quot;: &quot;​ &quot;, &quot;no_image&quot;: &quot;No image?&quot;, &quot;try_one_of_these&quot;: &quot;Try one of these:&quot;, &quot;upload_terms_html&quot;: &quot;By uploading an image or URL you agree to our &lt;a target=\&quot;_blank\&quot; class=\&quot;text-dark font-weight-bold\&quot; href=\&quot;/tos\&quot;&gt;Terms of Service&lt;/a&gt;.\nTo learn more about how remove.bg handles your personal data, check our &lt;a target=\&quot;_blank\&quot; rel=\&quot;noopener\&quot; class=\&quot;underline\&quot; style=\&quot;color: inherit;\&quot; href=\&quot;/privacy\&quot;&gt;Privacy Policy&lt;/a&gt;.\n\n&quot;, &quot;upload_terms_prism&quot;: &quot;By uploading an image or URL you agree to our &lt;a target=\&quot;_blank\&quot; class=\&quot;text-typo-secondary underline\&quot; draggable=\&quot;false\&quot; href=\&quot;/tos\&quot;&gt;Terms of Service&lt;/a&gt;.\nTo learn more about how remove.bg handles your personal data, check our &lt;a target=\&quot;_blank\&quot; rel=\&quot;noopener\&quot; class=\&quot;underline\&quot; style=\&quot;color: inherit;\&quot; href=\&quot;/privacy\&quot;&gt;Privacy Policy&lt;/a&gt;.\n\n&quot;, &quot;upload_page_heading_html&quot;: &quot;Upload an image to remove the background&quot;, &quot;upload_page_heading_first_signin_html&quot;: &quot;You got 1 free credit.&lt;br/&gt;Let's start.&quot;, &quot;waiting_for_previous_images&quot;: &quot;Waiting for previous image(s)...&quot;, &quot;preparing_upload&quot;: &quot;Preparing upload...&quot;, &quot;uploading&quot;: &quot;Uploading...&quot;, &quot;skip&quot;: &quot;Skip&quot;, &quot;for_025_credits&quot;: &quot;for 0.25 credits&quot;, &quot;current_balance&quot;: &quot;Current balance&quot;, &quot;failed_to_delete_image&quot;: &quot;Failed to delete image.&quot;, &quot;drop_paste_text_start&quot;: &quot;or drop a file, paste an image or&quot;, &quot;drop_paste_text_url&quot;: &quot;URL&quot;, &quot;drop_paste_text_end&quot;: &quot;​ &quot;, &quot;image_url&quot;: &quot;Image URL&quot;, &quot;invalid_image_url&quot;: &quot;Invalid image URL&quot;, &quot;only_jpg_png_supported&quot;: &quot;Only JPG and PNG images are supported.&quot;, &quot;only_image_formats_supported&quot;: &quot;Only JPG, PNG and WebP images are supported.&quot;, &quot;max_file_size_exceeded&quot;: &quot;The maximum file size is 22 MB.&quot;, &quot;image_corrupted&quot;: &quot;Some of the files you are trying to upload are not compatible with remove.bg, or they have been corrupted. Please make sure all files you upload have the correct file extension and are not broken.&quot;, &quot;image_resized&quot;: &quot;Note: Image resized due to file size &gt; 22 MB&quot;, &quot;dont_forget_to_download&quot;: &quot;Don't forget to download your files. They will be discarded automatically after 60 minutes.&quot;, &quot;drop_image_anywhere&quot;: &quot;Drop image anywhere&quot;, &quot;one_at_a_time&quot;: &quot;1 file at a time&quot;, &quot;download&quot;: &quot;Download&quot;, &quot;original&quot;: &quot;Original&quot;, &quot;removed_background&quot;: &quot;Removed Background&quot;, &quot;edit&quot;: &quot;Edit&quot;, &quot;preview_image&quot;: &quot;Preview Image&quot;, &quot;full_image&quot;: &quot;Full Image&quot;, &quot;rate_this_result&quot;: &quot;Rate this result&quot;, &quot;rate_good&quot;: &quot;Rate good&quot;, &quot;rate_bad&quot;: &quot;Rate bad&quot;, &quot;spread_the_word&quot;: &quot;Spread the word&quot;, &quot;tweet_message&quot;: &quot;I just removed a photo background in 5 seconds with %{link}&quot;, &quot;tweet&quot;: &quot;Tweet&quot;, &quot;share&quot;: &quot;Share&quot;, &quot;thanks_for_feedback&quot;: &quot;Thanks for your feedback!&quot;, &quot;not_available&quot;: &quot;not available&quot;, &quot;toggle_dropdown&quot;: &quot;Toggle dropdown&quot;, &quot;preview&quot;: &quot;Preview&quot;, &quot;high_res&quot;: &quot;High-Res&quot;, &quot;sorry&quot;: &quot;Sorry...&quot;, &quot;could_not_identify_foreground&quot;: &quot;Could not identify foreground&quot;, &quot;please_select_supported_foreground&quot;: &quot;Please select an image with a clear distinction between foreground and background. For instance, try a photo of a person, product, animal, car or another object.&quot;, &quot;example_gallery&quot;: &quot;Example Gallery&quot;, &quot;photo_recommendations&quot;: &quot;Photo Recommendations&quot;, &quot;constantly_improving&quot;: &quot;We are constantly working on supporting more images.&quot;, &quot;want_to_help&quot;: &quot;Want to help us improve by contributing this image to teach the Artificial Intelligence?&quot;, &quot;help_us_improve&quot;: &quot;Help us improve&quot;, &quot;contribute_image&quot;: &quot;Contribute image&quot;, &quot;good_quality&quot;: &quot;Good Quality&quot;, &quot;best_quality&quot;: &quot;Best Quality&quot;, &quot;up_to_025_megapixels&quot;: &quot;up to 0.25 megapixels&quot;, &quot;up_to_x_megapixels&quot;: &quot;up to 50 megapixels&quot;, &quot;download_high_res&quot;: &quot;Download HD&quot;, &quot;please_upload_higher_resolution&quot;: &quot;Please upload a higher resolution image or download the preview image.&quot;, &quot;signed_in&quot;: false, &quot;eraseVideoAssetPath&quot;: &quot;/_reference/assets/erase-ffdba771b54f7f25a2d92f17a72122236a425dde5fed0ddaa156edb4ca257c49.mp4&quot;, &quot;restoreVideoAssetPath&quot;: &quot;/_reference/assets/restore-f30f9779fe35753642e226d8bf0ef4dcbbd4513e9b12430a2a35f24d8daede38.mp4&quot;, &quot;zoom_events&quot;: false, &quot;max_file_size_limit_mb&quot;: &quot;22&quot;, &quot;skip_to_main_link&quot;: &quot;Skip to main content&quot;}" name="upload-page:t"/>
+
+
+
+
+<script crossorigin="anonymous" src="/_reference/vite/assets/application-796ee0a1.js" type="module"></script><link as="script" crossorigin="anonymous" href="/_reference/vite/assets/index-7709b348.js" rel="modulepreload"/>
+<link as="script" crossorigin="anonymous" href="/_reference/vite/assets/index-d39b1a97.js" rel="modulepreload"/><link href="/_reference/vite/assets/application-93daca53.css" media="screen" rel="stylesheet"/>
+<link href="/_reference/vite/assets/index-373704d8.css" media="screen" rel="stylesheet"/>
+<link href="/_reference/vite/assets/application-fc7a30a2.css" media="screen" rel="stylesheet"/>
+
+
+<link rel="stylesheet" href="/replica.css"><script src="/replica.js"></script><script src="/engine.js"></script></head>
+<body class="pages_dpa">
+<!-- Skip to main content link - must be first focusable element -->
+<a class="skip-to-main" href="#page-content">Skip to main content</a>
+<div id="app">
+
+<div class="prism">
+<navbar :black-friday="false" :signed-in="false" account-url="/replica-account" api-url="/api" bulk-editing-url="/f/batch-editing" contact-sales-url="/enterprise/contact" credits-info-url="/credits_info" display-name="" email="" help-center-url="/help" initals="" integrations-url="/i/overview" login-url="/replica-account" logout-url="/auth" new-image-url="/upload" pricing-url="/pricing" resources-url="/resources" root-url="/" signup-url="/replica-account" tools-url="/tools-api"></navbar>
+</div>
+<div class="replica-directory replica-warn">Captured reference document. This independent site does not submit images to remove.bg. <a href="/replica-coverage">Service details</a>.</div><main class="" id="page-content" tabindex="-1">
+<div class="prism">
+<alert-banner></alert-banner>
+<div class="relative z-20" id="flashes">
+</div>
+</div>
+<section class="header header-backdrop header-backdrop-blue position-relative overflow-hidden"><div class="container"><div class="d-none d-md-block sprite sprite-circle-bottom" style="position: absolute; top: 50%; left: 0; color: #E7F5F8; opacity: 0.5;"></div><svg class="d-none d-md-block sprite sprite-dots" height="146" style="position: absolute; left: 30px; top: 50%; color: #D2C2D0;" version="1.1" viewbox="0 0 192 146" width="192" xmlns="http://www.w3.org/2000/svg"><circle cx="2" cy="2" fill="currentColor" r="1.5"></circle><circle cx="2" cy="25" fill="currentColor" r="1.5"></circle><circle cx="2" cy="48" fill="currentColor" r="1.5"></circle><circle cx="2" cy="71" fill="currentColor" r="1.5"></circle><circle cx="2" cy="94" fill="currentColor" r="1.5"></circle><circle cx="2" cy="117" fill="currentColor" r="1.5"></circle><circle cx="2" cy="140" fill="currentColor" r="1.5"></circle><circle cx="25" cy="2" fill="currentColor" r="1.5"></circle><circle cx="25" cy="25" fill="currentColor" r="1.5"></circle><circle cx="25" cy="48" fill="currentColor" r="1.5"></circle><circle cx="25" cy="71" fill="currentColor" r="1.5"></circle><circle cx="25" cy="94" fill="currentColor" r="1.5"></circle><circle cx="25" cy="117" fill="currentColor" r="1.5"></circle><circle cx="25" cy="140" fill="currentColor" r="1.5"></circle><circle cx="48" cy="2" fill="currentColor" r="1.5"></circle><circle cx="48" cy="25" fill="currentColor" r="1.5"></circle><circle cx="48" cy="48" fill="currentColor" r="1.5"></circle><circle cx="48" cy="71" fill="currentColor" r="1.5"></circle><circle cx="48" cy="94" fill="currentColor" r="1.5"></circle><circle cx="48" cy="117" fill="currentColor" r="1.5"></circle><circle cx="48" cy="140" fill="currentColor" r="1.5"></circle><circle cx="71" cy="2" fill="currentColor" r="1.5"></circle><circle cx="71" cy="25" fill="currentColor" r="1.5"></circle><circle cx="71" cy="48" fill="currentColor" r="1.5"></circle><circle cx="71" cy="71" fill="currentColor" r="1.5"></circle><circle cx="71" cy="94" fill="currentColor" r="1.5"></circle><circle cx="71" cy="117" fill="currentColor" r="1.5"></circle><circle cx="71" cy="140" fill="currentColor" r="1.5"></circle><circle cx="94" cy="2" fill="currentColor" r="1.5"></circle><circle cx="94" cy="25" fill="currentColor" r="1.5"></circle><circle cx="94" cy="48" fill="currentColor" r="1.5"></circle><circle cx="94" cy="71" fill="currentColor" r="1.5"></circle><circle cx="94" cy="94" fill="currentColor" r="1.5"></circle><circle cx="94" cy="117" fill="currentColor" r="1.5"></circle><circle cx="94" cy="140" fill="currentColor" r="1.5"></circle><circle cx="117" cy="2" fill="currentColor" r="1.5"></circle><circle cx="117" cy="25" fill="currentColor" r="1.5"></circle><circle cx="117" cy="48" fill="currentColor" r="1.5"></circle><circle cx="117" cy="71" fill="currentColor" r="1.5"></circle><circle cx="117" cy="94" fill="currentColor" r="1.5"></circle><circle cx="117" cy="117" fill="currentColor" r="1.5"></circle><circle cx="117" cy="140" fill="currentColor" r="1.5"></circle><circle cx="140" cy="2" fill="currentColor" r="1.5"></circle><circle cx="140" cy="25" fill="currentColor" r="1.5"></circle><circle cx="140" cy="48" fill="currentColor" r="1.5"></circle><circle cx="140" cy="71" fill="currentColor" r="1.5"></circle><circle cx="140" cy="94" fill="currentColor" r="1.5"></circle><circle cx="140" cy="117" fill="currentColor" r="1.5"></circle><circle cx="140" cy="140" fill="currentColor" r="1.5"></circle><circle cx="163" cy="2" fill="currentColor" r="1.5"></circle><circle cx="163" cy="25" fill="currentColor" r="1.5"></circle><circle cx="163" cy="48" fill="currentColor" r="1.5"></circle><circle cx="163" cy="71" fill="currentColor" r="1.5"></circle><circle cx="163" cy="94" fill="currentColor" r="1.5"></circle><circle cx="163" cy="117" fill="currentColor" r="1.5"></circle><circle cx="163" cy="140" fill="currentColor" r="1.5"></circle><circle cx="186" cy="2" fill="currentColor" r="1.5"></circle><circle cx="186" cy="25" fill="currentColor" r="1.5"></circle><circle cx="186" cy="48" fill="currentColor" r="1.5"></circle><circle cx="186" cy="71" fill="currentColor" r="1.5"></circle><circle cx="186" cy="94" fill="currentColor" r="1.5"></circle><circle cx="186" cy="117" fill="currentColor" r="1.5"></circle><circle cx="186" cy="140" fill="currentColor" r="1.5"></circle><circle cx="209" cy="2" fill="currentColor" r="1.5"></circle><circle cx="209" cy="25" fill="currentColor" r="1.5"></circle><circle cx="209" cy="48" fill="currentColor" r="1.5"></circle><circle cx="209" cy="71" fill="currentColor" r="1.5"></circle><circle cx="209" cy="94" fill="currentColor" r="1.5"></circle><circle cx="209" cy="117" fill="currentColor" r="1.5"></circle><circle cx="209" cy="140" fill="currentColor" r="1.5"></circle></svg><div class="d-none d-md-block sprite sprite-triangle-equi" style="position: absolute; right: 10%; top: 17%; color: #F2FAFB; opacity: 0.3; transform: scale(0.35);"></div><svg class="d-none d-md-block sprite sprite-dots" height="146" style="position: absolute; bottom: 60px; right: 0; color: #D2C2D0;" version="1.1" viewbox="0 0 192 146" width="192" xmlns="http://www.w3.org/2000/svg"><circle cx="2" cy="2" fill="currentColor" r="1.5"></circle><circle cx="2" cy="25" fill="currentColor" r="1.5"></circle><circle cx="2" cy="48" fill="currentColor" r="1.5"></circle><circle cx="2" cy="71" fill="currentColor" r="1.5"></circle><circle cx="2" cy="94" fill="currentColor" r="1.5"></circle><circle cx="2" cy="117" fill="currentColor" r="1.5"></circle><circle cx="2" cy="140" fill="currentColor" r="1.5"></circle><circle cx="25" cy="2" fill="currentColor" r="1.5"></circle><circle cx="25" cy="25" fill="currentColor" r="1.5"></circle><circle cx="25" cy="48" fill="currentColor" r="1.5"></circle><circle cx="25" cy="71" fill="currentColor" r="1.5"></circle><circle cx="25" cy="94" fill="currentColor" r="1.5"></circle><circle cx="25" cy="117" fill="currentColor" r="1.5"></circle><circle cx="25" cy="140" fill="currentColor" r="1.5"></circle><circle cx="48" cy="2" fill="currentColor" r="1.5"></circle><circle cx="48" cy="25" fill="currentColor" r="1.5"></circle><circle cx="48" cy="48" fill="currentColor" r="1.5"></circle><circle cx="48" cy="71" fill="currentColor" r="1.5"></circle><circle cx="48" cy="94" fill="currentColor" r="1.5"></circle><circle cx="48" cy="117" fill="currentColor" r="1.5"></circle><circle cx="48" cy="140" fill="currentColor" r="1.5"></circle><circle cx="71" cy="2" fill="currentColor" r="1.5"></circle><circle cx="71" cy="25" fill="currentColor" r="1.5"></circle><circle cx="71" cy="48" fill="currentColor" r="1.5"></circle><circle cx="71" cy="71" fill="currentColor" r="1.5"></circle><circle cx="71" cy="94" fill="currentColor" r="1.5"></circle><circle cx="71" cy="117" fill="currentColor" r="1.5"></circle><circle cx="71" cy="140" fill="currentColor" r="1.5"></circle><circle cx="94" cy="2" fill="currentColor" r="1.5"></circle><circle cx="94" cy="25" fill="currentColor" r="1.5"></circle><circle cx="94" cy="48" fill="currentColor" r="1.5"></circle><circle cx="94" cy="71" fill="currentColor" r="1.5"></circle><circle cx="94" cy="94" fill="currentColor" r="1.5"></circle><circle cx="94" cy="117" fill="currentColor" r="1.5"></circle><circle cx="94" cy="140" fill="currentColor" r="1.5"></circle><circle cx="117" cy="2" fill="currentColor" r="1.5"></circle><circle cx="117" cy="25" fill="currentColor" r="1.5"></circle><circle cx="117" cy="48" fill="currentColor" r="1.5"></circle><circle cx="117" cy="71" fill="currentColor" r="1.5"></circle><circle cx="117" cy="94" fill="currentColor" r="1.5"></circle><circle cx="117" cy="117" fill="currentColor" r="1.5"></circle><circle cx="117" cy="140" fill="currentColor" r="1.5"></circle><circle cx="140" cy="2" fill="currentColor" r="1.5"></circle><circle cx="140" cy="25" fill="currentColor" r="1.5"></circle><circle cx="140" cy="48" fill="currentColor" r="1.5"></circle><circle cx="140" cy="71" fill="currentColor" r="1.5"></circle><circle cx="140" cy="94" fill="currentColor" r="1.5"></circle><circle cx="140" cy="117" fill="currentColor" r="1.5"></circle><circle cx="140" cy="140" fill="currentColor" r="1.5"></circle><circle cx="163" cy="2" fill="currentColor" r="1.5"></circle><circle cx="163" cy="25" fill="currentColor" r="1.5"></circle><circle cx="163" cy="48" fill="currentColor" r="1.5"></circle><circle cx="163" cy="71" fill="currentColor" r="1.5"></circle><circle cx="163" cy="94" fill="currentColor" r="1.5"></circle><circle cx="163" cy="117" fill="currentColor" r="1.5"></circle><circle cx="163" cy="140" fill="currentColor" r="1.5"></circle><circle cx="186" cy="2" fill="currentColor" r="1.5"></circle><circle cx="186" cy="25" fill="currentColor" r="1.5"></circle><circle cx="186" cy="48" fill="currentColor" r="1.5"></circle><circle cx="186" cy="71" fill="currentColor" r="1.5"></circle><circle cx="186" cy="94" fill="currentColor" r="1.5"></circle><circle cx="186" cy="117" fill="currentColor" r="1.5"></circle><circle cx="186" cy="140" fill="currentColor" r="1.5"></circle><circle cx="209" cy="2" fill="currentColor" r="1.5"></circle><circle cx="209" cy="25" fill="currentColor" r="1.5"></circle><circle cx="209" cy="48" fill="currentColor" r="1.5"></circle><circle cx="209" cy="71" fill="currentColor" r="1.5"></circle><circle cx="209" cy="94" fill="currentColor" r="1.5"></circle><circle cx="209" cy="117" fill="currentColor" r="1.5"></circle><circle cx="209" cy="140" fill="currentColor" r="1.5"></circle></svg><div class="d-none d-md-block sprite sprite-circle" style="position: absolute; right: -50px; bottom: 30px; color: #D7E4F2; opacity: 0.3; transform: scale(1.4);"></div>
+<h1>
+    Data Processing Addendum
+  </h1>
+<p class="lead">
+    Last updated: 08 January 2024
+  <p>
+</p></p></div></section>
+<div class="container mb-5" style="max-width: 80ch">
+<div class="card card-with-shadow text-layout-card">
+<div class="card-body">
+<p>This Data Processing Addendum with its appendices (together, this "<strong>DPA</strong>") is incorporated into the Operator General Terms and Conditions of each Service (or other mutually executed written agreement) between the entity identified as the Customer (“<strong>Customer</strong>”) and <strong>Canva Austria GmbH </strong>("<strong>Operator</strong>") governing Customer’s access to and use of any Service of the Operator (the “<strong>Agreement</strong>”). This DPA applies to each of our Services including remove.bg, Unscreen and Designify.</p>
+<p>In the course of providing the Service to Customer pursuant to the Agreement, Operator may process Customer Personal Data (as defined below) on behalf of Customer. This DPA reflects the parties’ agreement with respect to the Processing of Customer Personal Data that is subject to Applicable Privacy Laws (as defined below). This DPA applies where and to the extent that Operator is acting as a Processor or service provider (of Customer Personal Data on behalf of Customer under the Agreement. This DPA is effective as of the effective date of the Agreement.</p>
+<p>In the event of any conflict between this DPA and the Agreement, this DPA shall prevail to the extent of such conflict.</p>
+<h2>1. Definitions and interpretation</h2>
+<p>In this Addendum, the following terms shall have the following meanings:</p>
+<ol class="default-list">
+<li>"<strong>Applicable Privacy Laws</strong>" means all worldwide data protection and privacy laws and regulations directly applicable to the Processing of Customer Personal Data under the Agreement, including European Privacy Laws; the California Consumer Privacy Act of 2018 and its regulations (the ‘<strong>CCPA</strong>’); and the Australian Privacy Act 1988 (Cth); in each case as amended, superseded or replaced from time to time.</li>
+<li>‘<strong>Customer Personal Data</strong>’ means Personal Data that has been provided by or for the Customer to the Service or collected and Processed by or for the Customer through the Service.</li>
+<li>"<strong>Data Subject</strong>" means an identified or identifiable individual whose Personal Data is processed.</li>
+<li>"<strong>European Privacy Laws</strong>" means: (i) Regulation 2016/679 of the European Parliament and of the Council on the protection of natural persons with regard to the Processing of Personal Data and on the free movement of such data (General Data Protection Regulation) (the "<strong>GDPR</strong>"); (ii) the GDPR as incorporated into United Kingdom domestic law pursuant to Section 3 of the European Union (Withdrawal) Act 2018 (the "<strong>UK GDPR</strong>"); (iii) the Swiss Federal Data Protection Act of 19 June 1992 and its corresponding ordinances (the "<strong>Swiss DPA</strong>"); (iv) EU Directive 2002/58/EC on Privacy and Electronic Communications; and (v) any national law made under or pursuant to items (i) – (iv); in each case as amended, superseded or replaced from time to time.</li>
+<li>"<strong>Personal Data</strong>" means any information relating to an identified or identifiable individual or any other information defined as 'personal data' or 'personal information' under Applicable Privacy Laws.</li>
+<li>"<strong>Restricted Transfer</strong>" means (i) where the GDPR applies, a transfer of Personal Data from the EEA to a country outside the EEA which is not subject to an adequacy determination by the European Commission; (ii) where the UK GDPR applies, a transfer of Personal Data from the UK to any other country which is not based on adequacy regulations pursuant to Section 17A of the UK GDPR; and (iii) where the Swiss DPA applies, a transfer of Personal Data to a country outside of Switzerland which is not included on the list of adequate jurisdictions published by the Swiss Federal Data Protection and Information Commissioner.</li>
+<li>“<strong>Security Incident</strong>” means a breach of Operator’s security leading to the accidental or unlawful destruction, loss, alteration, unauthorised disclosure of, or access to, Customer Personal Data.</li>
+<li>The terms "<strong>Controller</strong>", "<strong>Processor</strong>", "<strong>Data Subject</strong>" and "<strong>Processing</strong>" have the meanings given to them in Applicable Privacy Laws or, if not defined therein, the GDPR (and "<strong>process</strong>", "<strong>processes</strong>" and "<strong>processed</strong>" shall be interpreted accordingly) and the terms "<strong>Business</strong>" and "<strong>Service Provider</strong>" have the meanings given to them in the CCPA.</li>
+</ol>
+<p>Any capitalised terms used but not defined in this DPA shall have the meanings given to them under the Agreement.</p>
+<h2>2. Processing of Personal Data</h2>
+<ol class="default-list">
+<li>
+<em>2.1 <u>Description of the Processing:</u></em>
+          The type of Customer Personal Data processed pursuant to this DPA and the subject matter, duration, nature and purpose of the Processing, and the categories of data subjects, are described in Annex 1.B.
+        </li>
+<li>
+<em>2.2 <u>Relationship of the parties:</u></em>
+          Customer is a Controller or Business (as applicable) of the Customer Personal Data and Operator shall process the Customer Personal Data solely as a Processor or Service Provider (as applicable) on behalf of Customer. Where the concepts of Controller and Processor are not expressly contemplated by Applicable Privacy Laws, the parties’ obligations in connection with this DPA shall be interpreted under those Applicable Privacy Laws to align as closely as possible with the scope of those roles while still complying fully with those Applicable Privacy Laws.
+        </li>
+<li>
+<em>2.3 <u>Purpose limitation:</u></em>
+          Operator will process Customer Personal Data in accordance with the requirements of Applicable Privacy Laws binding on it in the performance of this DPA. Operator shall Process the Customer Personal Data as necessary to perform its obligations under the Agreement and strictly in accordance with the documented instructions of Customer (as set out in the Agreement, including this DPA, the Order(s) and the Customer’s configuration of any settings, or as otherwise agreed in writing between the parties) (the “<strong>Permitted Purpose</strong>”). Operator shall not: (i) retain, use, disclose or otherwise process the Customer Personal Data for any purpose other than the Permitted Purpose (including for its own commercial purpose), except where otherwise required by any law applicable to Operator or, (ii) "sell" the Customer Personal Data within the meaning of the CCPA or otherwise. Operator shall immediately inform Customer if it becomes aware that Customer's Processing instructions infringe Applicable Privacy Laws but without obligation to actively monitor Customer's compliance with Applicable Privacy Laws. The parties acknowledge that Customer's transfer of Customer Personal Data to Operator is not a "sale" of Personal Data within the meaning of Applicable Privacy Laws and Operator provides no monetary or other valuable consideration to Customer in exchange for the Customer Personal Data.
+        </li>
+<li>
+<em>2.4 <u>Customer’s responsibilities:</u></em>
+          Customer shall, in its use of the Service, Process Customer Personal Data in accordance with the requirements of Applicable Privacy Laws. Customer’s instructions for the Processing of Personal Data shall comply with Applicable Privacy Laws, including any applicable requirements to provide notice to Data Subjects of the use of Operator as Data Processor. Customer shall have sole responsibility for the accuracy, quality, and legality of Customer Personal Data and the means by which Customer acquired Customer Personal Data. Customer shall ensure that the Customer is entitled to transfer the relevant Customer Personal Data to Operator so that Operator and its Sub-processors may lawfully use, process and transfer the Customer Personal Data in accordance with this DPA and the Agreement on Customer’s and its Affiliates’ behalf.
+        </li>
+<li>
+<em>2.5 <u>Confidentiality of Processing:</u></em>
+          Operator shall ensure that any person that it authorises to process the Personal Data (including Operator's staff, agents and subcontractors) (an "<strong>Authorised Person</strong>") shall be subject to a duty of confidentiality (whether a contractual duty or a statutory duty).
+        </li>
+<li>
+<em>2.6 <u>Security:</u></em>
+          Operator shall implement appropriate technical and organisational measures designed to protect the Customer Personal Data from the accidental or unlawful destruction, loss, alteration, unauthorised disclosure of, access to Customer Personal Data. Such measures shall include the measures identified at <strong>Annex 2 </strong>(the "<strong>Security Measures</strong>"). Customer acknowledges that Operator may update or modify the Security Measures from time to time provided it will not materially reduce the overall protections provided herein.
+        </li>
+<li>
+<em>2.7 <u>Subprocessing:</u></em>
+</li>
+<li><em>2.7.a Appointment of Subprocessors.</em> Customer generally authorises Operator to engage third party Processors (<strong>"Subprocessors"</strong>) in accordance with the terms of this Section 2.7 and approves Operator’s use of the Subprocessors listed in the Subprocessors List to process the Customer Personal Data for the Permitted Purpose provided that (i) Operator has entered into a written agreement with each Subprocessor containing substantially the same standard of protection of Personal Data provided under this DPA, to the extent applicable to the nature of the Service provided by such Subprocessor, and (ii) Operator remains liable for any breach of this DPA that is caused by the acts or omissions of its Supbrocessors to the same extent Operator would be liable if it had caused the breach itself.</li>
+<li><em>2.7.b Identification of Subprocessors.</em> Operator will maintain an up-to-date list of Subprocessor <a href="/subprocessors">here</a> (“<strong>Subprocessors List</strong>”). Operator shall update the Subprocessor List with any new and replacement Subprocessor to be appointed at least fourteen (14) days prior to the date on which any new and replacement Subprocessor commences Processing Customer Personal Data. The Subprocessor List contains a mechanism for Customer to subscribe to notifications of new and replacement Subprocessor. The Customer may sign up to receive email notification of such changes on the Subprocessor List (a ‘Change Notice’).</li>
+<li>
+<em>2.7.c Objections to Subprocessors.</em> If Customer objects within 14 days of a Change Notice by sending an email to the Service (Remove.bg: to any change regarding a Subprocessor, Operator will use reasonable efforts to make available to Customer a change in the Service or recommend a commercially reasonable change to Customer’s configuration or use of the Service to avoid Processing of Personal Data by the objected-to new Subprocessor without unreasonably burdening Customer. If Operator is unable to make available such change within a reasonable period of time, which shall not exceed fourteen (14) days, Operator will have the right to terminate the applicable Order Form(s) with respect to those Service which cannot be provided by Operator without the use of the objected Subprocessor by providing written notice to Customer and Operator will refund to Customer any prepaid fees covering the remainder of the term of the Order Form(s) following the effective date of termination with respect to such terminated Service.
+          <a href="mailto:team@remove.bg" target="_blank"> <span>team@remove.bg</span> </a>
+          , Unscreen:
+          <a href="mailto:support@unscreen.com" target="_blank"> <span>support@unscreen.com</span> </a>
+          , or Designify:
+          <a href="mailto:support@designify.com" target="_blank"> <span>support@designify.com</span> </a>
+          )
+        </li>
+<li>
+<em>2.8 <u>International transfers:</u></em>
+          Customer acknowledges that Operator and its Sub-Processors may Process Customer Data in countries that are outside of the EEA, United Kingdom and Switzerland. Where a Restricted Transfer is made, Operator shall take such measures as are necessary to ensure the transfer is made in compliance with Applicable Privacy Laws.
+        </li>
+<li>
+<em>2.9 <u>Cooperation and Data Subjects' rights:</u></em>
+          Operator shall, to the extent legally permitted, and taking into account the nature of the Processing, assist Customer by appropriate technical and organizational measures, insofar as this is reasonably possible, for the fulfilment of Customer’s obligation to respond to: (i) any request from a Data Subject to exercise any of its rights under Applicable Privacy Laws (including its rights of access, correction, objection, erasure and data portability, as applicable); and (ii) any other correspondence, enquiry or complaint received from a Data Subject, regulator or other third party in connection with Operator's Processing of the Customer Personal Data. In the event that any such request, correspondence, enquiry or complaint is made directly to Operator, Operator shall promptly inform Customer providing full details of the same.
+        </li>
+<li>
+<em>2.10 <u>Data Protection Impact Assessment:</u></em>
+          Taking into the nature of the Processing and the information available to Operator, Operator shall, to the extent legally required to do do, provide Customer with reasonable cooperation and assistance as Customer may require in order to comply with its obligation under Applicable Privacy Laws to conduct data protection impact assessments and, if necessary, to consult with its relevant data protection authority related to the Customers’ use of the Service, to the extent Customer does not otherwise have access to that information.
+        </li>
+<li>
+<em>2.11 <u>Security Incidents:</u></em>
+          Upon becoming aware of a Security Incident, Operator shall inform Customer without undue delay. Such notice will, as required under Applicable Privacy Laws and taking into account the nature of the Processing, provide the details of the Security Incident to the extent such information is reasonably available to Operator. Operator shall further take all such measures and actions as are reasonably necessary to remedy or mitigate the effects of the Security Incident and keep Customer informed of all material developments in connection with the Security Incident. Customer will not communicate or publish any notice or admission of liability concerning any Security Incident which directly or indirectly identifies Operator (including in any legal proceeding or in any notification to regulatory authorities or affected Data Subjects) without Operator's prior approval, unless Customer is compelled to do so under applicable law. In any event, Customer shall provide Operator with reasonable prior written notice of any such communication or publication.
+        </li>
+<li>
+<em>2.12 <u>Deletion or return of Data:</u></em>
+          Upon termination or expiry of the Agreement, Operator shall (at Customer's election) destroy or return to Customer all Personal Data (including all copies of the Personal Data) in its possession or control. This requirement shall not apply to the extent that Operator is required by any law to retain some or all of the Customer Personal Data, in which event Operator shall isolate and protect the Processing Data from any further Processing except to the extent required by such law until deletion is possible.
+        </li>
+<li>
+<em>2.13 <u>Audit:</u></em>
+          Operator shall respond to any written audit questions concerning its compliance with this Data Processing Addendum that are submitted to it by Customer, provided that Customer shall not exercise this right more than once per year.
+        </li>
+<li>
+<em>2.14 <u>Liability:</u> </em>
+            Customer acknowledges and agrees that any liability arising under this DPA shall be subject to the limitations and exclusions of liability set out in the Agreement.</li>
+<li>
+<em>2.15 <u>Duration:</u></em>
+          The terms of this DPA will remain in force upon expiration or termination of the Agreement.
+        </li>
+</ol>
+<h2>ANNEXES</h2>
+<h3>ANNEX I. A. LIST OF PARTIES</h3>
+<p>
+<strong>Data Controller:</strong>
+</p>
+<p>Name: As provided in the Agreement</p>
+<p>Address: As provided in the Agreement</p>
+<p>Contact person’s name, position and contact details: As provided in the Agreement</p>
+<p>Activities relevant to the data transferred under these Clauses: The Data Controller is a customer of the Data Processor and utilising the data importer’s Service for editing photos and videos, automated background removal for pictures and videos and labels annotations.</p>
+<p>
+<strong>Data Processor:</strong>
+</p>
+<p>Name: Canva Austria GmbH</p>
+<p>Address: Ungargasse 37/BT1/3.3, 1030 Wien, Austria</p>
+<p>Contact person’s name, position and contact details: As provided in the Agreement</p>
+<p>Activities relevant to the data transferred under these Clauses: The Data Processor operates a Service for editing photos and videos, automated background removal for pictures and videos and labels annotations.</p>
+<strong>ANNEX 1.B. DESCRIPTION OF PROCESSING</strong>
+<div>
+<table class="table">
+<tbody>
+<tr>
+<td>Information</td>
+<td>Description</td>
+</tr>
+<tr>
+<td>Categories of data subjects:</td>
+<td>The Customer may submit Personal Data to the Service to the extent determined and controlled by the Customer, which shall be limited to Personal Data relating to the following categories of Data Subjects:(i) Employees, agents, advisors, contractors and freelancers of the Data Controller who are Users of the Services (who are natural persons); and(ii) Third party individuals whose information is included in the content uploaded by the Customer onto the Services</td>
+</tr>
+<tr>
+<td>Categories of personal data:</td>
+<td>
+                The Customer may submit Personal Data to the Service to the extent determined and controlled by the Customer, which shall be limited to:
+                <ul>
+<li>Access credentials of Users</li>
+<li>Contact details of Business Users (e.g. name, email address, phone number)</li>
+<li>Content (including images or videos) uploaded to the Service in an electronic form which may contain Personal Data</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td>Nature of the processing:</td>
+<td>Operator will Process Personal Data in the course of providing the Service pursuant to the terms of the Agreement.</td>
+</tr>
+<tr>
+<td>Period for which the personal data will be retained, or, if that is not possible, the criteria used to determine that period:</td>
+<td>The personal data will be retained until termination or expiry of the Agreement, in accordance with Section 2.13 of the Addendum.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3>ANNEX 2 - TECHNICAL AND ORGANISATIONAL MEASURES INCLUDING TECHNICAL AND ORGANISATIONAL MEASURES TO ENSURE THE SECURITY OF THE DATA</h3>
+<p>This describes the minimum security standards that Operator applies to Customer Data received under the Services under the Agreement.</p>
+<ul>
+<li>
+<strong>1. Measures of pseudonymisation and encryption of personal data</strong><br/>
+<p>Operator encrypts Data transmitted between customers and the Operator application over public networks using TLS 1.2 or higher. Customer Data stored on Operator’s servers is encrypted using AES 256 or stronger.</p>
+</li>
+<li>
+<strong>2. Measures for ensuring ongoing confidentiality, integrity, availability and resilience of processing systems and services</strong><br/>
+<p>Operator has personnel responsible for oversight of security and privacy. Operator has a business continuity plan designed to maintain service and/or recovery from reasonably foreseeable emergency situations or disasters. Customer Data is securely backed up on a regular basis.</p>
+</li>
+<li>
+<strong>3. Measures for ensuring the ability to restore the availability and access to personal data in a timely manner in the event of a physical or technical incident</strong><br/>
+<p>In order to support availability of the service, Operator utilises Google Cloud Platform (‘GCP’) auto scaling, GCP availability zones, extensive application and infrastructure monitoring.</p>
+<p>Operator maintains backups of the data stores, including Customer Data, that support the core functionalities of Operator application. Backups are stored in a location geographically-separated from the primary data storage location.</p>
+<p>Operator maintains a security incident response capability that includes a documented Personal Data Incident Response Plan for security incidents involving Data. This defines how we contain, respond, assess, communicate incidents, as well as roles and responsibilities of Operator personnel and a requirement for post-incident reviews.</p>
+</li>
+<li>
+<strong>4. Processes for regularly testing, assessing and evaluating the effectiveness of technical and organisational measures in order to ensure the security of the processing</strong><br/>
+<p>Operator employs a third-party application vulnerability scanning service and runs a public bug bounty program of its applications and infrastructure.</p>
+</li>
+<li>
+<strong>5. Measures for user identification and authorisation</strong><br/>
+<p>Where a Customer’s account contains a password for authentication, Operator stores the password salted and hashed using an industry-standard password hashing function.</p>
+</li>
+<li>
+<strong>6. Measures for the protection of data during transmission</strong><br/>
+<p>Operator encrypts Data transmitted between customers and the Operator application over public networks using TLS 1.2 or higher. Customer Data stored on Operator’s servers is encrypted using AES 256 or stronger.</p>
+</li>
+<li>
+<strong>7. Measures for the protection of data during storage</strong><br/>
+<p>
+            Operator Services are hosted on Google Cloud Platform (‘GCP’). The Customer Data stored within GCP is encrypted at all times. More information about GCP security is available at
+            <a href="https://cloud.google.com/architecture#security" target="_blank"> https://cloud.google.com/architecture#security </a>.
+          </p>
+<p>Operator encrypts Data transmitted between customers and the Operator application over public networks using TLS 1.2 or higher. Customer Data stored on Operator’s servers is encrypted using AES 256 or stronger.</p>
+</li>
+<li>
+<strong>8. Measures for ensuring physical security of locations at which personal data are processed</strong><br/>
+<p>
+            The Operator Service hosted on Google Cloud Platform (‘GCP’) data servers are protected by the physical, environmental and infrastructure controls of GCP. GCP is ISO/IEC 27001 compliant. As such, Operator relies on the physical, environmental and infrastructure controls of GCP. Detailed information about GCP security is available at
+            <a href="https://cloud.google.com/architecture#security" target="_blank"> https://cloud.google.com/architecture#security </a>.
+          </p>
+<p>Operator periodically reviews certifications and third-party attestations provided by GCP relating to the effectiveness of its data center controls.</p>
+</li>
+<li>
+<strong>9. Measures for ensuring events logging</strong><br/>
+<p>Operator maintains application and infrastructure security audit logs. Audit logs are analysed to detect anomalous activity.</p>
+</li>
+<li>
+<strong>10. Measures for ensuring system configuration, including default configuration</strong><br/>
+<p>Operator hardens its server infrastructure using a hardening standard based on a common industry standard. Operator applies security patches to its servers in accordance with a standard vulnerability management process.</p>
+</li>
+<li>
+<strong>11. Measures for internal IT and IT security governance and management</strong><br/>
+<p>Operator maintains internal policies on the acceptable use of IT systems and general information security. Operator staff personnel with access to Customer Data must complete new hire security awareness training, as well as annual refresher, that includes the protection of such information.</p>
+<p>Operator has established and will maintain procedures for password management for its personnel, designed to ensure passwords are personal to each individual, and inaccessible to unauthorized persons, including at minimum:</p>
+<ul class="default-list">
+<li>cryptographically protecting passwords when stored in computer systems or in transit over the network;</li>
+<li>altering default passwords from vendors; and</li>
+<li>education on good password practices.</li>
+</ul>
+<p>Operator personnel  access to production infrastructure requires multi-factor authentication (MFA). Operator personnel  are subject to confidentiality obligations and a Personal Data Handling Policy.</p>
+</li>
+<li>
+<strong>12. Measures for certification/assurance of processes and products</strong><br/>
+<p>
+           The Operator Service, hosted on Google Cloud Platform (‘GCP’) data servers, are protected by the physical, environmental and infrastructure controls of GCP. GCP is ISO/IEC 27001 compliant. Detailed information about GCP security is available at
+            <a href="https://cloud.google.com/architecture#security" target="_blank"> https://cloud.google.com/architecture#security </a>. Operator periodically reviews certifications and third-party attestations provided by GCP relating to the effectiveness of its data center controls.
+          </p>
+</li>
+<li>
+<strong>13. Measures for ensuring data minimisation</strong><br/>
+<p>Operator minimises the Data it requires from Customers to only what is necessary to provide the service requested. When using the Services, the Customer may submit personal data onto the Services. The Customer determines and controls the personal data that is being inputted onto the Services.</p>
+</li>
+<li>
+<strong>14. Measures for ensuring data quality</strong><br/>
+<p>Operator ensures the quality of its data through verification of emails that sign up to the Operator platform. Operator also allows users to update the information in their accounts themselves or via requests to its customer support function, the Customer Success Team.</p>
+</li>
+<li>
+<strong>15. Measures for ensuring limited data retention</strong><br/>
+<p>Operator maintains a Data Retention Policy setting out the retention periods for various types of data based on legal requirements, justified interests of Operator and the purposes of collection.</p>
+</li>
+<li>
+<strong>16. Measures for ensuring accountability</strong><br/>
+<p>Data Protection Impact Assessments are carried out for high risk processing activities when applicable to the Services and Operator maintains records of its processing activities.</p>
+</li>
+<li>
+<strong>17. Measures for allowing data portability and ensuring erasure</strong><br/>
+<p>Operator has a standard process for deleting Customer Data and enables the download of Customer Data, where necessary.</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</main>
+<div class="vue-component" data-vue-file="./desktop_app_overlay.vue" data-vue-on="{}" data-vue-props='{"t":"{\"header\":\"Tired of uploading file by file?\",\"text\":\"Process any number of files with just one click\",\"link\":\"Get remove.bg for \"}","link":"/windows-mac-linux","icon":"/_reference/assets/batch-8c16cc3d37b4fed06625795493206efb180b02dfce3af2ae614d84bf106ccd52.svg"}'></div>
+<div class="prism d-none-mobile-app">
+<footer class="bg-white w-full">
+<div class="product-hunt-wrapper flex flex-row align-items-center justify-around py-16">
+<div class="flex-grow-1 pr-3 pr-lg-4">
+<div class="border"></div>
+</div>
+<div>
+<a aria-label="View reviews on Product Hunt" href="https://www.producthunt.com/products/remove-bg/reviews?utm_source=badge-product_rating&amp;utm_medium=badge&amp;utm_souce=badge-remove-bg" target="_blank">
+<img alt="" aria-hidden="true" height="108" src="https://api.producthunt.com/widgets/embed-image/v1/product_rating.svg?product_id=104427&amp;theme=neutral" style="width: 242px; height: 108px;" width="242"/>
+</a>
+</div>
+<div class="flex-grow-1 pl-3 pl-lg-4">
+<div class="border"></div>
+</div>
+</div>
+<p-container class="py-16" wide="">
+<p-grid :columns="4" two-col-on-mobile="">
+<ul>
+<li class="pt-6 pb-3">
+<h4 class="font-body mb-0 font-bold text-base text-typo-secondary text-sm">
+                Learn more
+              </h4>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/f/overview">
+                  All features
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/g/photographers">
+                  Photographers
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/g/marketing">
+                  Marketing
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/g/developers">
+                  Developers
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/g/ecommerce">
+                  Ecommerce
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/g/media">
+                  Media
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/g/car-dealerships">
+                  Car Dealerships
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/enterprise/solutions">
+                  Enterprise
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/success_stories">
+                  Success stories
+                </p-nav-link>
+</span>
+</li>
+</ul>
+<ul>
+<li class="pt-6 pb-3">
+<h4 class="font-body mb-0 font-bold text-base text-typo-secondary text-sm">
+                Tools &amp; API
+              </h4>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/api">
+                  API Documentation
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/tools-api">
+                  Integrations, tools &amp; apps
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/a/remove-background-from-image-photoshop-plugin">
+                  Photoshop Extension
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/a/background-remover-windows-mac-linux">
+                  Windows / Mac / Linux
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/a/free-background-remover-app-android">
+                  Android App
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/design_templates">
+                  Design Templates
+                </p-nav-link>
+</span>
+</li>
+</ul>
+<ul>
+<li class="pt-6 pb-3">
+<h4 class="font-body mb-0 font-bold text-base text-typo-secondary text-sm">
+                Support
+              </h4>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/help">
+                  Help &amp; FAQs
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/support">
+                  Contact us
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/refunds">
+                  Refunds
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="http://status.kaleido.ai">
+                  Platform Status
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/resources">
+                  Resources
+                </p-nav-link>
+</span>
+</li>
+</ul>
+<ul>
+<li class="pt-6 pb-3">
+<h4 class="font-body mb-0 font-bold text-base text-typo-secondary text-sm">
+                Company
+              </h4>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/blog">
+                  Blog
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/affiliate/info">
+                  Affiliate Program
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="https://www.designify.com?utm_campaign=rbg+referral&amp;utm_medium=referral&amp;utm_source=rbg+footer">
+                  Create automatic designs
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="https://www.unscreen.com">
+                  Video Background Removal
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="https://www.lifeatcanva.com">
+                  Careers
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/about-us">
+                  About us
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/press">
+                  Press &amp; Partnerships
+                </p-nav-link>
+</span>
+</li>
+</ul>
+</p-grid>
+</p-container>
+<p-wave-section class="bg-typo-secondary" position="start">
+<p-container class="py-16" wide="">
+<div class="flex flex-column lg:flex-row lg:justify-between align-items-center gap-8">
+<div class="flex flex-column flex-lg-row gap-8 justify-between align-items-center w-full">
+<language-picker :current-locale='{"code":"en","name":"English"}' :locales='[{"code":"id","name":"Bahasa Indonesia","url":"/id/dpa"},{"code":"de","name":"Deutsch","url":"/de/dpa"},{"code":"en","name":"English","url":"/dpa"},{"code":"es","name":"Español","url":"/es/dpa"},{"code":"fr","name":"Français","url":"/fr/dpa"},{"code":"it","name":"Italiano","url":"/it/dpa"},{"code":"pt-br","name":"Português","url":"/pt-br/dpa"},{"code":"ru","name":"Русский","url":"/ru/dpa"},{"code":"ko","name":"한국어","url":"/ko/dpa"},{"code":"ja","name":"日本語","url":"/ja/dpa"},{"code":"zh","name":"简体中文","url":"/zh/dpa"},{"code":"zh-tw","name":"繁體中文","url":"/zh-tw/dpa"},{"code":"pl","name":"Polski","url":"/pl/dpa"},{"code":"hu","name":"Magyar","url":"/hu/dpa"},{"code":"th","name":"ภาษาไทย","url":"/th/dpa"},{"code":"da","name":"Dansk","url":"/da/dpa"},{"code":"el","name":"Ελληνικά","url":"/el/dpa"},{"code":"uk","name":"Українська","url":"/uk/dpa"},{"code":"ms","name":"Melayu","url":"/ms/dpa"},{"code":"vi","name":"Tiếng Việt","url":"/vi/dpa"},{"code":"sv","name":"Svenska","url":"/sv/dpa"},{"code":"tr","name":"Türkçe","url":"/tr/dpa"},{"code":"cs","name":"Čeština","url":"/cs/dpa"},{"code":"ro","name":"Română","url":"/ro/dpa"},{"code":"lv","name":"Latviešu","url":"/lv/dpa"},{"code":"fi","name":"Suomi","url":"/fi/dpa"},{"code":"bg","name":"Български","url":"/bg/dpa"},{"code":"sr","name":"Srpski","url":"/sr/dpa"},{"code":"sl","name":"Slovenščina","url":"/sl/dpa"},{"code":"lt","name":"Lietuvių","url":"/lt/dpa"},{"code":"et","name":"Eesti","url":"/et/dpa"},{"code":"nl","name":"Nederlands","url":"/nl/dpa"},{"code":"no","name":"Norsk","url":"/no/dpa"},{"code":"hr","name":"Hrvatski","url":"/hr/dpa"},{"code":"sk","name":"Slovenčina","url":"/sk/dpa"}]' style="margin-right: 0 !important;">
+</language-picker>
+<ul class="flex flex-wrap gap-2 sm:gap-x-3 mb-0">
+<li>
+<p-icon-button :draggable="false" aria-label="Facebook" as="link" href="https://www.facebook.com/removebg" target="_blank"><p-facebook-icon></p-facebook-icon></p-icon-button>
+</li>
+<li>
+<p-icon-button :draggable="false" aria-label="Instagram" as="link" href="https://www.instagram.com/removebg.official" target="_blank"><p-instagram-icon></p-instagram-icon></p-icon-button>
+</li>
+<li>
+<p-icon-button :draggable="false" aria-label="Twitter" as="link" href="https://twitter.com/remove_bg" target="_blank"><p-twitter-icon></p-twitter-icon></p-icon-button>
+</li>
+<li>
+<p-icon-button :draggable="false" aria-label="TikTok" as="link" href="https://www.tiktok.com/@remove.bg_official" target="_blank"><p-tiktok-icon></p-tiktok-icon></p-icon-button>
+</li>
+<li>
+<p-icon-button :draggable="false" aria-label="YouTube" as="link" href="https://www.youtube.com/@removebg.official" target="_blank"><p-youtube-icon></p-youtube-icon></p-icon-button>
+</li>
+<li>
+<p-icon-button :draggable="false" aria-label="LinkedIn" as="link" href="https://www.linkedin.com/showcase/remove-bg" target="_blank"><p-linkedin-icon></p-linkedin-icon></p-icon-button>
+</li>
+</ul>
+</div>
+<div class="flex flex-column-reverse flex-lg-row gap-8 justify-between align-items-center w-full">
+<p class="mt-4 text-xs text-white">© remove.bg, a Canva Austria GmbH brand</p>
+<ul class="flex flex-col lg:flex-row lg:!mt-0 lg:space-x-6 mb-0 align-items-center align-items-lg-start text-xs">
+<li class="flex-shrink: 1; flex-grow:1;">
+<p-nav-link :draggable="false" height="sm" href="/tos" light="">
+                    Terms of Service
+                  </p-nav-link>
+</li>
+<li class="flex-shrink: 1; flex-grow:1;">
+<p-nav-link :draggable="false" height="sm" href="/gtc" light="">
+                    General Terms and Conditions
+                  </p-nav-link>
+</li>
+<li class="flex-shrink: 1; flex-grow:1;">
+<p-nav-link :draggable="false" height="sm" href="/privacy" light="">
+                    Privacy Policy
+                  </p-nav-link>
+</li>
+<li class="flex-shrink: 1; flex-grow:1;">
+<p-nav-link :draggable="false" height="sm" href="/cookies" light="">
+                    Cookie Policy
+                  </p-nav-link>
+</li>
+<li class="flex-shrink: 1; flex-grow:1;">
+<p-nav-link :draggable="false" height="sm" href="/imprint" light="">
+                    Imprint
+                  </p-nav-link>
+</li>
+</ul>
+</div>
+</div>
+</p-container>
+</p-wave-section>
+</footer>
+</div>
+<div class="white-popup mfp-hide" data-controller="improvedialog" id="improvedialog-popup" style="max-width: 580px">
+<h3 class="text-center" style="margin: -20px -20px 25px -20px; padding: 20px 20px 15px 20px; background: #ecf1f9;">
+    Thanks for your feedback!
+  </h3>
+<div data-target="improvedialog.initial">
+<p class="lead">
+      Want to help us improve? <span style="opacity: 0.5;">(optional)</span>
+</p>
+<ul style="list-style-type: none; padding-left: 0px;">
+<li>
+<i class="fas fa-arrow-right" style="margin-right: 5px;"></i>
+        Contribute this image &amp; help us make remove.bg better
+      </li>
+<li>
+<i class="fas fa-arrow-right" style="margin-right: 5px;"></i>
+        Teach the Artificial Intelligence
+      </li>
+<li>
+<i class="fas fa-arrow-right" style="margin-right: 5px;"></i>
+        Get better results for similar images in the future
+      </li>
+</ul>
+<div style="font-size: 80%; margin-top: 15px;">
+<label data-target="improvedialog.terms" style="font-weight: 300">
+<input type="checkbox"/>
+        I agree to the <a href="/ipc" style="color: inherit; text-decoration: underline;" target="_blank">Improvement Program Conditions</a>.*
+      </label>
+<label data-target="improvedialog.remember" style="font-weight: 300">
+<input type="checkbox"/>
+        Remember my decision for future images that I rate negatively
+      </label>
+</div>
+<div class="row" style="text-align: center;">
+<div class="col-md-6">
+<button class="btn btn-outline-primary" data-action="click-&gt;improvedialog#accept" style="margin-top: 15px;">
+          Yes, contribute image
+        </button>
+<div style="font-size: 75%; opacity: 0.75;">
+          Choose if you want us to use this image for quality improvements.
+        </div>
+</div>
+<div class="col-md-6">
+<button class="btn btn-outline-primary" data-action="click-&gt;improvedialog#reject" style="margin-top: 15px;">
+          No, don't contribute
+        </button>
+<div style="font-size: 75%; opacity: 0.75;">
+          Choose if you do NOT want us to use this image for quality improvements.
+        </div>
+</div>
+</div>
+</div>
+<div class="col-md-12 text-center">
+<div data-target="improvedialog.accepted">
+<p class="lead">Your image will be used for future improvements of remove.bg.</p>
+<button class="btn btn-primary">Close</button>
+</div>
+<div data-target="improvedialog.rejected">
+<p class="lead">Your image will NOT be used for future improvements of remove.bg.</p>
+<button class="btn btn-primary">Close</button>
+</div>
+</div>
+</div>
+<div class="vue-component" data-vue-file="./cookies.vue" data-vue-on="{}" data-vue-props='{"renderAs":"banner","hotjarEnabled":true,"country":"PK","explicitConsent":false,"showRejectAll":true,"ip":"182.184.225.82","consentShareSites":[],"cookiePolicyVersion":"2025-08-04","t":"{\"consent\":\"By using remove.bg you agree to the use of cookies. You can find details on how we use cookies in our \\u003ca target=\\\"_blank\\\" href=\\\"/cookies\\\"\\u003eCookie Policy\\u003c/a\\u003e.\",\"eu_consent\":\"We use cookies to improve your experience and for analysis. You can deactivate them anytime.\",\"header\":\"Cookies\",\"open_settings\":\"Information \\u0026 Settings\",\"modal_header\":\"Cookie Settings\",\"modal_cookie_info\":\"To provide you a great experience and for certain functions, we use so-called cookies. Cookies are small text files that are stored on your device. For more info and a full list of cookies we use go to our \\u003ca target=\\\"_blank\\\" href=\\\"/cookies\\\"\\u003eCookie Policy\\u003c/a\\u003e.\",\"always_on\":\"Always on\",\"close\":\"Close\",\"essential\":{\"header\":\"Essential Cookies\",\"description\":\"are necessary for features which are essential to use our site, such as signing up, logging in or making purchases.\"},\"functional\":{\"header\":\"Functional Cookies\",\"description\":\"are used to enhance the functionality of this site, e.g. by remembering your settings and preferences to provide you with a better experience.\"},\"performance\":{\"header\":\"Performance Cookies\",\"description\":\"help us to measure traffic and usage data and to analyze how our Services are used in order to provide you with a better user experience and maintain, operate and improve our Services. These cookies may be set by us or third-party providers whose services we have added to our websites and apps.\"},\"targeting\":{\"header\":\"Targeting cookies\",\"description\":\"help us show you ads that are useful to you on our websites or on third-party websites, and measure the effectiveness of the relevant ad campaigns.\"},\"accept_selected\":\"Accept selected\",\"accept_all\":\"Accept all\",\"reject_all\":\"Reject all\",\"manage_cookies\":\"Manage Cookies\"}"}'></div>
+</div>
+<div id="replica-notice">Independent replica · Free browser AI · <a href="/replica-coverage">Coverage &amp; limitations</a></div></body>
+
+<noscript>
+<img alt="" height="1" src="https://px.ads.linkedin.com/collect/?pid=6421385&amp;fmt=gif" style="display: none" width="1"/>
+</noscript>
+
+<noscript>
+<img alt="" height="1" src="https://www.facebook.com/tr?id=676359984043591&amp;ev=PageView&amp;noscript=1" style="display:none" width="1"/>
+</noscript>
+<style>
+  [v-cloak] {
+    display: none;
+  }
+
+  /* Skip to main content link styles */
+  .skip-to-main {
+    position: absolute;
+    top: -40px;
+    left: 6px;
+    background: #000;
+    color: #fff;
+    padding: 8px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+    z-index: 9999;
+    transition: top 0.3s;
+  }
+
+  .skip-to-main:focus {
+    top: 6px;
+  }
+</style>
+</html>

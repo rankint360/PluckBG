@@ -1,0 +1,859 @@
+{
+  "html_pages": 1910,
+  "missing_local_targets": {
+    "/images/samples/combined/s5.jpg": {
+      "references": 1,
+      "examples": [
+        "/b/product-image-cutouts-now-available/"
+      ],
+      "kind": "asset"
+    },
+    "/de/blog": {
+      "references": 16,
+      "examples": [
+        "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/",
+        "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/",
+        "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva/"
+      ],
+      "kind": "page"
+    },
+    "/de/b/remove-the-background-in-gimp": {
+      "references": 4,
+      "examples": [
+        "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/",
+        "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva/",
+        "/de/b/how-to-shoot-and-edit-product-photos/"
+      ],
+      "kind": "page"
+    },
+    "/de/b/best-photo-background-editors": {
+      "references": 4,
+      "examples": [
+        "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/",
+        "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva/",
+        "/de/b/how-to-shoot-and-edit-product-photos/"
+      ],
+      "kind": "page"
+    },
+    "/de/f/overview": {
+      "references": 8,
+      "examples": [
+        "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/",
+        "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva/",
+        "/de/b/how-to-create-custom-app-icons-for-desktop-mobile/"
+      ],
+      "kind": "page"
+    },
+    "/de/g/photographers": {
+      "references": 8,
+      "examples": [
+        "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/",
+        "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva/",
+        "/de/b/how-to-create-custom-app-icons-for-desktop-mobile/"
+      ],
+      "kind": "page"
+    },
+    "/de/g/marketing": {
+      "references": 8,
+      "examples": [
+        "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/",
+        "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva/",
+        "/de/b/how-to-create-custom-app-icons-for-desktop-mobile/"
+      ],
+      "kind": "page"
+    },
+    "/de/g/developers": {
+      "references": 8,
+      "examples": [
+        "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/",
+        "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva/",
+        "/de/b/how-to-create-custom-app-icons-for-desktop-mobile/"
+      ],
+      "kind": "page"
+    },
+    "/de/g/ecommerce": {
+      "references": 8,
+      "examples": [
+        "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/",
+        "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva/",
+        "/de/b/how-to-create-custom-app-icons-for-desktop-mobile/"
+      ],
+      "kind": "page"
+    },
+    "/de/g/media": {
+      "references": 8,
+      "examples": [
+        "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/",
+        "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva/",
+        "/de/b/how-to-create-custom-app-icons-for-desktop-mobile/"
+      ],
+      "kind": "page"
+    },
+    "/de/g/car-dealerships": {
+      "references": 8,
+      "examples": [
+        "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/",
+        "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva/",
+        "/de/b/how-to-create-custom-app-icons-for-desktop-mobile/"
+      ],
+      "kind": "page"
+    },
+    "/de/enterprise/solutions": {
+      "references": 8,
+      "examples": [
+        "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/",
+        "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva/",
+        "/de/b/how-to-create-custom-app-icons-for-desktop-mobile/"
+      ],
+      "kind": "page"
+    },
+    "/de/success_stories": {
+      "references": 8,
+      "examples": [
+        "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/",
+        "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva/",
+        "/de/b/how-to-create-custom-app-icons-for-desktop-mobile/"
+      ],
+      "kind": "page"
+    },
+    "/de/api": {
+      "references": 8,
+      "examples": [
+        "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/",
+        "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva/",
+        "/de/b/how-to-create-custom-app-icons-for-desktop-mobile/"
+      ],
+      "kind": "page"
+    },
+    "/de/tools-api": {
+      "references": 8,
+      "examples": [
+        "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/",
+        "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva/",
+        "/de/b/how-to-create-custom-app-icons-for-desktop-mobile/"
+      ],
+      "kind": "page"
+    },
+    "/de/a/remove-background-from-image-photoshop-plugin": {
+      "references": 8,
+      "examples": [
+        "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/",
+        "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva/",
+        "/de/b/how-to-create-custom-app-icons-for-desktop-mobile/"
+      ],
+      "kind": "page"
+    },
+    "/de/a/background-remover-windows-mac-linux": {
+      "references": 8,
+      "examples": [
+        "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/",
+        "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva/",
+        "/de/b/how-to-create-custom-app-icons-for-desktop-mobile/"
+      ],
+      "kind": "page"
+    },
+    "/de/a/free-background-remover-app-android": {
+      "references": 8,
+      "examples": [
+        "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/",
+        "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva/",
+        "/de/b/how-to-create-custom-app-icons-for-desktop-mobile/"
+      ],
+      "kind": "page"
+    },
+    "/de/design_templates": {
+      "references": 8,
+      "examples": [
+        "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/",
+        "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva/",
+        "/de/b/how-to-create-custom-app-icons-for-desktop-mobile/"
+      ],
+      "kind": "page"
+    },
+    "/de/help": {
+      "references": 8,
+      "examples": [
+        "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/",
+        "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva/",
+        "/de/b/how-to-create-custom-app-icons-for-desktop-mobile/"
+      ],
+      "kind": "page"
+    },
+    "/de/support": {
+      "references": 8,
+      "examples": [
+        "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/",
+        "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva/",
+        "/de/b/how-to-create-custom-app-icons-for-desktop-mobile/"
+      ],
+      "kind": "page"
+    },
+    "/de/refunds": {
+      "references": 8,
+      "examples": [
+        "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/",
+        "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva/",
+        "/de/b/how-to-create-custom-app-icons-for-desktop-mobile/"
+      ],
+      "kind": "page"
+    },
+    "/de/resources": {
+      "references": 8,
+      "examples": [
+        "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/",
+        "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva/",
+        "/de/b/how-to-create-custom-app-icons-for-desktop-mobile/"
+      ],
+      "kind": "page"
+    },
+    "/de/affiliate/info": {
+      "references": 8,
+      "examples": [
+        "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/",
+        "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva/",
+        "/de/b/how-to-create-custom-app-icons-for-desktop-mobile/"
+      ],
+      "kind": "page"
+    },
+    "/de/about-us": {
+      "references": 8,
+      "examples": [
+        "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/",
+        "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva/",
+        "/de/b/how-to-create-custom-app-icons-for-desktop-mobile/"
+      ],
+      "kind": "page"
+    },
+    "/de/press": {
+      "references": 8,
+      "examples": [
+        "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/",
+        "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva/",
+        "/de/b/how-to-create-custom-app-icons-for-desktop-mobile/"
+      ],
+      "kind": "page"
+    },
+    "/de/tos": {
+      "references": 8,
+      "examples": [
+        "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/",
+        "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva/",
+        "/de/b/how-to-create-custom-app-icons-for-desktop-mobile/"
+      ],
+      "kind": "page"
+    },
+    "/de/gtc": {
+      "references": 8,
+      "examples": [
+        "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/",
+        "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva/",
+        "/de/b/how-to-create-custom-app-icons-for-desktop-mobile/"
+      ],
+      "kind": "page"
+    },
+    "/de/privacy": {
+      "references": 8,
+      "examples": [
+        "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/",
+        "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva/",
+        "/de/b/how-to-create-custom-app-icons-for-desktop-mobile/"
+      ],
+      "kind": "page"
+    },
+    "/de/cookies": {
+      "references": 8,
+      "examples": [
+        "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/",
+        "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva/",
+        "/de/b/how-to-create-custom-app-icons-for-desktop-mobile/"
+      ],
+      "kind": "page"
+    },
+    "/de/imprint": {
+      "references": 8,
+      "examples": [
+        "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/",
+        "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva/",
+        "/de/b/how-to-create-custom-app-icons-for-desktop-mobile/"
+      ],
+      "kind": "page"
+    },
+    "/de/ipc": {
+      "references": 8,
+      "examples": [
+        "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/",
+        "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva/",
+        "/de/b/how-to-create-custom-app-icons-for-desktop-mobile/"
+      ],
+      "kind": "page"
+    },
+    "/de/b/strava-overlay-for-instagram-stories-and-posts": {
+      "references": 4,
+      "examples": [
+        "/de/b/how-to-create-custom-app-icons-for-desktop-mobile/",
+        "/de/b/how-to-make-youtube-thumbnails/",
+        "/de/b/how-to-nail-your-christmas-and-fairy-light-photography/"
+      ],
+      "kind": "page"
+    },
+    "/de/b/how-to-remove-people-from-photos": {
+      "references": 4,
+      "examples": [
+        "/de/b/how-to-create-custom-app-icons-for-desktop-mobile/",
+        "/de/b/how-to-make-youtube-thumbnails/",
+        "/de/b/how-to-nail-your-christmas-and-fairy-light-photography/"
+      ],
+      "kind": "page"
+    },
+    "/es/blog": {
+      "references": 4,
+      "examples": [
+        "/es/b/how-to-use-remove-bg-s-desktop-app/",
+        "/es/b/how-to-use-remove-bg-s-desktop-app/",
+        "/es/b/realistic-images-with-the-new-ai-shadow-feature/"
+      ],
+      "kind": "page"
+    },
+    "/es/b/remove-the-background-in-gimp": {
+      "references": 1,
+      "examples": [
+        "/es/b/how-to-use-remove-bg-s-desktop-app/"
+      ],
+      "kind": "page"
+    },
+    "/es/b/best-photo-background-editors": {
+      "references": 1,
+      "examples": [
+        "/es/b/how-to-use-remove-bg-s-desktop-app/"
+      ],
+      "kind": "page"
+    },
+    "/es/f/overview": {
+      "references": 2,
+      "examples": [
+        "/es/b/how-to-use-remove-bg-s-desktop-app/",
+        "/es/b/realistic-images-with-the-new-ai-shadow-feature/"
+      ],
+      "kind": "page"
+    },
+    "/es/g/photographers": {
+      "references": 2,
+      "examples": [
+        "/es/b/how-to-use-remove-bg-s-desktop-app/",
+        "/es/b/realistic-images-with-the-new-ai-shadow-feature/"
+      ],
+      "kind": "page"
+    },
+    "/es/g/marketing": {
+      "references": 2,
+      "examples": [
+        "/es/b/how-to-use-remove-bg-s-desktop-app/",
+        "/es/b/realistic-images-with-the-new-ai-shadow-feature/"
+      ],
+      "kind": "page"
+    },
+    "/es/g/developers": {
+      "references": 2,
+      "examples": [
+        "/es/b/how-to-use-remove-bg-s-desktop-app/",
+        "/es/b/realistic-images-with-the-new-ai-shadow-feature/"
+      ],
+      "kind": "page"
+    },
+    "/es/g/ecommerce": {
+      "references": 2,
+      "examples": [
+        "/es/b/how-to-use-remove-bg-s-desktop-app/",
+        "/es/b/realistic-images-with-the-new-ai-shadow-feature/"
+      ],
+      "kind": "page"
+    },
+    "/es/g/media": {
+      "references": 2,
+      "examples": [
+        "/es/b/how-to-use-remove-bg-s-desktop-app/",
+        "/es/b/realistic-images-with-the-new-ai-shadow-feature/"
+      ],
+      "kind": "page"
+    },
+    "/es/g/car-dealerships": {
+      "references": 2,
+      "examples": [
+        "/es/b/how-to-use-remove-bg-s-desktop-app/",
+        "/es/b/realistic-images-with-the-new-ai-shadow-feature/"
+      ],
+      "kind": "page"
+    },
+    "/es/enterprise/solutions": {
+      "references": 2,
+      "examples": [
+        "/es/b/how-to-use-remove-bg-s-desktop-app/",
+        "/es/b/realistic-images-with-the-new-ai-shadow-feature/"
+      ],
+      "kind": "page"
+    },
+    "/es/success_stories": {
+      "references": 2,
+      "examples": [
+        "/es/b/how-to-use-remove-bg-s-desktop-app/",
+        "/es/b/realistic-images-with-the-new-ai-shadow-feature/"
+      ],
+      "kind": "page"
+    },
+    "/es/api": {
+      "references": 2,
+      "examples": [
+        "/es/b/how-to-use-remove-bg-s-desktop-app/",
+        "/es/b/realistic-images-with-the-new-ai-shadow-feature/"
+      ],
+      "kind": "page"
+    },
+    "/es/tools-api": {
+      "references": 2,
+      "examples": [
+        "/es/b/how-to-use-remove-bg-s-desktop-app/",
+        "/es/b/realistic-images-with-the-new-ai-shadow-feature/"
+      ],
+      "kind": "page"
+    },
+    "/es/a/remove-background-from-image-photoshop-plugin": {
+      "references": 2,
+      "examples": [
+        "/es/b/how-to-use-remove-bg-s-desktop-app/",
+        "/es/b/realistic-images-with-the-new-ai-shadow-feature/"
+      ],
+      "kind": "page"
+    },
+    "/es/a/background-remover-windows-mac-linux": {
+      "references": 2,
+      "examples": [
+        "/es/b/how-to-use-remove-bg-s-desktop-app/",
+        "/es/b/realistic-images-with-the-new-ai-shadow-feature/"
+      ],
+      "kind": "page"
+    },
+    "/es/a/free-background-remover-app-android": {
+      "references": 2,
+      "examples": [
+        "/es/b/how-to-use-remove-bg-s-desktop-app/",
+        "/es/b/realistic-images-with-the-new-ai-shadow-feature/"
+      ],
+      "kind": "page"
+    },
+    "/es/design_templates": {
+      "references": 2,
+      "examples": [
+        "/es/b/how-to-use-remove-bg-s-desktop-app/",
+        "/es/b/realistic-images-with-the-new-ai-shadow-feature/"
+      ],
+      "kind": "page"
+    },
+    "/es/help": {
+      "references": 2,
+      "examples": [
+        "/es/b/how-to-use-remove-bg-s-desktop-app/",
+        "/es/b/realistic-images-with-the-new-ai-shadow-feature/"
+      ],
+      "kind": "page"
+    },
+    "/es/support": {
+      "references": 2,
+      "examples": [
+        "/es/b/how-to-use-remove-bg-s-desktop-app/",
+        "/es/b/realistic-images-with-the-new-ai-shadow-feature/"
+      ],
+      "kind": "page"
+    },
+    "/es/refunds": {
+      "references": 2,
+      "examples": [
+        "/es/b/how-to-use-remove-bg-s-desktop-app/",
+        "/es/b/realistic-images-with-the-new-ai-shadow-feature/"
+      ],
+      "kind": "page"
+    },
+    "/es/resources": {
+      "references": 2,
+      "examples": [
+        "/es/b/how-to-use-remove-bg-s-desktop-app/",
+        "/es/b/realistic-images-with-the-new-ai-shadow-feature/"
+      ],
+      "kind": "page"
+    },
+    "/es/affiliate/info": {
+      "references": 2,
+      "examples": [
+        "/es/b/how-to-use-remove-bg-s-desktop-app/",
+        "/es/b/realistic-images-with-the-new-ai-shadow-feature/"
+      ],
+      "kind": "page"
+    },
+    "/es/about-us": {
+      "references": 2,
+      "examples": [
+        "/es/b/how-to-use-remove-bg-s-desktop-app/",
+        "/es/b/realistic-images-with-the-new-ai-shadow-feature/"
+      ],
+      "kind": "page"
+    },
+    "/es/press": {
+      "references": 2,
+      "examples": [
+        "/es/b/how-to-use-remove-bg-s-desktop-app/",
+        "/es/b/realistic-images-with-the-new-ai-shadow-feature/"
+      ],
+      "kind": "page"
+    },
+    "/es/tos": {
+      "references": 2,
+      "examples": [
+        "/es/b/how-to-use-remove-bg-s-desktop-app/",
+        "/es/b/realistic-images-with-the-new-ai-shadow-feature/"
+      ],
+      "kind": "page"
+    },
+    "/es/gtc": {
+      "references": 2,
+      "examples": [
+        "/es/b/how-to-use-remove-bg-s-desktop-app/",
+        "/es/b/realistic-images-with-the-new-ai-shadow-feature/"
+      ],
+      "kind": "page"
+    },
+    "/es/privacy": {
+      "references": 2,
+      "examples": [
+        "/es/b/how-to-use-remove-bg-s-desktop-app/",
+        "/es/b/realistic-images-with-the-new-ai-shadow-feature/"
+      ],
+      "kind": "page"
+    },
+    "/es/cookies": {
+      "references": 2,
+      "examples": [
+        "/es/b/how-to-use-remove-bg-s-desktop-app/",
+        "/es/b/realistic-images-with-the-new-ai-shadow-feature/"
+      ],
+      "kind": "page"
+    },
+    "/es/imprint": {
+      "references": 2,
+      "examples": [
+        "/es/b/how-to-use-remove-bg-s-desktop-app/",
+        "/es/b/realistic-images-with-the-new-ai-shadow-feature/"
+      ],
+      "kind": "page"
+    },
+    "/es/ipc": {
+      "references": 2,
+      "examples": [
+        "/es/b/how-to-use-remove-bg-s-desktop-app/",
+        "/es/b/realistic-images-with-the-new-ai-shadow-feature/"
+      ],
+      "kind": "page"
+    },
+    "/es/b/black-friday-sale": {
+      "references": 1,
+      "examples": [
+        "/es/b/realistic-images-with-the-new-ai-shadow-feature/"
+      ],
+      "kind": "page"
+    },
+    "/es/b/fresh-design-advanced-features": {
+      "references": 1,
+      "examples": [
+        "/es/b/realistic-images-with-the-new-ai-shadow-feature/"
+      ],
+      "kind": "page"
+    },
+    "/sl/s/bosch": {
+      "references": 2,
+      "examples": [
+        "/sl/s/aston-barclay/",
+        "/sl/s/aston-barclay/"
+      ],
+      "kind": "page"
+    },
+    "/sl/s/spoak": {
+      "references": 2,
+      "examples": [
+        "/sl/s/aston-barclay/",
+        "/sl/s/aston-barclay/"
+      ],
+      "kind": "page"
+    },
+    "/sl/s/b2c-ecommerce": {
+      "references": 2,
+      "examples": [
+        "/sl/s/aston-barclay/",
+        "/sl/s/aston-barclay/"
+      ],
+      "kind": "page"
+    },
+    "/sl/success_stories": {
+      "references": 2,
+      "examples": [
+        "/sl/s/aston-barclay/",
+        "/sl/s/aston-barclay/"
+      ],
+      "kind": "page"
+    },
+    "/sl/f/overview": {
+      "references": 1,
+      "examples": [
+        "/sl/s/aston-barclay/"
+      ],
+      "kind": "page"
+    },
+    "/sl/g/photographers": {
+      "references": 1,
+      "examples": [
+        "/sl/s/aston-barclay/"
+      ],
+      "kind": "page"
+    },
+    "/sl/g/marketing": {
+      "references": 1,
+      "examples": [
+        "/sl/s/aston-barclay/"
+      ],
+      "kind": "page"
+    },
+    "/sl/g/developers": {
+      "references": 1,
+      "examples": [
+        "/sl/s/aston-barclay/"
+      ],
+      "kind": "page"
+    },
+    "/sl/g/ecommerce": {
+      "references": 1,
+      "examples": [
+        "/sl/s/aston-barclay/"
+      ],
+      "kind": "page"
+    },
+    "/sl/g/media": {
+      "references": 1,
+      "examples": [
+        "/sl/s/aston-barclay/"
+      ],
+      "kind": "page"
+    },
+    "/sl/g/car-dealerships": {
+      "references": 1,
+      "examples": [
+        "/sl/s/aston-barclay/"
+      ],
+      "kind": "page"
+    },
+    "/sl/enterprise/solutions": {
+      "references": 1,
+      "examples": [
+        "/sl/s/aston-barclay/"
+      ],
+      "kind": "page"
+    },
+    "/sl/api": {
+      "references": 1,
+      "examples": [
+        "/sl/s/aston-barclay/"
+      ],
+      "kind": "page"
+    },
+    "/sl/tools-api": {
+      "references": 1,
+      "examples": [
+        "/sl/s/aston-barclay/"
+      ],
+      "kind": "page"
+    },
+    "/sl/a/remove-background-from-image-photoshop-plugin": {
+      "references": 1,
+      "examples": [
+        "/sl/s/aston-barclay/"
+      ],
+      "kind": "page"
+    },
+    "/sl/a/background-remover-windows-mac-linux": {
+      "references": 1,
+      "examples": [
+        "/sl/s/aston-barclay/"
+      ],
+      "kind": "page"
+    },
+    "/sl/a/free-background-remover-app-android": {
+      "references": 1,
+      "examples": [
+        "/sl/s/aston-barclay/"
+      ],
+      "kind": "page"
+    },
+    "/sl/design_templates": {
+      "references": 1,
+      "examples": [
+        "/sl/s/aston-barclay/"
+      ],
+      "kind": "page"
+    },
+    "/sl/help": {
+      "references": 1,
+      "examples": [
+        "/sl/s/aston-barclay/"
+      ],
+      "kind": "page"
+    },
+    "/sl/support": {
+      "references": 1,
+      "examples": [
+        "/sl/s/aston-barclay/"
+      ],
+      "kind": "page"
+    },
+    "/sl/refunds": {
+      "references": 1,
+      "examples": [
+        "/sl/s/aston-barclay/"
+      ],
+      "kind": "page"
+    },
+    "/sl/resources": {
+      "references": 1,
+      "examples": [
+        "/sl/s/aston-barclay/"
+      ],
+      "kind": "page"
+    },
+    "/sl/blog": {
+      "references": 1,
+      "examples": [
+        "/sl/s/aston-barclay/"
+      ],
+      "kind": "page"
+    },
+    "/sl/affiliate/info": {
+      "references": 1,
+      "examples": [
+        "/sl/s/aston-barclay/"
+      ],
+      "kind": "page"
+    },
+    "/sl/about-us": {
+      "references": 1,
+      "examples": [
+        "/sl/s/aston-barclay/"
+      ],
+      "kind": "page"
+    },
+    "/sl/press": {
+      "references": 1,
+      "examples": [
+        "/sl/s/aston-barclay/"
+      ],
+      "kind": "page"
+    },
+    "/sl/tos": {
+      "references": 1,
+      "examples": [
+        "/sl/s/aston-barclay/"
+      ],
+      "kind": "page"
+    },
+    "/sl/gtc": {
+      "references": 1,
+      "examples": [
+        "/sl/s/aston-barclay/"
+      ],
+      "kind": "page"
+    },
+    "/sl/privacy": {
+      "references": 1,
+      "examples": [
+        "/sl/s/aston-barclay/"
+      ],
+      "kind": "page"
+    },
+    "/sl/cookies": {
+      "references": 1,
+      "examples": [
+        "/sl/s/aston-barclay/"
+      ],
+      "kind": "page"
+    },
+    "/sl/imprint": {
+      "references": 1,
+      "examples": [
+        "/sl/s/aston-barclay/"
+      ],
+      "kind": "page"
+    },
+    "/sl/ipc": {
+      "references": 1,
+      "examples": [
+        "/sl/s/aston-barclay/"
+      ],
+      "kind": "page"
+    }
+  },
+  "missing_title": [],
+  "widget_instances": {
+    "alert-banner": 1888,
+    "p-container": 4017,
+    "p-grid": 1904,
+    "p-nav-link": 60384,
+    "p-wave-section": 1887,
+    "language-picker": 1887,
+    "p-icon-button": 11322,
+    "p-facebook-icon": 1887,
+    "p-instagram-icon": 1887,
+    "p-twitter-icon": 1887,
+    "p-tiktok-icon": 1887,
+    "p-youtube-icon": 1887,
+    "p-linkedin-icon": 1887,
+    "input": 6244,
+    "button": 10334,
+    "p-heading": 578,
+    "p-two-col-content": 316,
+    "p-link": 145,
+    "p-image": 546,
+    "p-spacer": 167,
+    "p-card": 168,
+    "newsletter-optin": 4,
+    "faq-section": 15,
+    "leonardo-cta-button": 2,
+    "form": 559,
+    "p-video": 71,
+    "get-in-touch-form": 29,
+    "p-button": 13,
+    "p-scrolling-container": 27,
+    "sticky-button": 58,
+    "p-subheading": 105,
+    "upload-widget": 43,
+    "upload-widget-section": 75,
+    "interlink-band": 37,
+    "cta-link-button": 22,
+    "content-page-main-cta": 23,
+    "p-curve-small": 18,
+    "p-dot": 18,
+    "autoplay-image-dragger": 10,
+    "p-teaser-card": 65,
+    "p-badge": 1,
+    "upload-box": 1,
+    "p-brush-icon": 1,
+    "p-frame-heart-icon": 1,
+    "p-camera-icon": 1,
+    "p-comments-off-icon": 1,
+    "p-embed-icon": 1,
+    "p-marketplace-icon": 1,
+    "p-desktop-icon": 1,
+    "p-emoji-travel-icon": 1,
+    "p-office-icon": 1,
+    "plans-section": 1,
+    "free-section": 1,
+    "enterprise-section": 1,
+    "p-image-dragger": 106,
+    "video": 1,
+    "details": 4
+  },
+  "scope": "Static route/resource audit of all HTML. Does not execute widgets or verify external resources."
+}
