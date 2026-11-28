@@ -140,3 +140,9 @@ Future updates must append their actual result here and refresh `STATUS.md` and 
 | RR-091 | Not retained | Added upload receipt and finalized records | Receipt records initial payload commit/tree and acknowledgements; regenerated inventory includes final records, excluding itself |
 | RR-092 | Not retained | Retained source history and configured GitHub checkout | Local `sites-history` retains original application/documentation ancestry; GitHub `main` is the separate import history |
 | RR-093 | Not retained | Final verification policy | Final commit is accepted only when its GitHub tree matches the local byte-preserving staged tree; no new website functionality or deployment claimed |
+
+| ID | Time (PST) | Step / update | Recorded outcome / evidence |
+| --- | --- | --- | --- |
+| RR-094 | Not retained | Verified final documentation import | `6b9d3d480489a908969061da61550d79e65e1cef` published; tree `3539b73729a547cd76038dbba9b4e6414bcc7c87` exactly matched local staged bytes. First documentation transport normalized newlines and failed hash comparison; retried preserving literal newlines before any branch update |
+| RR-095 | Not retained | Synchronized local checkout | Fetched GitHub main; local main tracks origin/main with a clean file tree. Original local ancestry retained on sites-history |
+| RR-096 | Not retained | Closed documentation task | Status marked complete; inventory refreshed. This final records-only update is subject to the same exact tree comparison and expected-head ref update; its enclosing commit can be identified from GitHub history |

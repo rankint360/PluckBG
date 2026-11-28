@@ -27,7 +27,7 @@ The 1,869 figure is a route-capture count, not a count of individually tested pa
 | Generate SHA-256 file inventory | Complete; 1,991 entries plus the inventory itself (1,992 project files) |
 | Check project files before upload | Limited credential-pattern scan passed; all initial 1,991 files passed byte/hash and file-set checks |
 | Push all project files | Complete through authenticated GitHub connector; initial import `c43175199c600f8a75703e440ab0e22a6a03f8fd` |
-| Verify GitHub branch, file set, and documentation | Initial full import verified; receipt and final records included in follow-up commit |
+| Verify GitHub branch, file set, and documentation | Complete; GitHub main verified and exact local/GitHub tree match confirmed (see receipt and register) |
 
 ## Implementation
 
