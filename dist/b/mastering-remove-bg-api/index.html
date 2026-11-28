@@ -1,0 +1,791 @@
+<!DOCTYPE HTML>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<title>
+    Mastering remove.bg’s API: A Step-by-Step Guide to Optimizing your Image Processing – remove.bg Blog
+  </title>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<meta content="Kaleido" name="author"/>
+<meta content="Mastering remove.bg’s API: A Step-by-Step Guide to Optimizing your Image Processing – remove.bg Blog" property="og:title"/>
+<meta content="https://sb.kaleidousercontent.com/67418/1302x714/3ad74d0513/untitled.png" property="og:image"/>
+<meta content="https://sb.kaleidousercontent.com/67418/1302x714/3ad74d0513/untitled.png" property="twitter:image"/>
+<meta content="/b/mastering-remove-bg-api" property="og:url"/>
+<meta content="remove.bg" property="og:site_name"/>
+<meta content="Background remover APIs are becoming increasingly important. This guide shows you how to use remove.bg's API to achieve remarkable results!" property="og:description"/>
+<meta content="Mastering remove.bg’s API: A Step-by-Step Guide to Optimizing your Image Processing – remove.bg Blog" property="twitter:title"/>
+<meta content="/b/mastering-remove-bg-api" property="twitter:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="52d097c5b981cc6d5407437bcff989ff867e5766" property="naver-site-verification"/>
+<meta content='{"enabled":false,"custom_events_enabled":false}' property="snowplow"/>
+<meta content="production" property="canva-env"/>
+<meta content='{"zoom_events":false,"pricing_page_new_layout_experiment":false,"disable_credits_rollover":true,"black_friday":false,"edit_in_canva_widget":true,"sunset_announcement":true,"show_canva_bulk_info":true,"custom_volume_cta":false,"sunset_payments_disabled":true}' name="feature-flags"/>
+<meta content="{&quot;max_file_size_limit_mb&quot;:&quot;22&quot;,&quot;max_output_resolution_mp&quot;:50,&quot;banner&quot;:{&quot;name&quot;:&quot;sunset_announcement_banner&quot;,&quot;slug&quot;:&quot;sunset_announcement_banner&quot;,&quot;tone&quot;:&quot;neutral&quot;,&quot;remember_cta_action&quot;:true,&quot;html&quot;:&quot;\u003cspan\u003e\n  remove.bg's background removal is moving to \u003ca href=\&quot;https://www.canva.com/features/background-remover/?utm_source=RBG_website\u0026amp;utm_medium=removebg\u0026amp;utm_content=RBG_sunsetting_banner_page\&quot; target=\&quot;_blank\&quot; class=\&quot;underline\&quot;\u003eCanva\u003c/a\u003e. The standalone website will no longer be available from 1 December 2026 at 9:00am CET. You can \u003ca href=\&quot;/faq\&quot; target=\&quot;_blank\&quot; class=\&quot;underline\&quot;\u003elearn more here\u003c/a\u003e, and visit our updated \u003ca href=\&quot;/gtc\&quot; target=\&quot;_blank\&quot; class=\&quot;underline\&quot;\u003eGeneral Terms and Conditions\u003c/a\u003e.\n\u003c/span\u003e\n&quot;,&quot;dismissible&quot;:false}}" name="configs"/>
+<meta content='{"signed_in":false,"new_editor_url":"/upload","home_url":"/","mobile_app":false,"android_app_version":null,"mobile_app_supports_inline_editor":null,"credits_balance":"0","country":"PK"}' name="user"/>
+<meta content='{"root_url": "/", "signup_url": "/replica-account", "login_url": "/replica-account", "pricing_url": "/pricing", "credits_info_url": "/credits_info", "ipc_url": "/replica-service-disabled", "session_preferences_url": "/replica-service-disabled", "tos_url": "/tos", "translations": "/_reference/assets/locales/en-0495591aff9451a37309a4fb827694fd020dde4edc4f0f026b86c47b13ad2b04.json", "editor_translations": "/_reference/assets/locales/editor/en-f29dc47524d20754ea4cf201282a87467f8709ad0c288292814c1744f6b0c16c.json"}' name="routes"/>
+<meta content="index, follow" name="robots"/>
+
+<meta content="Background remover APIs are becoming increasingly important. This guide shows you how to use remove.bg's API to achieve remarkable results!" name="description"/>
+<link href="/apple-touch-icon.png?v=fc0bfce6e1310f1539afec9729716721" rel="apple-touch-icon" sizes="180x180"/>
+<link href="/favicon-32x32.png?v=fc0bfce6e1310f1539afec9729716721" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/favicon-16x16.png?v=fc0bfce6e1310f1539afec9729716721" rel="icon" sizes="16x16" type="image/png"/>
+
+<link color="#009af6" href="/safari-pinned-tab.svg?v=fc0bfce6e1310f1539afec9729716721" rel="mask-icon"/>
+<link href="/favicon.ico?v=fc0bfce6e1310f1539afec9729716721" rel="shortcut icon"/>
+<meta content="remove.bg" name="apple-mobile-web-app-title"/>
+<meta content="remove.bg" name="application-name"/>
+<meta content="#ffc83e" name="msapplication-TileColor"/>
+<meta content="#f7f9fa" name="theme-color"/>
+<link href="https://fonts.googleapis.com/css?family=Poppins:700" rel="stylesheet"/>
+<meta content="{&quot;current_locale&quot;: &quot;en&quot;, &quot;url&quot;: &quot;/uploads&quot;, &quot;new_editor_url&quot;: &quot;/upload&quot;, &quot;trust_tokens_url&quot;: &quot;/replica-service-disabled&quot;, &quot;images_url&quot;: &quot;/replica-service-disabled&quot;, &quot;title&quot;: &quot;Upload Image – remove.bg&quot;, &quot;mobile_app_supports_login&quot;: null, &quot;meta_description&quot;: &quot;Select an image &amp; remove the background – 100% automatically – in 5 seconds – without a single click – for free.&quot;, &quot;upload_image&quot;: &quot;Upload Image&quot;, &quot;or_drop_a_file&quot;: &quot;or drop a file&quot;, &quot;paste_text_start&quot;: &quot;Paste image or&quot;, &quot;paste_text_url&quot;: &quot;URL&quot;, &quot;paste_text_end&quot;: &quot;​ &quot;, &quot;no_image&quot;: &quot;No image?&quot;, &quot;try_one_of_these&quot;: &quot;Try one of these:&quot;, &quot;upload_terms_html&quot;: &quot;By uploading an image or URL you agree to our &lt;a target=\&quot;_blank\&quot; class=\&quot;text-dark font-weight-bold\&quot; href=\&quot;/tos\&quot;&gt;Terms of Service&lt;/a&gt;.\nTo learn more about how remove.bg handles your personal data, check our &lt;a target=\&quot;_blank\&quot; rel=\&quot;noopener\&quot; class=\&quot;underline\&quot; style=\&quot;color: inherit;\&quot; href=\&quot;/privacy\&quot;&gt;Privacy Policy&lt;/a&gt;.\n\n&quot;, &quot;upload_terms_prism&quot;: &quot;By uploading an image or URL you agree to our &lt;a target=\&quot;_blank\&quot; class=\&quot;text-typo-secondary underline\&quot; draggable=\&quot;false\&quot; href=\&quot;/tos\&quot;&gt;Terms of Service&lt;/a&gt;.\nTo learn more about how remove.bg handles your personal data, check our &lt;a target=\&quot;_blank\&quot; rel=\&quot;noopener\&quot; class=\&quot;underline\&quot; style=\&quot;color: inherit;\&quot; href=\&quot;/privacy\&quot;&gt;Privacy Policy&lt;/a&gt;.\n\n&quot;, &quot;upload_page_heading_html&quot;: &quot;Upload an image to remove the background&quot;, &quot;upload_page_heading_first_signin_html&quot;: &quot;You got 1 free credit.&lt;br/&gt;Let's start.&quot;, &quot;waiting_for_previous_images&quot;: &quot;Waiting for previous image(s)...&quot;, &quot;preparing_upload&quot;: &quot;Preparing upload...&quot;, &quot;uploading&quot;: &quot;Uploading...&quot;, &quot;skip&quot;: &quot;Skip&quot;, &quot;for_025_credits&quot;: &quot;for 0.25 credits&quot;, &quot;current_balance&quot;: &quot;Current balance&quot;, &quot;failed_to_delete_image&quot;: &quot;Failed to delete image.&quot;, &quot;drop_paste_text_start&quot;: &quot;or drop a file, paste an image or&quot;, &quot;drop_paste_text_url&quot;: &quot;URL&quot;, &quot;drop_paste_text_end&quot;: &quot;​ &quot;, &quot;image_url&quot;: &quot;Image URL&quot;, &quot;invalid_image_url&quot;: &quot;Invalid image URL&quot;, &quot;only_jpg_png_supported&quot;: &quot;Only JPG and PNG images are supported.&quot;, &quot;only_image_formats_supported&quot;: &quot;Only JPG, PNG and WebP images are supported.&quot;, &quot;max_file_size_exceeded&quot;: &quot;The maximum file size is 22 MB.&quot;, &quot;image_corrupted&quot;: &quot;Some of the files you are trying to upload are not compatible with remove.bg, or they have been corrupted. Please make sure all files you upload have the correct file extension and are not broken.&quot;, &quot;image_resized&quot;: &quot;Note: Image resized due to file size &gt; 22 MB&quot;, &quot;dont_forget_to_download&quot;: &quot;Don't forget to download your files. They will be discarded automatically after 60 minutes.&quot;, &quot;drop_image_anywhere&quot;: &quot;Drop image anywhere&quot;, &quot;one_at_a_time&quot;: &quot;1 file at a time&quot;, &quot;download&quot;: &quot;Download&quot;, &quot;original&quot;: &quot;Original&quot;, &quot;removed_background&quot;: &quot;Removed Background&quot;, &quot;edit&quot;: &quot;Edit&quot;, &quot;preview_image&quot;: &quot;Preview Image&quot;, &quot;full_image&quot;: &quot;Full Image&quot;, &quot;rate_this_result&quot;: &quot;Rate this result&quot;, &quot;rate_good&quot;: &quot;Rate good&quot;, &quot;rate_bad&quot;: &quot;Rate bad&quot;, &quot;spread_the_word&quot;: &quot;Spread the word&quot;, &quot;tweet_message&quot;: &quot;I just removed a photo background in 5 seconds with %{link}&quot;, &quot;tweet&quot;: &quot;Tweet&quot;, &quot;share&quot;: &quot;Share&quot;, &quot;thanks_for_feedback&quot;: &quot;Thanks for your feedback!&quot;, &quot;not_available&quot;: &quot;not available&quot;, &quot;toggle_dropdown&quot;: &quot;Toggle dropdown&quot;, &quot;preview&quot;: &quot;Preview&quot;, &quot;high_res&quot;: &quot;High-Res&quot;, &quot;sorry&quot;: &quot;Sorry...&quot;, &quot;could_not_identify_foreground&quot;: &quot;Could not identify foreground&quot;, &quot;please_select_supported_foreground&quot;: &quot;Please select an image with a clear distinction between foreground and background. For instance, try a photo of a person, product, animal, car or another object.&quot;, &quot;example_gallery&quot;: &quot;Example Gallery&quot;, &quot;photo_recommendations&quot;: &quot;Photo Recommendations&quot;, &quot;constantly_improving&quot;: &quot;We are constantly working on supporting more images.&quot;, &quot;want_to_help&quot;: &quot;Want to help us improve by contributing this image to teach the Artificial Intelligence?&quot;, &quot;help_us_improve&quot;: &quot;Help us improve&quot;, &quot;contribute_image&quot;: &quot;Contribute image&quot;, &quot;good_quality&quot;: &quot;Good Quality&quot;, &quot;best_quality&quot;: &quot;Best Quality&quot;, &quot;up_to_025_megapixels&quot;: &quot;up to 0.25 megapixels&quot;, &quot;up_to_x_megapixels&quot;: &quot;up to 50 megapixels&quot;, &quot;download_high_res&quot;: &quot;Download HD&quot;, &quot;please_upload_higher_resolution&quot;: &quot;Please upload a higher resolution image or download the preview image.&quot;, &quot;signed_in&quot;: false, &quot;eraseVideoAssetPath&quot;: &quot;/_reference/assets/erase-ffdba771b54f7f25a2d92f17a72122236a425dde5fed0ddaa156edb4ca257c49.mp4&quot;, &quot;restoreVideoAssetPath&quot;: &quot;/_reference/assets/restore-f30f9779fe35753642e226d8bf0ef4dcbbd4513e9b12430a2a35f24d8daede38.mp4&quot;, &quot;zoom_events&quot;: false, &quot;max_file_size_limit_mb&quot;: &quot;22&quot;, &quot;skip_to_main_link&quot;: &quot;Skip to main content&quot;}" name="upload-page:t"/>
+
+
+
+
+<script crossorigin="anonymous" src="/_reference/vite/assets/application-796ee0a1.js" type="module"></script><link as="script" crossorigin="anonymous" href="/_reference/vite/assets/index-7709b348.js" rel="modulepreload"/>
+<link as="script" crossorigin="anonymous" href="/_reference/vite/assets/index-d39b1a97.js" rel="modulepreload"/><link href="/_reference/vite/assets/application-93daca53.css" media="screen" rel="stylesheet"/>
+<link href="/_reference/vite/assets/index-373704d8.css" media="screen" rel="stylesheet"/>
+<link href="/_reference/vite/assets/application-fc7a30a2.css" media="screen" rel="stylesheet"/>
+
+
+<link rel="stylesheet" href="/replica.css"><script src="/replica.js"></script><script src="/engine.js"></script></head>
+<body class="blogs_show">
+<!-- Skip to main content link - must be first focusable element -->
+<a class="skip-to-main" href="#page-content">Skip to main content</a>
+<div id="app">
+
+<div class="prism">
+<navbar :black-friday="false" :signed-in="false" account-url="/replica-account" api-url="/api" bulk-editing-url="/f/batch-editing" contact-sales-url="/enterprise/contact" credits-info-url="/credits_info" display-name="" email="" help-center-url="/help" initals="" integrations-url="/i/overview" login-url="/replica-account" logout-url="/auth" new-image-url="/upload" pricing-url="/pricing" resources-url="/resources" root-url="/" signup-url="/replica-account" tools-url="/tools-api"></navbar>
+</div>
+<main class="" id="page-content" tabindex="-1">
+<div class="prism">
+<alert-banner></alert-banner>
+<div class="relative z-20" id="flashes">
+</div>
+</div>
+<div class="container" id="sb-blog-post">
+<div class="d-flex justify-content-center" id="blog-wrapper">
+<div class="sharing-buttons d-none d-md-flex pt-5 align-self-start mr-2">
+<a href="https://www.facebook.com/sharer/sharer.php?u=/b/mastering-remove-bg-api" rel="noopener" target="_blank">
+<i class="fab fa-facebook-square mb-1 mr-2"></i>
+</a> <a href="https://twitter.com/intent/tweet?url=/b/mastering-remove-bg-api" rel="noopener" target="_blank">
+<i class="fab fa-twitter-square mb-1 mr-2"></i>
+</a> <a href="https://www.reddit.com/submit?url=/b/mastering-remove-bg-api" rel="noopener" target="_blank">
+<i class="fab fa-reddit-square mb-1 mr-2"></i>
+</a> <a href="https://www.linkedin.com/shareArticle?url=/b/mastering-remove-bg-api" rel="noopener" target="_blank">
+<i class="fab fa-linkedin"></i>
+</a></div>
+<div style="max-width: 680px;">
+<section class="header header-blog"><div class="container">
+<div class="eyebrow">
+            Image Editing
+          </div>
+<p>Dec 04, 2023</p>
+<h1 class="blog-heading">
+          Mastering remove.bg’s API: A Step-by-Step Guide to Optimizing your Image Processing
+        </h1>
+<div class="sharing-buttons d-flex d-md-none mt-3 align-self-start mr-2">
+<a href="https://www.facebook.com/sharer/sharer.php?u=/b/mastering-remove-bg-api" rel="noopener" target="_blank">
+<i class="fab fa-facebook-square mb-1 mr-2"></i>
+</a> <a href="https://twitter.com/intent/tweet?url=/b/mastering-remove-bg-api" rel="noopener" target="_blank">
+<i class="fab fa-twitter-square mb-1 mr-2"></i>
+</a> <a href="https://www.reddit.com/submit?url=/b/mastering-remove-bg-api" rel="noopener" target="_blank">
+<i class="fab fa-reddit-square mb-1 mr-2"></i>
+</a> <a href="https://www.linkedin.com/shareArticle?url=/b/mastering-remove-bg-api" rel="noopener" target="_blank">
+<i class="fab fa-linkedin"></i>
+</a></div>
+</div></section>
+<article class="container">
+<div class="blog-post-intro">
+<p>In today's fast-paced digital environment, tools that automate and streamline tasks are becoming increasingly important. <b>Background removal APIs</b> are critical players in this trend, significantly improving the efficiency of image processing. These APIs enable automatic background removal from images, eliminating the need for time-consuming manual work.</p>
+</div>
+<figure class="blog-post-image text-center">
+<img alt="" class="img-fluid" src="https://sb.kaleidousercontent.com/67418/1302x714/3ad74d0513/untitled.png"/>
+</figure>
+<p><a href="/api" target="_self">remove.bg's API </a>is a worthy example in this field. It stands out for its advanced background removal capabilities, along with its reliability, accuracy, and ease of use.</p>
+<p>This guide will walk you through the steps to generate your API key, incorporate it into your code, and explore the impressive results you can achieve with remove.bg's background removal technology.</p>
+<div id="table-of-contents">
+<h2>Table of contents</h2>
+<ul>
+<li><a href="#h-effortlessly-transform-your-images-with-remove-bg-s-user-friendly-api">Effortlessly transform your images with remove.bg's user-friendly API</a></li>
+<li><a href="#h-1-generate-your-api-key">1. Generate your API key</a></li>
+<li><a href="#h-2-choose-the-appropriate-language-and-library">2. Choose the appropriate language and library</a></li>
+<li><a href="#h-3-insert-the-api-key-into-your-code">3. Insert the API key into your code</a></li>
+<li><a href="#h-4-customize-your-results">4. Customize your results</a></li>
+<li><a href="#h-how-remove-bg-s-api-can-help-you-scale-your-business">How remove.bg’s API can help you scale your business</a></li>
+<li><a href="#h-leverage-automation-and-efficiency-with-remove-bg-s-api">Leverage automation and efficiency with remove.bg's API</a></li>
+</ul>
+</div>
+<h2 id="h-effortlessly-transform-your-images-with-remove-bg-s-user-friendly-api"><span style="color:rgb(55, 65, 81);">Effortlessly transform your images with remove.bg's user-friendly API</span></h2>
+<p><span style="color:rgb(0, 0, 0);">Want to enhance your photos by swapping out plain backdrops? remove.bg's API makes this both simple and efficient - and you don't need to be a tech wizard to use it.</span></p>
+<p><span style="color:rgb(0, 0, 0);">Starting off is simple. All you need is an account with remove.bg, and from there, you get an API key. In easy terms, the API key allows you to tell remove.bg exactly how you want your image to look like.</span></p>
+<p><span style="color:rgb(0, 0, 0);">The </span><b><span style="color:rgb(0, 0, 0);">API can interact with many different programming languages.</span></b><span style="color:rgb(0, 0, 0);"> However, you don't have to worry about it - remove.bg ensures it easily fits into your code, regardless of language.</span></p>
+<p><span style="color:rgb(0, 0, 0);">Once the API key is in your code, remove.bg can work its magic. You will get </span><b><span style="color:rgb(0, 0, 0);">high-quality background removal</span></b><span style="color:rgb(0, 0, 0);"> that will make your subjects shine, replacing the old backdrop with a transparent one or any other backdrop you prefer. All you have to decide is what you want remove.bg to achieve through the API, and the tool handles the rest.</span></p>
+<figure class="blog-post-image text-center">
+<img alt="" class="img-fluid" src="https://sb.kaleidousercontent.com/67418/960x661/33c008fba4/api.gif"/>
+</figure>
+<p><span style="color:rgb(0, 0, 0);">The benefits don't stop there, you've got plenty of options. You can </span><b><span style="color:rgb(0, 0, 0);">choose between formats, </span></b><span style="color:rgb(0, 0, 0);">decide what to keep and what to remove, </span><b><span style="color:rgb(0, 0, 0);">crop images, scale the subject, add shadows,</span></b><span style="color:rgb(0, 0, 0);"> and even make some areas </span><b><span style="color:rgb(0, 0, 0);">semi-transparent.</span></b><span style="color:rgb(0, 0, 0);"> (Bear in mind that the shadow and the semitransparency features are currently only available for car images). You can further customize your images by adding a solid </span><b><span style="color:rgb(0, 0, 0);">background color or a completely new background image. </span></b></p>
+<p><span style="color:rgb(0, 0, 0);">Once your preferences have been set up, </span><b><span style="color:rgb(0, 0, 0);">these can be applied to multiple images at once</span></b><span style="color:rgb(0, 0, 0);"> - a real time-saver! Plus, you're not limited to using remove.bg on your computer. The API can be easily integrated into your applications or websites to make the whole process even more seamless.</span></p>
+<p><span style="color:rgb(0, 0, 0);">To sum up, remove.bg's API is easy to set up, simple to use, and enables you to quickly transform your images. Without any technical knowledge needed, it empowers you to automate and upload multiple photos at once, all while offering loads of customization options to make your photos shine. Trust us - adding a new backdrop to your images has never been easier!</span></p>
+<p><span style="color:rgb(0, 0, 0);">Here's how the API works:</span></p>
+<div class="embed-responsive embed-responsive-16by9"><iframe allowfullscreen="allowfullscreen" class="embed-responsive-item" frameborder="0" modestbranding="1" rel="0" showinfo="0" src="https://www.youtube-nocookie.com/embed/8fyUOvlehXk?rel=0"></iframe></div>
+<p><span style="color:rgb(0, 0, 0);">If you're interested in the technical details and want to understand the process of implementing remove.bg's API into your system, keep reading. The following section will provide a comprehensive step-by-step guide to help you seamlessly integrate this powerful tool.</span></p>
+<p></p>
+<h2 id="h-1-generate-your-api-key"><span style="color:rgb(0, 0, 0);">1. Generate your API key</span></h2>
+<p><span style="color:rgb(0, 0, 0);">Let's get started:</span></p>
+<p><span style="color:rgb(0, 0, 0);">1. If you are new to remove.bg, take a moment to </span><a href="/replica-account"><span style="color:rgb(17, 85, 204);">create an account.</span></a><span style="color:rgb(0, 0, 0);"> Existing users can proceed by</span><a href="/replica-account"><span style="color:rgb(17, 85, 204);"> logging in.</span></a></p>
+<p><span style="color:rgb(0, 0, 0);">2. Once logged in, navigate to the right-hand side of the Menu bar. Click on your name initials, and from the drop-down menu, select &gt; </span><b><span style="color:rgb(0, 0, 0);">My Account.</span></b></p>
+<figure class="blog-post-image text-center">
+<img alt="" class="img-fluid" src="https://sb.kaleidousercontent.com/67418/395x410/bc32ce4344/screenshot-2023-12-04-at-15-24-21.png"/>
+</figure>
+<p><span style="color:rgb(0, 0, 0);"> 3. Now, head to </span><b><span style="color:rgb(0, 0, 0);">API Keys</span></b><span style="color:rgb(0, 0, 0);"> and create a </span><b><span style="color:rgb(0, 0, 0);">New API Key. </span></b></p>
+<figure class="blog-post-image text-center">
+<img alt="" class="img-fluid" src="https://sb.kaleidousercontent.com/67418/618x529/1be51860a2/screenshot-2023-12-04-at-15-25-27.png"/>
+</figure>
+<p><span style="color:rgb(0, 0, 0);">4. Apply a label to your new API key.</span></p>
+<figure class="blog-post-image text-center">
+<img alt="" class="img-fluid" src="https://sb.kaleidousercontent.com/67418/620x537/94bedd3f70/screenshot-2023-12-04-at-15-26-08.png"/>
+</figure>
+<p><span style="color:rgb(0, 0, 0);">5. Safely copy and store your API key.</span></p>
+<figure class="blog-post-image text-center">
+<img alt="" class="img-fluid" src="https://sb.kaleidousercontent.com/67418/620x537/2cc0f19582/screenshot-2023-12-04-at-15-26-55.png"/>
+</figure>
+<p><span style="color:rgb(0, 0, 0);">Remember, self-service plan holders can create up to </span><b><span style="color:rgb(0, 0, 0);">2 API keys,</span></b><span style="color:rgb(0, 0, 0);"> while </span><b><span style="color:rgb(0, 0, 0);">enterprise clients enjoy the flexibility to create up to 10.</span></b><span style="color:rgb(0, 0, 0);"> The first 50 API calls each month are included in your plan at no extra cost.</span></p>
+<h2 id="h-2-choose-the-appropriate-language-and-library"><span style="color:rgb(0, 0, 0);">2. Choose the appropriate language and library</span></h2>
+<p><span style="color:rgb(0, 0, 0);">remove.bg's API supports </span><b><span style="color:rgb(0, 0, 0);">multiple programming languages,</span></b><span style="color:rgb(0, 0, 0);"> including Python, Java, and PHP. Choose the one best suited for your application or website.</span></p>
+<p><span style="color:rgb(0, 0, 0);">Utilize remove.bg's </span><b><span style="color:rgb(0, 0, 0);">API library</span></b><span style="color:rgb(0, 0, 0);"> for your chosen language to simplify the integration process. These libraries provide pre-built functions and methods to interact with the API efficiently.</span></p>
+<ol><li><p><span style="color:rgb(0, 0, 0);">On the top bar, click on &gt; </span><b><span style="color:rgb(0, 0, 0);">Tools &amp; API.</span></b></p></li></ol>
+<figure class="blog-post-image text-center">
+<img alt="" class="img-fluid" src="https://sb.kaleidousercontent.com/67418/621x54/a3b361f4d0/screenshot-2023-12-04-at-15-28-43.png"/>
+</figure>
+<p>2. <span style="color:rgb(0, 0, 0);">Select &gt; </span><b><span style="color:rgb(0, 0, 0);">API &amp; Commandline</span></b><span style="color:rgb(0, 0, 0);"> &gt; </span><a href="/api"><b><span style="color:rgb(17, 85, 204);">API Docs</span></b></a><b><span style="color:rgb(0, 0, 0);">.</span></b></p>
+<figure class="blog-post-image text-center">
+<img alt="" class="img-fluid" src="https://sb.kaleidousercontent.com/67418/634x67/ed20860450/screenshot-2023-12-04-at-15-29-29.png"/>
+</figure>
+<figure class="blog-post-image text-center">
+<img alt="" class="img-fluid" src="https://sb.kaleidousercontent.com/67418/592x227/d673ae96fa/screenshot-2023-12-04-at-15-30-03.png"/>
+</figure>
+<p><span style="color:rgb(0, 0, 0);">As you scroll down, you will find the </span><b><span style="color:rgb(0, 0, 0);">Sample Code.</span></b><span style="color:rgb(0, 0, 0);"> For the sake of this example, we are going to choose Python as a language, but you can use whichever you prefer.</span></p>
+<figure class="blog-post-image text-center">
+<img alt="" class="img-fluid" src="https://sb.kaleidousercontent.com/67418/642x323/54c1d6f579/screenshot-2023-12-04-at-15-30-40.png"/>
+</figure>
+<p></p>
+<h2 id="h-3-insert-the-api-key-into-your-code"><span style="color:rgb(0, 0, 0);">3. Insert the API key into your code</span></h2>
+<p><span style="color:rgb(0, 0, 0);">In your code, locate the section where you plan to implement the background removal functionality.</span></p>
+<ol>
+<li><p><span style="color:rgb(0, 0, 0);">Copy and paste the sample code.</span></p></li>
+<li><p><span style="color:rgb(0, 0, 0);">Insert your API key under the “</span><b><span style="color:rgb(0, 0, 0);">X-Api-Key</span></b><span style="color:rgb(0, 0, 0);">” request header.</span></p></li>
+</ol>
+<figure class="blog-post-image text-center">
+<img alt="" class="img-fluid" src="https://sb.kaleidousercontent.com/67418/1004x702/2d52f148e7/screenshot-2023-12-04-at-15-32-18.png"/>
+</figure>
+<p><span style="color:rgb(0, 0, 0);">And that’s it. Simple, isn’t it?</span></p>
+<p><span style="color:rgb(0, 0, 0);">remove.bg's background removal technology offers exceptional accuracy, ensuring high-quality results. The removed background will be replaced with a transparent background, allowing you to seamlessly blend the subject into any desired backdrop or layout.</span></p>
+<figure class="blog-post-image text-center">
+<img alt="" class="img-fluid" src="https://sb.kaleidousercontent.com/67418/1004x668/0f9e21abc4/screenshot-2023-12-04-at-15-33-57.png"/>
+<figcaption>Original image</figcaption>
+</figure>
+<figure class="blog-post-image text-center">
+<img alt="" class="img-fluid" src="https://sb.kaleidousercontent.com/67418/1004x668/08fa352524/screenshot-2023-12-04-at-15-34-12.png"/>
+<figcaption>Image with removed background</figcaption>
+</figure>
+<p><span style="color:rgb(0, 0, 0);">The remove.bg API will return the processed image or a response indicating any errors encountered.</span></p>
+<p><span style="color:rgb(0, 0, 0);">Depending on your implementation needs, you can save the processed image to a file, display it on your website, or perform further operations.</span></p>
+<p><span style="color:rgb(0, 0, 0);">The API also provides additional options, which can be specified in the API call to further customize the output.</span></p>
+<h2 id="h-4-customize-your-results"><span style="color:rgb(0, 0, 0);">4. Customize your results</span></h2>
+<p><span style="color:rgb(0, 0, 0);">remove.bg's API offers a range of customization options for your outcomes. Here's an overview of what you can achieve:</span></p>
+<ul>
+<li><p><b><span style="color:rgb(0, 0, 0);">Choose the format</span></b><span style="color:rgb(0, 0, 0);"> (WebP, png, jpg, zip)</span></p></li>
+<li><p><b><span style="color:rgb(0, 0, 0);">Region of interest:</span></b><span style="color:rgb(0, 0, 0);"> only contents of this rectangular region can be detected as foreground, while everything outside of it will be considered background and thus removed. By default, the whole image is the region of interest ("0% 0% 100% 100%").</span></p></li>
+<li><p><b><span style="color:rgb(0, 0, 0);">Crop: </span></b><span style="color:rgb(0, 0, 0);">the default is false. It lets you choose whether or not to crop off all empty regions.</span></p></li>
+<li><p><b><span style="color:rgb(0, 0, 0);">Crop margin:</span></b><span style="color:rgb(0, 0, 0);"> adds a margin around the cropped subject. This parameter has effect only when “crop=true”. </span></p></li>
+<li><p><b><span style="color:rgb(0, 0, 0);">Scale: </span></b><span style="color:rgb(0, 0, 0);">scales the subject relative to the total image size. It implies “position=center”, unless you specify otherwise. </span></p></li>
+<li><p><b><span style="color:rgb(0, 0, 0);">Position:</span></b><span style="color:rgb(0, 0, 0);"> positions the subject within the image canvas. It can be “original” (default, unless the scale is given), “center” (a value from 0% to 100%), or two values (horizontal, vertical). </span></p></li>
+<li><p><b><span style="color:rgb(0, 0, 0);">Channels:</span></b><span style="color:rgb(0, 0, 0);"> you can request the finalized image (rgba) or the alpha mask. Requiring the latter, though, can lead to a lower final image quality, therefore “rgba” is recommended.</span></p></li>
+<li><p><b><span style="color:rgb(0, 0, 0);">Add a shadow:</span></b><span style="color:rgb(0, 0, 0);"> you can choose to add an artificial shadow to the result. This feature is currently </span><b><span style="color:rgb(0, 0, 0);">only supported for car images,</span></b><span style="color:rgb(0, 0, 0);"> but will soon be available for other subjects too.</span></p></li>
+<li><p><b><span style="color:rgb(0, 0, 0);">Semitransparency:</span></b><span style="color:rgb(0, 0, 0);"> lets you choose whether to have semitransparent regions in the result. Note that this feature is </span><b><span style="color:rgb(0, 0, 0);">only available for car windows</span></b><span style="color:rgb(0, 0, 0);"> at the moment. </span></p></li>
+<li><p><b><span style="color:rgb(0, 0, 0);">Background color: </span></b><span style="color:rgb(0, 0, 0);">lets you add a solid background color. You can either insert a hex color code, or a color name. </span></p></li>
+<li><p><b><span style="color:rgb(0, 0, 0);">Background image:</span></b><span style="color:rgb(0, 0, 0);"> you can add a new image as your background by either providing the image URL or uploading the file.</span></p></li>
+</ul>
+<p><span style="color:rgb(0, 0, 0);">Now let’s visualize this process:</span></p>
+<p><span style="color:rgb(0, 0, 0);">Suppose you want to change the background of an image. </span></p>
+<ol><li><p><span style="color:rgb(0, 0, 0);">In your code, provide the file of the new background image.</span></p></li></ol>
+<figure class="blog-post-image text-center">
+<img alt="" class="img-fluid" src="https://sb.kaleidousercontent.com/67418/1007x587/f10490195a/screenshot-2023-12-04-at-15-37-19.png"/>
+</figure>
+<p><span style="color:rgb(0, 0, 0);">2. Additionally, add the option to include shadows. </span></p>
+<figure class="blog-post-image text-center">
+<img alt="" class="img-fluid" src="https://sb.kaleidousercontent.com/67418/1007x591/460348626d/screenshot-2023-12-04-at-15-38-27.png"/>
+</figure>
+<p><span style="color:rgb(0, 0, 0);">Suppose this is your original image:</span></p>
+<figure class="blog-post-image text-center">
+<img alt="" class="img-fluid" src="https://sb.kaleidousercontent.com/67418/1007x671/b135fa7887/screenshot-2023-12-04-at-15-39-06.png"/>
+</figure>
+<p><span style="color:rgb(0, 0, 0);">You want to replace its uninteresting backdrop with a more vibrant one instead, like this:</span></p>
+<figure class="blog-post-image text-center">
+<img alt="" class="img-fluid" src="https://sb.kaleidousercontent.com/67418/1007x671/d2bc82c567/screenshot-2023-12-04-at-15-39-43.png"/>
+</figure>
+<p><span style="color:rgb(0, 0, 0);">remove.bg will work its magic:</span></p>
+<figure class="blog-post-image text-center">
+<img alt="" class="img-fluid" src="https://sb.kaleidousercontent.com/67418/1007x671/64bb0aad5d/screenshot-2023-12-04-at-15-41-41.png"/>
+</figure>
+<p><span style="color:rgb(0, 0, 0);">Remember that the shadow feature is currently only supported for car images but will soon be available for other subjects too.</span></p>
+<p><span style="color:rgb(0, 0, 0);">That's it! With the power of the API, you can </span><b><span style="color:rgb(0, 0, 0);">edit multiple images</span></b><span style="color:rgb(0, 0, 0);"> with the same background you provide and bring your work process to the next level.</span></p>
+<h2 id="h-how-remove-bg-s-api-can-help-you-scale-your-business"><span style="color:rgb(0, 0, 0);">How remove.bg’s API can help you scale your business</span></h2>
+<p><span style="color:#000000;">Various businesses are using remove.bg's API. Major clothing brands like a</span><a href="/s/b2c-ecommerce"><span style="color:#1155CC;"> B2C e-commerce store</span></a><span style="color:rgb(0, 0, 0);"> and </span><a href="/s/vestiaire-collective"><span style="color:rgb(17, 85, 204);">Vestiaire Collective</span></a><span style="color:rgb(0, 0, 0);"> attribute their reduced production costs and increased margins to remove.bg, which allowed them to </span><b><span style="color:rgb(0, 0, 0);">reduce image costs by 60% and 50%,</span></b><span style="color:rgb(0, 0, 0);"> respectively. </span></p>
+<p><span style="color:rgb(0, 0, 0);">Moreover, most businesses have seen a rise in efficiency since implementing remove.bg's API. For example, </span><a href="/s/fox-mar"><span style="color:rgb(17, 85, 204);">Fox-Mar</span></a><span style="color:rgb(0, 0, 0);">, a photography studio, </span><b><span style="color:rgb(0, 0, 0);">reduced their photo editing time by 50%-75%. </span></b><a href="/s/hitech-digital"><span style="color:rgb(17, 85, 204);">Hitech Digital</span></a><span style="color:rgb(0, 0, 0);">, an India-based outsourcing company, has achieved a </span><b><span style="color:rgb(0, 0, 0);">50%-60% reduction in background removal time. </span></b></p>
+<p><span style="color:rgb(0, 0, 0);">However, the benefits of using remove.bg's API extend beyond just saving time and money. It has been utilized by </span><a href="/s/bosch"><span style="color:rgb(17, 85, 204);">BOSCH</span></a><span style="color:rgb(0, 0, 0);"> to enhance their app for spare parts recognition, </span><b><span style="color:rgb(0, 0, 0);">improving customer experiences.</span></b><span style="color:rgb(0, 0, 0);"> </span><a href="/s/spoak"><span style="color:rgb(17, 85, 204);">Spoak</span></a><span style="color:rgb(0, 0, 0);">, an online interior design platform, has integrated the tool to allow users to visualize and design spaces quickly. </span><a href="/s/deutsche-bahn"><span style="color:rgb(17, 85, 204);">Deutsche Bahn</span></a><span style="color:rgb(0, 0, 0);">, a leading mobility and logistics company worldwide, used it to </span><b><span style="color:rgb(0, 0, 0);">enhance employee engagement</span></b><span style="color:rgb(0, 0, 0);"> in their internal communication platform, DB Planet. </span></p>
+<p><span style="color:rgb(0, 0, 0);">The versatility of remove.bg is unlimited, and there are </span><a href="/b/how-remove-bgs-api-helps-big-brands-increase-their-bottom-line"><span style="color:rgb(17, 85, 204);">countless examples</span></a><span style="color:rgb(0, 0, 0);"> of companies that have not only reduced their time and costs by employing its technology but have also launched new business ventures and realized their ideas.</span></p>
+<h2 id="h-leverage-automation-and-efficiency-with-remove-bg-s-api"><span style="color:rgb(0, 0, 0);">Leverage automation and efficiency with remove.bg's API</span></h2>
+<p><span style="color:rgb(0, 0, 0);">Implementing </span><a href="/api" target="_self"><span style="color:rgb(0, 0, 0);">remove.bg's API</span></a><span style="color:rgb(0, 0, 0);"> provides many exciting features, offering significant value for your image processing requirements. The </span><b><span style="color:rgb(0, 0, 0);">API facilitates sending files to remove.bg from any source,</span></b><span style="color:rgb(0, 0, 0);"> including URLs, leading to exceptional flexibility. </span></p>
+<p><span style="color:rgb(0, 0, 0);">It also has customization features such as </span><b><span style="color:rgb(0, 0, 0);">crop and crop margin,</span></b><span style="color:rgb(0, 0, 0);"> allowing you to keep your focal object in clear view. Other functions involve </span><b><span style="color:rgb(0, 0, 0);">scaling, positioning, and adding shadows</span></b><span style="color:rgb(0, 0, 0);"> and </span><b><span style="color:rgb(0, 0, 0);">semitransparency</span></b><span style="color:rgb(0, 0, 0);"> for an eye-catching photo output. You can also specify the </span><b><span style="color:rgb(0, 0, 0);">background color</span></b><span style="color:rgb(0, 0, 0);"> or </span><b><span style="color:rgb(0, 0, 0);">replace it</span></b><span style="color:rgb(0, 0, 0);"> with an entirely different image for a more original result. </span></p>
+<p><span style="color:rgb(0, 0, 0);">By following this step-by-step guide, you can quickly implement remove.bg's API into your application or website and leverage its powerful background removal capabilities. Retrieve your API key, integrate it into your code, and use remove.bg's API library to simplify the process. </span></p>
+<p><span style="color:rgb(0, 0, 0);">With remove.bg's technology, you can achieve remarkable results, including </span><b><span style="color:rgb(0, 0, 0);">high-quality background removal</span></b><span style="color:rgb(0, 0, 0);"> and customization options, enhancing your images and increasing the user experience on your platform. </span></p>
+<p><span style="color:rgb(0, 0, 0);">Do you need to edit multiple images at once? Contact us to explore benefits and implementation opportunities for your business!</span></p>
+<div class="my-5 text-center">
+<a class="btn btn-lg btn-primary" href="/enterprise/solutions" target="_blank">Contact Us</a>
+</div>
+</article>
+<div class="sharing-buttons d-flex d-md-none align-self-start mr-2">
+<a href="https://www.facebook.com/sharer/sharer.php?u=/b/mastering-remove-bg-api" rel="noopener" target="_blank">
+<i class="fab fa-facebook-square mb-1 mr-2"></i>
+</a> <a href="https://twitter.com/intent/tweet?url=/b/mastering-remove-bg-api" rel="noopener" target="_blank">
+<i class="fab fa-twitter-square mb-1 mr-2"></i>
+</a> <a href="https://www.reddit.com/submit?url=/b/mastering-remove-bg-api" rel="noopener" target="_blank">
+<i class="fab fa-reddit-square mb-1 mr-2"></i>
+</a> <a href="https://www.linkedin.com/shareArticle?url=/b/mastering-remove-bg-api" rel="noopener" target="_blank">
+<i class="fab fa-linkedin"></i>
+</a></div>
+<p class="my-5 lead">
+<a href="/blog">
+<i class="fas fa-arrow-left mr-2"></i>
+<span class="semibold">All blog posts</span>
+</a> </p>
+<div class="mb-5" id="comments">
+<h3>Comments</h3>
+<div class="reply-to-blog" data-controller="new-comment" data-new-comment-hcaptcha-sitekey="51a23611-21cb-4c6e-bcbf-84ee5c14d9ad" style="display: block;">
+<form accept-charset="UTF-8" action="#" class="w-100 mb-4" data-action="submit-&gt;new-comment#requestCaptcha" data-nested="false" data-replica-form="true" data-target="new-comment.form" method="post"><input autocomplete="off" name="authenticity_token" type="hidden" value="wCIImAn1dW0xYnm7euPnUih8D43woOAQcSBR3tqnfeDpUSWN4HK8uncBjO4jqyN-I4yeT5wfacgEC5xtKg0C4g"/>
+<input autocomplete="off" id="comment_parent_id" name="comment[parent_id]" type="hidden"/>
+<input autocomplete="off" id="comment_post_slug" name="comment[post_slug]" type="hidden" value="mastering-remove-bg-api"/>
+<input autocomplete="off" data-target="new-comment.token" id="token" name="token" type="hidden"/>
+<div class="form-row">
+<div class="col">
+<div class="position-relative">
+<textarea aria-label="Comment" class="form-control" data-action="keyup-&gt;new-comment#contentChanged" data-target="new-comment.content" id="comment_content" maxlength="1000" name="comment[content]" placeholder="Start writing your comment here" required="required" rows="5">
+</textarea>
+<span class="position-absolute char-counter mb-1 mr-3 text-muted" style="display: none;">
+<span data-target="new-comment.charCounter">0</span> of 1000 characters
+          </span>
+</div>
+</div>
+</div>
+<div class="form-row mt-2 mt-md-3" data-target="new-comment.submitRow" style="display: none;">
+<div class="col-12 col-md-8">
+<input aria-label="Your Name" class="form-control" id="comment_display_name" name="comment[display_name]" placeholder="Your Name (Publicly visible)" required="required" type="text"/>
+</div>
+<div class="col-12 col-md-4 mt-2 mt-md-0">
+<button class="btn btn-primary w-100 h-100" data-target="new-comment.submitButton" type="submit">Submit Comment</button>
+</div>
+</div>
+</form></div>
+<div class="mb-2">
+<div class="py-3" data-controller="comment" id="comment-284fb244-2a77-4367-a338-2cfd83d48551" v-pre="">
+<div class="mb-2">
+<span class="font-weight-bold mr-1">Abdul Haseeb</span>
+<small class="text-muted">June 08, 2024</small>
+</div>
+<div class="text-break">
+    i want to register my mobile app with remove.bg for OAuth2 login with Kaleido
+  </div>
+<button class="btn btn-link p-0 pt-1" data-action="comment#replyTo" data-comment='{"id":"284fb244-2a77-4367-a338-2cfd83d48551","display_name":"Abdul Haseeb"}'>Answer</button>
+</div>
+<div class="py-3 ml-3 ml-md-5" data-controller="comment" id="comment-88cbe810-7c3b-423e-9bf9-6b5e44b47c3c" v-pre="">
+<div class="mb-2">
+<span class="font-weight-bold mr-1">Viktoria</span>
+<span class="comment-badge px-2 rounded text-uppercase font-weight-bold mr-1">Official</span>
+<small class="text-muted">July 22, 2024</small>
+</div>
+<div class="text-break">
+    Hi there! Please reach out to the support team at <a class="__cf_email__" data-cfemail="d6a5a3a6a6b9a4a296a4b3bbb9a0b3f8b4b1" href="/cdn-cgi/l/email-protection">[email protected]</a>, and they will be happy to help! 
+  </div>
+</div>
+<div class="py-3" data-controller="comment" id="comment-731337c9-16dd-4171-b8ca-80a32d2748ae" v-pre="">
+<div class="mb-2">
+<span class="font-weight-bold mr-1">mohammed</span>
+<small class="text-muted">December 30, 2023</small>
+</div>
+<div class="text-break">
+    great
+  </div>
+<button class="btn btn-link p-0 pt-1" data-action="comment#replyTo" data-comment='{"id":"731337c9-16dd-4171-b8ca-80a32d2748ae","display_name":"mohammed"}'>Answer</button>
+</div>
+<div class="reply-to-comment reply-to-731337c9-16dd-4171-b8ca-80a32d2748ae ml-3 ml-md-5" data-controller="new-comment" data-new-comment-hcaptcha-sitekey="51a23611-21cb-4c6e-bcbf-84ee5c14d9ad" style="display: none;">
+<form accept-charset="UTF-8" action="#" class="w-100 mb-4" data-action="submit-&gt;new-comment#requestCaptcha" data-nested="true" data-replica-form="true" data-target="new-comment.form" method="post"><input autocomplete="off" name="authenticity_token" type="hidden" value="KcH3OMFXZat_QSeprqTKmAQNjTGTnkRj3ypcrkBhgkoAstotKNCsfDki0vz37A60D_0c8_8hzbuqAZEdsMv9SA"/>
+<input autocomplete="off" id="comment_parent_id" name="comment[parent_id]" type="hidden" value="731337c9-16dd-4171-b8ca-80a32d2748ae"/>
+<input autocomplete="off" id="comment_post_slug" name="comment[post_slug]" type="hidden" value="mastering-remove-bg-api"/>
+<input autocomplete="off" data-target="new-comment.token" id="token" name="token" type="hidden"/>
+<div class="form-row">
+<div class="col">
+<div class="position-relative">
+<textarea aria-label="Comment" class="form-control" data-action="keyup-&gt;new-comment#contentChanged" data-target="new-comment.content" id="comment_content" maxlength="1000" name="comment[content]" placeholder="Start writing your comment here" required="required" rows="5">
+</textarea>
+<span class="position-absolute char-counter mb-1 mr-3 text-muted" style="display: none;">
+<span data-target="new-comment.charCounter">0</span> of 1000 characters
+          </span>
+</div>
+</div>
+</div>
+<div class="form-row mt-2 mt-md-3" data-target="new-comment.submitRow" style="display: none;">
+<div class="col-12 col-md-8">
+<input aria-label="Your Name" class="form-control" id="comment_display_name" name="comment[display_name]" placeholder="Your Name (Publicly visible)" required="required" type="text"/>
+</div>
+<div class="col-12 col-md-4 mt-2 mt-md-0">
+<button class="btn btn-primary w-100 h-100" data-target="new-comment.submitButton" type="submit">Submit Comment</button>
+</div>
+</div>
+</form></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="container">
+<div class="container mb-5">
+<div class="blog-related-heading text-center mb-4">
+        Read more
+      </div>
+<div class="row row-eq-height">
+<div class="col-md-6 d-flex flex-column">
+<a class="blog-tile mb-4 d-flex flex-column flex-fill" href="/b/remove-the-background-in-gimp">
+<div class="blog-tile-image" style="background-image: url('https://sb.kaleidousercontent.com/67418/1800x900/488cdc1a37/gimp-rbg.png'); background-size: cover;"></div>
+<div class="px-3 py-4 d-flex flex-column flex-fill" style="justify-content: space-between;">
+<div class="flex-fill">
+<div class="h6" style="text-transform: uppercase; color: #764872">
+            Image Editing
+          </div>
+<h2 class="h3">
+          Remove the background in GIMP <i class="fal fa-long-arrow-right fa-sm d-none d-md-inline"></i>
+</h2>
+</div>
+<div>Oct 20, 2025</div>
+</div>
+</a></div>
+<div class="col-md-6 d-flex flex-column">
+<a class="blog-tile mb-4 d-flex flex-column flex-fill" href="/b/best-photo-background-editors">
+<div class="blog-tile-image" style="background-image: url('https://sb.kaleidousercontent.com/67418/1800x900/f6825c02ff/top-5-bg-removers.png'); background-size: cover;"></div>
+<div class="px-3 py-4 d-flex flex-column flex-fill" style="justify-content: space-between;">
+<div class="flex-fill">
+<div class="h6" style="text-transform: uppercase; color: #764872">
+            Image Editing
+          </div>
+<h2 class="h3">
+          Top 5 best photo background editors <i class="fal fa-long-arrow-right fa-sm d-none d-md-inline"></i>
+</h2>
+</div>
+<div>Oct 06, 2025</div>
+</div>
+</a></div>
+</div>
+</div>
+</div>
+</main>
+<div class="vue-component" data-vue-file="./desktop_app_overlay.vue" data-vue-on="{}" data-vue-props='{"t":"{\"header\":\"Tired of uploading file by file?\",\"text\":\"Process any number of files with just one click\",\"link\":\"Get remove.bg for \"}","link":"/windows-mac-linux","icon":"/_reference/assets/batch-8c16cc3d37b4fed06625795493206efb180b02dfce3af2ae614d84bf106ccd52.svg"}'></div>
+<div class="prism d-none-mobile-app">
+<footer class="bg-white w-full">
+<div class="product-hunt-wrapper flex flex-row align-items-center justify-around py-16">
+<div class="flex-grow-1 pr-3 pr-lg-4">
+<div class="border"></div>
+</div>
+<div>
+<a aria-label="View reviews on Product Hunt" href="https://www.producthunt.com/products/remove-bg/reviews?utm_source=badge-product_rating&amp;utm_medium=badge&amp;utm_souce=badge-remove-bg" target="_blank">
+<img alt="" aria-hidden="true" height="108" src="https://api.producthunt.com/widgets/embed-image/v1/product_rating.svg?product_id=104427&amp;theme=neutral" style="width: 242px; height: 108px;" width="242"/>
+</a>
+</div>
+<div class="flex-grow-1 pl-3 pl-lg-4">
+<div class="border"></div>
+</div>
+</div>
+<p-container class="py-16" wide="">
+<p-grid :columns="4" two-col-on-mobile="">
+<ul>
+<li class="pt-6 pb-3">
+<h4 class="font-body mb-0 font-bold text-base text-typo-secondary text-sm">
+                Learn more
+              </h4>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/f/overview">
+                  All features
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/g/photographers">
+                  Photographers
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/g/marketing">
+                  Marketing
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/g/developers">
+                  Developers
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/g/ecommerce">
+                  Ecommerce
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/g/media">
+                  Media
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/g/car-dealerships">
+                  Car Dealerships
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/enterprise/solutions">
+                  Enterprise
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/success_stories">
+                  Success stories
+                </p-nav-link>
+</span>
+</li>
+</ul>
+<ul>
+<li class="pt-6 pb-3">
+<h4 class="font-body mb-0 font-bold text-base text-typo-secondary text-sm">
+                Tools &amp; API
+              </h4>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/api">
+                  API Documentation
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/tools-api">
+                  Integrations, tools &amp; apps
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/a/remove-background-from-image-photoshop-plugin">
+                  Photoshop Extension
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/a/background-remover-windows-mac-linux">
+                  Windows / Mac / Linux
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/a/free-background-remover-app-android">
+                  Android App
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/design_templates">
+                  Design Templates
+                </p-nav-link>
+</span>
+</li>
+</ul>
+<ul>
+<li class="pt-6 pb-3">
+<h4 class="font-body mb-0 font-bold text-base text-typo-secondary text-sm">
+                Support
+              </h4>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/help">
+                  Help &amp; FAQs
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/support">
+                  Contact us
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/refunds">
+                  Refunds
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="http://status.kaleido.ai">
+                  Platform Status
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/resources">
+                  Resources
+                </p-nav-link>
+</span>
+</li>
+</ul>
+<ul>
+<li class="pt-6 pb-3">
+<h4 class="font-body mb-0 font-bold text-base text-typo-secondary text-sm">
+                Company
+              </h4>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/blog">
+                  Blog
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/affiliate/info">
+                  Affiliate Program
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="https://www.designify.com?utm_campaign=rbg+referral&amp;utm_medium=referral&amp;utm_source=rbg+footer">
+                  Create automatic designs
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="https://www.unscreen.com">
+                  Video Background Removal
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="https://www.lifeatcanva.com">
+                  Careers
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/about-us">
+                  About us
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/press">
+                  Press &amp; Partnerships
+                </p-nav-link>
+</span>
+</li>
+</ul>
+</p-grid>
+</p-container>
+<p-wave-section class="bg-typo-secondary" position="start">
+<p-container class="py-16" wide="">
+<div class="flex flex-column lg:flex-row lg:justify-between align-items-center gap-8">
+<div class="flex flex-column flex-lg-row gap-8 justify-between align-items-center w-full">
+<language-picker :current-locale='{"code":"en","name":"English"}' :locales='[{"code":"id","name":"Bahasa Indonesia","url":"/id/b/mastering-remove-bg-api"},{"code":"de","name":"Deutsch","url":"/de/b/mastering-remove-bg-api"},{"code":"en","name":"English","url":"/b/mastering-remove-bg-api"},{"code":"es","name":"Español","url":"/es/b/mastering-remove-bg-api"},{"code":"fr","name":"Français","url":"/fr/b/mastering-remove-bg-api"},{"code":"it","name":"Italiano","url":"/it/b/mastering-remove-bg-api"},{"code":"pt-br","name":"Português","url":"/pt-br/b/mastering-remove-bg-api"},{"code":"ru","name":"Русский","url":"/ru/b/mastering-remove-bg-api"},{"code":"ko","name":"한국어","url":"/ko/b/mastering-remove-bg-api"},{"code":"ja","name":"日本語","url":"/ja/b/mastering-remove-bg-api"},{"code":"zh","name":"简体中文","url":"/zh/b/mastering-remove-bg-api"},{"code":"zh-tw","name":"繁體中文","url":"/zh-tw/b/mastering-remove-bg-api"},{"code":"pl","name":"Polski","url":"/pl/b/mastering-remove-bg-api"},{"code":"hu","name":"Magyar","url":"/hu/b/mastering-remove-bg-api"},{"code":"th","name":"ภาษาไทย","url":"/th/b/mastering-remove-bg-api"},{"code":"da","name":"Dansk","url":"/da/b/mastering-remove-bg-api"},{"code":"el","name":"Ελληνικά","url":"/el/b/mastering-remove-bg-api"},{"code":"uk","name":"Українська","url":"/uk/b/mastering-remove-bg-api"},{"code":"ms","name":"Melayu","url":"/ms/b/mastering-remove-bg-api"},{"code":"vi","name":"Tiếng Việt","url":"/vi/b/mastering-remove-bg-api"},{"code":"sv","name":"Svenska","url":"/sv/b/mastering-remove-bg-api"},{"code":"tr","name":"Türkçe","url":"/tr/b/mastering-remove-bg-api"},{"code":"cs","name":"Čeština","url":"/cs/b/mastering-remove-bg-api"},{"code":"ro","name":"Română","url":"/ro/b/mastering-remove-bg-api"},{"code":"lv","name":"Latviešu","url":"/lv/b/mastering-remove-bg-api"},{"code":"fi","name":"Suomi","url":"/fi/b/mastering-remove-bg-api"},{"code":"bg","name":"Български","url":"/bg/b/mastering-remove-bg-api"},{"code":"sr","name":"Srpski","url":"/sr/b/mastering-remove-bg-api"},{"code":"sl","name":"Slovenščina","url":"/sl/b/mastering-remove-bg-api"},{"code":"lt","name":"Lietuvių","url":"/lt/b/mastering-remove-bg-api"},{"code":"et","name":"Eesti","url":"/et/b/mastering-remove-bg-api"},{"code":"nl","name":"Nederlands","url":"/nl/b/mastering-remove-bg-api"},{"code":"no","name":"Norsk","url":"/no/b/mastering-remove-bg-api"},{"code":"hr","name":"Hrvatski","url":"/hr/b/mastering-remove-bg-api"},{"code":"sk","name":"Slovenčina","url":"/sk/b/mastering-remove-bg-api"}]' style="margin-right: 0 !important;">
+</language-picker>
+<ul class="flex flex-wrap gap-2 sm:gap-x-3 mb-0">
+<li>
+<p-icon-button :draggable="false" aria-label="Facebook" as="link" href="https://www.facebook.com/removebg" target="_blank"><p-facebook-icon></p-facebook-icon></p-icon-button>
+</li>
+<li>
+<p-icon-button :draggable="false" aria-label="Instagram" as="link" href="https://www.instagram.com/removebg.official" target="_blank"><p-instagram-icon></p-instagram-icon></p-icon-button>
+</li>
+<li>
+<p-icon-button :draggable="false" aria-label="Twitter" as="link" href="https://twitter.com/remove_bg" target="_blank"><p-twitter-icon></p-twitter-icon></p-icon-button>
+</li>
+<li>
+<p-icon-button :draggable="false" aria-label="TikTok" as="link" href="https://www.tiktok.com/@remove.bg_official" target="_blank"><p-tiktok-icon></p-tiktok-icon></p-icon-button>
+</li>
+<li>
+<p-icon-button :draggable="false" aria-label="YouTube" as="link" href="https://www.youtube.com/@removebg.official" target="_blank"><p-youtube-icon></p-youtube-icon></p-icon-button>
+</li>
+<li>
+<p-icon-button :draggable="false" aria-label="LinkedIn" as="link" href="https://www.linkedin.com/showcase/remove-bg" target="_blank"><p-linkedin-icon></p-linkedin-icon></p-icon-button>
+</li>
+</ul>
+</div>
+<div class="flex flex-column-reverse flex-lg-row gap-8 justify-between align-items-center w-full">
+<p class="mt-4 text-xs text-white">© remove.bg, a Canva Austria GmbH brand</p>
+<ul class="flex flex-col lg:flex-row lg:!mt-0 lg:space-x-6 mb-0 align-items-center align-items-lg-start text-xs">
+<li class="flex-shrink: 1; flex-grow:1;">
+<p-nav-link :draggable="false" height="sm" href="/tos" light="">
+                    Terms of Service
+                  </p-nav-link>
+</li>
+<li class="flex-shrink: 1; flex-grow:1;">
+<p-nav-link :draggable="false" height="sm" href="/gtc" light="">
+                    General Terms and Conditions
+                  </p-nav-link>
+</li>
+<li class="flex-shrink: 1; flex-grow:1;">
+<p-nav-link :draggable="false" height="sm" href="/privacy" light="">
+                    Privacy Policy
+                  </p-nav-link>
+</li>
+<li class="flex-shrink: 1; flex-grow:1;">
+<p-nav-link :draggable="false" height="sm" href="/cookies" light="">
+                    Cookie Policy
+                  </p-nav-link>
+</li>
+<li class="flex-shrink: 1; flex-grow:1;">
+<p-nav-link :draggable="false" height="sm" href="/imprint" light="">
+                    Imprint
+                  </p-nav-link>
+</li>
+</ul>
+</div>
+</div>
+</p-container>
+</p-wave-section>
+</footer>
+</div>
+<div class="white-popup mfp-hide" data-controller="improvedialog" id="improvedialog-popup" style="max-width: 580px">
+<h3 class="text-center" style="margin: -20px -20px 25px -20px; padding: 20px 20px 15px 20px; background: #ecf1f9;">
+    Thanks for your feedback!
+  </h3>
+<div data-target="improvedialog.initial">
+<p class="lead">
+      Want to help us improve? <span style="opacity: 0.5;">(optional)</span>
+</p>
+<ul style="list-style-type: none; padding-left: 0px;">
+<li>
+<i class="fas fa-arrow-right" style="margin-right: 5px;"></i>
+        Contribute this image &amp; help us make remove.bg better
+      </li>
+<li>
+<i class="fas fa-arrow-right" style="margin-right: 5px;"></i>
+        Teach the Artificial Intelligence
+      </li>
+<li>
+<i class="fas fa-arrow-right" style="margin-right: 5px;"></i>
+        Get better results for similar images in the future
+      </li>
+</ul>
+<div style="font-size: 80%; margin-top: 15px;">
+<label data-target="improvedialog.terms" style="font-weight: 300">
+<input type="checkbox"/>
+        I agree to the <a href="/ipc" style="color: inherit; text-decoration: underline;" target="_blank">Improvement Program Conditions</a>.*
+      </label>
+<label data-target="improvedialog.remember" style="font-weight: 300">
+<input type="checkbox"/>
+        Remember my decision for future images that I rate negatively
+      </label>
+</div>
+<div class="row" style="text-align: center;">
+<div class="col-md-6">
+<button class="btn btn-outline-primary" data-action="click-&gt;improvedialog#accept" style="margin-top: 15px;">
+          Yes, contribute image
+        </button>
+<div style="font-size: 75%; opacity: 0.75;">
+          Choose if you want us to use this image for quality improvements.
+        </div>
+</div>
+<div class="col-md-6">
+<button class="btn btn-outline-primary" data-action="click-&gt;improvedialog#reject" style="margin-top: 15px;">
+          No, don't contribute
+        </button>
+<div style="font-size: 75%; opacity: 0.75;">
+          Choose if you do NOT want us to use this image for quality improvements.
+        </div>
+</div>
+</div>
+</div>
+<div class="col-md-12 text-center">
+<div data-target="improvedialog.accepted">
+<p class="lead">Your image will be used for future improvements of remove.bg.</p>
+<button class="btn btn-primary">Close</button>
+</div>
+<div data-target="improvedialog.rejected">
+<p class="lead">Your image will NOT be used for future improvements of remove.bg.</p>
+<button class="btn btn-primary">Close</button>
+</div>
+</div>
+</div>
+<div class="vue-component" data-vue-file="./cookies.vue" data-vue-on="{}" data-vue-props='{"renderAs":"banner","hotjarEnabled":true,"country":"PK","explicitConsent":false,"showRejectAll":true,"ip":"182.184.225.82","consentShareSites":[],"cookiePolicyVersion":"2025-08-04","t":"{\"consent\":\"By using remove.bg you agree to the use of cookies. You can find details on how we use cookies in our \\u003ca target=\\\"_blank\\\" href=\\\"/cookies\\\"\\u003eCookie Policy\\u003c/a\\u003e.\",\"eu_consent\":\"We use cookies to improve your experience and for analysis. You can deactivate them anytime.\",\"header\":\"Cookies\",\"open_settings\":\"Information \\u0026 Settings\",\"modal_header\":\"Cookie Settings\",\"modal_cookie_info\":\"To provide you a great experience and for certain functions, we use so-called cookies. Cookies are small text files that are stored on your device. For more info and a full list of cookies we use go to our \\u003ca target=\\\"_blank\\\" href=\\\"/cookies\\\"\\u003eCookie Policy\\u003c/a\\u003e.\",\"always_on\":\"Always on\",\"close\":\"Close\",\"essential\":{\"header\":\"Essential Cookies\",\"description\":\"are necessary for features which are essential to use our site, such as signing up, logging in or making purchases.\"},\"functional\":{\"header\":\"Functional Cookies\",\"description\":\"are used to enhance the functionality of this site, e.g. by remembering your settings and preferences to provide you with a better experience.\"},\"performance\":{\"header\":\"Performance Cookies\",\"description\":\"help us to measure traffic and usage data and to analyze how our Services are used in order to provide you with a better user experience and maintain, operate and improve our Services. These cookies may be set by us or third-party providers whose services we have added to our websites and apps.\"},\"targeting\":{\"header\":\"Targeting cookies\",\"description\":\"help us show you ads that are useful to you on our websites or on third-party websites, and measure the effectiveness of the relevant ad campaigns.\"},\"accept_selected\":\"Accept selected\",\"accept_all\":\"Accept all\",\"reject_all\":\"Reject all\",\"manage_cookies\":\"Manage Cookies\"}"}'></div>
+</div>
+<div id="replica-notice">Independent replica · Free browser AI · <a href="/replica-coverage">Coverage &amp; limitations</a><button aria-label="Dismiss replica notice" onclick="this.parentElement.remove()">×</button></div></body>
+
+<noscript>
+<img alt="" height="1" src="https://px.ads.linkedin.com/collect/?pid=6421385&amp;fmt=gif" style="display: none" width="1"/>
+</noscript>
+
+<noscript>
+<img alt="" height="1" src="https://www.facebook.com/tr?id=676359984043591&amp;ev=PageView&amp;noscript=1" style="display:none" width="1"/>
+</noscript>
+<style>
+  [v-cloak] {
+    display: none;
+  }
+
+  /* Skip to main content link styles */
+  .skip-to-main {
+    position: absolute;
+    top: -40px;
+    left: 6px;
+    background: #000;
+    color: #fff;
+    padding: 8px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+    z-index: 9999;
+    transition: top 0.3s;
+  }
+
+  .skip-to-main:focus {
+    top: 6px;
+  }
+</style>
+</html>

@@ -1,0 +1,2 @@
+import {removeBackground} from 'https://esm.sh/@imgly/background-removal@1.7.0';
+self.onmessage=async e=>{const{id,file}=e.data;try{const result=await removeBackground(file,{model:'isnet_quint8',device:'cpu',proxyToWorker:false,progress:(key,n,total)=>self.postMessage({id,progress:n<total?`Downloading AI model… ${Math.round(n/total*100)}%`:'Removing background…'})});self.postMessage({id,result})}catch(error){self.postMessage({id,error:error.message})}};

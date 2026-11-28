@@ -1,0 +1,33 @@
+{
+  "apply": "Apply",
+  "blur": "Blur",
+  "brush_size": "Brush Size",
+  "cancel": "Cancel",
+  "color": "Color",
+  "download": "Download",
+  "download_hd_signed_out_popup": "Want to download HD? Please log into your account first and then come back here.",
+  "download_image": "Download image",
+  "erase": "Erase",
+  "failed_to_open_image": "Failed to open image in editor.",
+  "loading_image": "Loading image...",
+  "modal_close": "Close",
+  "offset": "Offset",
+  "photo": "Photo",
+  "please_try_again_or_contact_us": "Please try again later and if the problem persists contact team@remove.bg.",
+  "preparing_image_for_download": "Preparing image for download ...",
+  "redo": "Redo",
+  "restore": "Restore",
+  "search_background": "Search Background",
+  "select_photo": "Select Photo",
+  "set_zoom_to_100_percent": "Set zoom to 100%",
+  "share_image": "Share image",
+  "tab_background": "Background",
+  "tab_close": "Close",
+  "tab_erase_restore": "Erase / Restore",
+  "tab_open": "Open",
+  "undo": "Undo",
+  "upload_background": "Upload Background",
+  "warn_before_closing": "Do you really want to close the editor? This will discard your edits.",
+  "zoom_in": "Zoom in",
+  "zoom_out": "Zoom out"
+}

@@ -1,0 +1,126 @@
+# PluckBG — Record Register
+
+## Register rules
+
+This is the append-only event register for PluckBG. `STATUS.md` is the current state; `FILE_REGISTER.json` is the per-file SHA-256 inventory.
+
+The earlier implementation entries below are a **retrospective reconstruction from this chat, tool results, source commits, and `dist/coverage.json`**, not a contemporaneous terminal transcript. Related repeated reads, retries, and polls are grouped into one event. Exact times are given only where the retained evidence supplies them. Dates and times use America/Los_Angeles (PST on 2026-11-27). No claim is made that unrecorded checks passed.
+
+For each new meaningful step, append an ID, date/time when known, action, result, and evidence. Do not rewrite old failures into successes. Record corrections as new entries. Do not record credentials, authentication headers, or private tokens.
+
+## Artifact register
+
+| Artifact | Purpose |
+| --- | --- |
+| `STATUS.md` | Latest outcome, task progress, known gaps, and next work |
+| `RECORD_REGISTER.md` | Event-level implementation and update history |
+| `FILE_REGISTER.json` | Paths, sizes, categories, and SHA-256 hashes for project files except the inventory itself |
+| `README.md` | Local preview, project layout, and scope |
+| `AGENTS.md` | Instructions to maintain these records in future work |
+| `dist/` | Complete checked-in static website payload |
+| `dist/coverage.json` | Capture targets, routes, failures, service exclusions, and verification scope |
+| `dist/replica-coverage/index.html` | Visitor-facing coverage disclosure and searchable page directory |
+| `dist/replica.js` | Public-interface adapters and media fallback |
+| `dist/engine.js` | Independent engine-to-editor layer adapter |
+| `dist/ai-worker.js` | Dedicated background-removal worker |
+| `dist/studio/` | Earlier standalone/fallback editor |
+| `dist/editor-source.zip` | Downloadable independent editor/adapter source bundle |
+| `.openai/hosting.json` | Existing Sites project identity and hosting configuration |
+
+## Historical implementation events — 2026-11-27
+
+| ID | Time (PST) | Step / update | Recorded outcome / evidence |
+| --- | --- | --- | --- |
+| RR-001 | Not retained | User requested a same-to-same remove.bg website and tools | Original scope established; proprietary engine equivalence was identified as a constraint |
+| RR-002 | Not retained | Read Sites workflow and local-preview guidance | Selected buildless static HTML/JS and the existing Codex workspace |
+| RR-003 | Not retained | Opened remove.bg with web and browser tools | Inspected navigation, hero media, upload widget, samples, comparisons, use cases, testimonials, gallery, blog, newsletter, footer, and cookie widget |
+| RR-004 | Not retained | Read DOM-visible asset URLs and page controls | Reference imagery, videos, tab categories, and local page destinations identified |
+| RR-005 | 06:36 | Registered new Sites project | Project ID `appgprj_6b09957ba8c881918c5c20317d10c0b7`; public URL label `background-studio-jv` |
+| RR-006 | Not retained | Persisted hosting manifest and built first static page | Created initial `index.html`, styling, and independent editor JavaScript |
+| RR-007 | Not retained | Implemented first editor | Upload, drag/drop, paste, image URL, sample selection, queue, erase/restore, undo/reset, color/photo backgrounds, blur, and PNG export were implemented; this did not constitute exhaustive feature verification |
+| RR-008 | Not retained | Checked IMG.LY documentation | Integrated pinned `@imgly/background-removal@1.7.0`; acknowledged its engine differs from remove.bg |
+| RR-009 | Not retained | Corrected queue-selection guard | Fixed a guard that prevented processing later queued images |
+| RR-010 | Not retained | Ran JavaScript syntax check and local HTTP preview | Initial page loaded and controls were visible |
+| RR-011 | Not retained | Encountered restricted shell network access | Requested task-scoped network permission before network-dependent verification and publication |
+| RR-012 | Not retained | Processed a public sample with the independent engine | First model download completed; a cutout result became ready |
+| RR-013 | Not retained | Checked background-color editing | Result displayed with a chosen background; cutout quality was visibly different from the proprietary reference |
+| RR-014 | Not retained | Corrected comparison assets | Replaced guessed animal/car/graphics comparison paths with observed source URLs |
+| RR-015 | Not retained | First source-packaging attempt used an invalid archive location | Helper rejected an archive inside the checkout; moved archive output outside it |
+| RR-016 | Not retained | Reconciled initial Git checkout state | Initial repository had no commits; source preparation was completed through the Sites helper |
+| RR-017 | Not retained | Git HTTPS failed with Schannel credentials error | Set repository-local Git SSL backend to OpenSSL; did not disable certificate verification |
+| RR-018 | 06:46 | Committed first application | Commit `628a8e642079f90aeac40f8da49e727473bb26c5` |
+| RR-019 | 06:47 | Published first owner-private version | Version 1; deployment `appgdep_6b0997dc7c508191bb286d3f3bbd6b57` succeeded |
+| RR-020 | Not retained | Opened first publication | Browser returned a ChatGPT sign-in gate; initial local server was stopped |
+| RR-021 | Not retained | User rejected partial coverage and requested all pages/widgets plus public access | Scope expanded; first implementation explicitly acknowledged as incomplete |
+| RR-022 | Not retained | Re-read Sites workflow and inspected current project and repository | Kept the same project identity and checkout; no replacement Site was created |
+| RR-023 | 08:05 | Updated Site access to public | Access update returned `public`; later deployment and anonymous HTTP checks were still needed to verify the gate was removed |
+| RR-024 | Not retained | Inspected sitemap index and navigation | Found nine sitemap families, hundreds of English pages, and translated variants |
+| RR-025 | Not retained | Initial shell HTTP requests received 403 | Ordinary public-page requests succeeded with a browser User-Agent; no CAPTCHA or authentication challenge was bypassed |
+| RR-026 | Not retained | Installed Beautiful Soup in workspace scratch dependencies | Used for public-markup capture and transformation; scratch dependency installation was not part of the deployable site |
+| RR-027 | Not retained | Inspected public HTML and compiled client bundle | Identified Vue components, translation metadata, presentation assets, upload code, and editor layer expectations |
+| RR-028 | Not retained | User selected an independent engine instead of private backend access | Continued with IMG.LY, without claiming proprietary model parity |
+| RR-029 | Not retained | Implemented public-page capture tooling | Captured full public page markup rather than manually recreating only a landing page |
+| RR-030 | Not retained | Sanitized captured content | Removed/guarded reference authentication and tracking, rerouted local navigation, and prevented unsupported private-service submissions |
+| RR-031 | Not retained | First large capture pass | 323 pages captured; 86 failed with HTTP 429 rate limits |
+| RR-032 | Not retained | Added throttling and HTTP 429 backoff | Retried missing pages with fewer workers and explicit waits |
+| RR-033 | Not retained | Retained original presentation components and introduced public adapters | Original layout, tabs, comparisons, testimonial sections, gallery, blog/newsletter presentation, and footer structure were preserved where captured |
+| RR-034 | Not retained | Added embedded independent editor handoff | Samples and uploads initially opened the standalone editor in an iframe; this was subsequently replaced by a closer original-editor integration |
+| RR-035 | Not retained | Browser-checked captured homepage | Original visual layout and category-tab behavior were observed; sample handoff reached model downloading |
+| RR-036 | Not retained | Capture retry pass completed | 406 pages retrieved; three remaining source targets returned HTTP 500 |
+| RR-037 | Not retained | Audited internal links beyond sitemap | Found about 1,440 additional automation/integration detail pages; added linked destinations to the capture queue |
+| RR-038 | Not retained | Preserved standalone editor under `dist/studio/` | Added parent-frame messaging and embedded-mode styling as a fallback |
+| RR-039 | Not retained | Tested larger `isnet_fp16` model | In-app browser failed to allocate a model buffer; reverted to smaller `isnet_quint8` for compatibility |
+| RR-040 | Not retained | Adapted original client editor to independent processing | Replaced private image-service operations with local operations; reference trust-token requests were removed from the local processing path, without accessing the protected original backend |
+| RR-041 | Not retained | Initial local layer ZIP handoff failed | Original renderer reported a corrupted ZIP; this path was superseded |
+| RR-042 | Not retained | Replaced ZIP handoff with direct editable layers | Passed foreground, alpha, and shadow layer data directly into the reference renderer |
+| RR-043 | Not retained | Moved inference into a dedicated worker | Added serialized worker requests and progress reporting so processing need not run on the page's main thread |
+| RR-044 | Not retained | Worker inference tests encountered browser timeouts | Closed heavy test tabs; did not mark the revised AI path as fully verified |
+| RR-045 | Not retained | Added already-transparent input handling | Used a transparency heuristic to avoid unnecessary segmentation for clearly pre-cut inputs; this later enabled a renderer test, not an AI inference test |
+| RR-046 | Not retained | Captured background-photo and magic-template metadata | All 80 photo-background collections were captured; magic template metadata does not provide a working scene-generation backend |
+| RR-047 | Not retained | Restored photo-catalog behavior and guarded external actions | Added catalog lookup/search, explicit service notices, and download-then-open guidance for Canva handoffs |
+| RR-048 | Not retained | Final linked-page capture pass | 1,873 targets attempted; 1,865 captured; eight failures retained in coverage metadata |
+| RR-049 | Not retained | Captured presentation assets and reviewed failures | Report contains 12 failed asset candidates, including malformed JavaScript-template strings; did not claim all asset candidates were individually resolved |
+| RR-050 | Not retained | Detected empty application-bundle file after capture | Finalization restored the original bundle and applied the independent-engine hooks; syntax checks then passed |
+| RR-051 | Not retained | Created coverage page and explicit unavailable-route notices | Captured legal content labeled as reference material; account routes became no-account-required notices rather than credential forms |
+| RR-052 | Not retained | Exercised original editor using an already-transparent image | Image rendered correctly; color panel and effects panel were inspected/exercised within the recorded scope |
+| RR-053 | Not retained | Tested original-editor PNG download | Full-resolution export completed; this is not evidence of a full AI-inference run |
+| RR-054 | Not retained | Inspected remaining Cutout controls | A later browser operation timed out; exhaustive brush/widget validation remained open |
+| RR-055 | 09:06 | Committed expanded captured site | Commit `9b21a5e0100c04c836c94922340aae139e1f3ea5` |
+| RR-056 | Not retained | Source upload stalled and returned HTTP 403 | Retained local commits; refreshed the short-lived source credential; reduced repository-local Git packing memory settings |
+| RR-057 | Not retained | Added four blog pagination routes and icons | Captured pages 2–5, routed query navigation correctly, and captured referenced favicons |
+| RR-058 | Not retained | Corrected feedback/privacy handling and added local captured-page search | Unsupported feedback does not claim an image was submitted for training; local search uses captured page metadata |
+| RR-059 | 09:14 | Committed pagination and public-site improvements | Commit `c9c424c43da1ff2c1ef2081d1351a5bb5bf6a1e9`; reported capture count became 1,869 |
+| RR-060 | 09:16 | Redeployed existing saved version through public operation | Public deployment `appgdep_6b09bacb4df0819184491b59dedf4b32` succeeded |
+| RR-061 | Not retained | Made anonymous HTTP request | HTTP 200 and no `Log in to access` gate; public access independently verified |
+| RR-062 | 09:19–09:20 | Saved and remotely built expanded version 2 | Local archive completion was delayed, so supported source-only remote-build fallback was used; deployment `appgdep_6b09bb9780ac81919c05eeecedf87b44` succeeded |
+| RR-063 | Not retained | Local archive eventually completed | Helper verified pushed source and matching archive for `c9c424c…`; archive output stayed outside the checkout |
+| RR-064 | Not retained | Found editor-guidance media using unmirrored root paths | Added original-CDN path repair and one-time media fallback; source erase-guidance MP4 returned HTTP 200 |
+| RR-065 | 09:23 | Committed final media fallback | Commit `d863e1e47e36f0ac0ea94eea14ac1c0ba579b0c8` |
+| RR-066 | Not retained | Verified expanded publication anonymously | `coverage.json` reported 1,869 captured routes; `/blog/page/2/` returned HTTP 200 without sign-in |
+| RR-067 | 09:28 | Saved and deployed version 3 | Source-only remote build used while local packaging was delayed; deployment `appgdep_6b09bda365e88191bdd1b5bb39521266` succeeded |
+| RR-068 | Not retained | Final local archive completed | Helper returned matching source `d863e1e…` and `background-studio-full.tar.gz` |
+| RR-069 | Not retained | Verified final live files | Public `replica.js` contained media repair; public `coverage.json` reported 1,869; preview server stopped and browser handoff requested |
+| RR-070 | Not retained | Reported outcome to user | Explicitly disclosed incomplete parity, eight failed source URLs, missing translated/private services, and worker verification limits |
+
+## Documentation and GitHub task — 2026-11-27
+
+| ID | Time (PST) | Step / update | Recorded outcome / evidence |
+| --- | --- | --- | --- |
+| RR-071 | Not retained | User requested Record Register, `STATUS.md`, all steps/updates, and push to `rankint360/PluckBG` | Current task authorized; no force-push or destructive overwrite requested |
+| RR-072 | Before 20:58 | Inspected local checkout and applicable ancestor instruction files | Working tree was clean; four application commits present; no applicable `AGENTS.md` found in inspected ancestors |
+| RR-073 | Before 20:58 | Inspected connected GitHub repository | Empty public repository on default branch `main`; connected account reported admin and push permission |
+| RR-074 | Before 20:58 | Inspected local Git tooling and access | `gh` CLI absent; Git Credential Manager configured; public `ls-remote` completed with an empty result, consistent with an empty repository |
+| RR-075 | Before 20:58 | Scanned project for selected high-confidence credential patterns | No matching file paths reported for Sites write tokens, GitHub PAT patterns, OpenAI project-key patterns, or private-key headers; this was a limited pattern scan, not a complete security audit |
+| RR-076 | Before 20:58 | Requested network permission for GitHub upload | Task-scoped network access granted |
+| RR-077 | 20:58 | Read capture report and actual project inventory | `dist/` contained 1,982 files / 191,958,413 bytes before new documentation; no individual checked-in file approached GitHub's 100 MB file limit |
+| RR-078 | Not retained | Created Record Register, status snapshot, README, and future recordkeeping instructions | Earlier history labeled retrospective; existing limitations retained rather than rewritten as successes |
+| RR-079 | In progress | Generate file hashes, check upload access, commit and push project | Outcome pending; append concrete results below |
+| RR-080 | Not retained | Tried non-interactive Git push dry run | Failed: Git Credential Manager could not persist/access the `wincredman` credential store and could not get a password; no branch was pushed by this attempt |
+| RR-081 | Not retained | Selected authenticated GitHub connector as upload fallback | Repository initialization will have separate GitHub import commits; original local Sites commits remain preserved and their SHAs are recorded above |
+| RR-082 | Not retained | Added inventory generator and byte-preserving Git attributes | `tools/update_file_register.py` inventories all tracked/non-ignored project files; `.gitattributes` disables line-ending conversion for byte-level verification |
+
+## Scope of the GitHub upload
+
+All files in the application checkout are included, together with the new records and instructions. Existing Git application history is preserved locally and its original SHAs are documented; the connector-based GitHub import creates its own commit history. Deployment archives and temporary capture/download environments stored outside this checkout are generated/scratch material, not omitted application payload; the checked-in `dist/` contains the website files. No `.git` internals, credential stores, raw tool transcripts, browser caches, or unrelated workspace directories are part of the upload.
+
+Future updates must append their actual result here and refresh `STATUS.md` and the file inventory when files change.

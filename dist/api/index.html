@@ -1,0 +1,2483 @@
+<!DOCTYPE HTML>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<title>
+    Background Removal API – remove.bg
+  </title>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<meta content="Kaleido" name="author"/>
+<meta content="Background Removal API – remove.bg" property="og:title"/>
+<meta content="/images/remove_image_background.jpg" property="og:image"/>
+<meta content="/images/remove_image_background.jpg" property="twitter:image"/>
+<meta content="/api" property="og:url"/>
+<meta content="remove.bg" property="og:site_name"/>
+<meta content="The simplest way to remove image backgrounds programmatically" property="og:description"/>
+<meta content="Background Removal API – remove.bg" property="twitter:title"/>
+<meta content="/api" property="twitter:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="52d097c5b981cc6d5407437bcff989ff867e5766" property="naver-site-verification"/>
+<meta content='{"enabled":false,"custom_events_enabled":false}' property="snowplow"/>
+<meta content="production" property="canva-env"/>
+<meta content='{"zoom_events":false,"pricing_page_new_layout_experiment":false,"disable_credits_rollover":true,"black_friday":false,"edit_in_canva_widget":true,"sunset_announcement":true,"show_canva_bulk_info":true,"custom_volume_cta":false,"sunset_payments_disabled":true}' name="feature-flags"/>
+<meta content="{&quot;max_file_size_limit_mb&quot;:&quot;22&quot;,&quot;max_output_resolution_mp&quot;:50,&quot;banner&quot;:{&quot;name&quot;:&quot;sunset_announcement_banner&quot;,&quot;slug&quot;:&quot;sunset_announcement_banner&quot;,&quot;tone&quot;:&quot;neutral&quot;,&quot;remember_cta_action&quot;:true,&quot;html&quot;:&quot;\u003cspan\u003e\n  remove.bg's background removal is moving to \u003ca href=\&quot;https://www.canva.com/features/background-remover/?utm_source=RBG_website\u0026amp;utm_medium=removebg\u0026amp;utm_content=RBG_sunsetting_banner_page\&quot; target=\&quot;_blank\&quot; class=\&quot;underline\&quot;\u003eCanva\u003c/a\u003e. The standalone website will no longer be available from 1 December 2026 at 9:00am CET. You can \u003ca href=\&quot;/faq\&quot; target=\&quot;_blank\&quot; class=\&quot;underline\&quot;\u003elearn more here\u003c/a\u003e, and visit our updated \u003ca href=\&quot;/gtc\&quot; target=\&quot;_blank\&quot; class=\&quot;underline\&quot;\u003eGeneral Terms and Conditions\u003c/a\u003e.\n\u003c/span\u003e\n&quot;,&quot;dismissible&quot;:false}}" name="configs"/>
+<meta content='{"signed_in":false,"new_editor_url":"/upload","home_url":"/","mobile_app":false,"android_app_version":null,"mobile_app_supports_inline_editor":null,"credits_balance":"0","country":"PK"}' name="user"/>
+<meta content='{"root_url": "/", "signup_url": "/replica-account", "login_url": "/replica-account", "pricing_url": "/pricing", "credits_info_url": "/credits_info", "ipc_url": "/replica-service-disabled", "session_preferences_url": "/replica-service-disabled", "tos_url": "/tos", "translations": "/_reference/assets/locales/en-0495591aff9451a37309a4fb827694fd020dde4edc4f0f026b86c47b13ad2b04.json", "editor_translations": "/_reference/assets/locales/editor/en-f29dc47524d20754ea4cf201282a87467f8709ad0c288292814c1744f6b0c16c.json"}' name="routes"/>
+<meta content="index, follow" name="robots"/>
+
+<meta content="The simplest way to remove image backgrounds programmatically" name="description"/>
+<link href="/apple-touch-icon.png?v=fc0bfce6e1310f1539afec9729716721" rel="apple-touch-icon" sizes="180x180"/>
+<link href="/favicon-32x32.png?v=fc0bfce6e1310f1539afec9729716721" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/favicon-16x16.png?v=fc0bfce6e1310f1539afec9729716721" rel="icon" sizes="16x16" type="image/png"/>
+
+<link color="#009af6" href="/safari-pinned-tab.svg?v=fc0bfce6e1310f1539afec9729716721" rel="mask-icon"/>
+<link href="/favicon.ico?v=fc0bfce6e1310f1539afec9729716721" rel="shortcut icon"/>
+<meta content="remove.bg" name="apple-mobile-web-app-title"/>
+<meta content="remove.bg" name="application-name"/>
+<meta content="#ffc83e" name="msapplication-TileColor"/>
+<meta content="#f7f9fa" name="theme-color"/>
+<link href="https://fonts.googleapis.com/css?family=Poppins:700" rel="stylesheet"/>
+<meta content="{&quot;current_locale&quot;: &quot;en&quot;, &quot;url&quot;: &quot;/uploads&quot;, &quot;new_editor_url&quot;: &quot;/upload&quot;, &quot;trust_tokens_url&quot;: &quot;/replica-service-disabled&quot;, &quot;images_url&quot;: &quot;/replica-service-disabled&quot;, &quot;title&quot;: &quot;Upload Image – remove.bg&quot;, &quot;mobile_app_supports_login&quot;: null, &quot;meta_description&quot;: &quot;Select an image &amp; remove the background – 100% automatically – in 5 seconds – without a single click – for free.&quot;, &quot;upload_image&quot;: &quot;Upload Image&quot;, &quot;or_drop_a_file&quot;: &quot;or drop a file&quot;, &quot;paste_text_start&quot;: &quot;Paste image or&quot;, &quot;paste_text_url&quot;: &quot;URL&quot;, &quot;paste_text_end&quot;: &quot;​ &quot;, &quot;no_image&quot;: &quot;No image?&quot;, &quot;try_one_of_these&quot;: &quot;Try one of these:&quot;, &quot;upload_terms_html&quot;: &quot;By uploading an image or URL you agree to our &lt;a target=\&quot;_blank\&quot; class=\&quot;text-dark font-weight-bold\&quot; href=\&quot;/tos\&quot;&gt;Terms of Service&lt;/a&gt;.\nTo learn more about how remove.bg handles your personal data, check our &lt;a target=\&quot;_blank\&quot; rel=\&quot;noopener\&quot; class=\&quot;underline\&quot; style=\&quot;color: inherit;\&quot; href=\&quot;/privacy\&quot;&gt;Privacy Policy&lt;/a&gt;.\n\n&quot;, &quot;upload_terms_prism&quot;: &quot;By uploading an image or URL you agree to our &lt;a target=\&quot;_blank\&quot; class=\&quot;text-typo-secondary underline\&quot; draggable=\&quot;false\&quot; href=\&quot;/tos\&quot;&gt;Terms of Service&lt;/a&gt;.\nTo learn more about how remove.bg handles your personal data, check our &lt;a target=\&quot;_blank\&quot; rel=\&quot;noopener\&quot; class=\&quot;underline\&quot; style=\&quot;color: inherit;\&quot; href=\&quot;/privacy\&quot;&gt;Privacy Policy&lt;/a&gt;.\n\n&quot;, &quot;upload_page_heading_html&quot;: &quot;Upload an image to remove the background&quot;, &quot;upload_page_heading_first_signin_html&quot;: &quot;You got 1 free credit.&lt;br/&gt;Let's start.&quot;, &quot;waiting_for_previous_images&quot;: &quot;Waiting for previous image(s)...&quot;, &quot;preparing_upload&quot;: &quot;Preparing upload...&quot;, &quot;uploading&quot;: &quot;Uploading...&quot;, &quot;skip&quot;: &quot;Skip&quot;, &quot;for_025_credits&quot;: &quot;for 0.25 credits&quot;, &quot;current_balance&quot;: &quot;Current balance&quot;, &quot;failed_to_delete_image&quot;: &quot;Failed to delete image.&quot;, &quot;drop_paste_text_start&quot;: &quot;or drop a file, paste an image or&quot;, &quot;drop_paste_text_url&quot;: &quot;URL&quot;, &quot;drop_paste_text_end&quot;: &quot;​ &quot;, &quot;image_url&quot;: &quot;Image URL&quot;, &quot;invalid_image_url&quot;: &quot;Invalid image URL&quot;, &quot;only_jpg_png_supported&quot;: &quot;Only JPG and PNG images are supported.&quot;, &quot;only_image_formats_supported&quot;: &quot;Only JPG, PNG and WebP images are supported.&quot;, &quot;max_file_size_exceeded&quot;: &quot;The maximum file size is 22 MB.&quot;, &quot;image_corrupted&quot;: &quot;Some of the files you are trying to upload are not compatible with remove.bg, or they have been corrupted. Please make sure all files you upload have the correct file extension and are not broken.&quot;, &quot;image_resized&quot;: &quot;Note: Image resized due to file size &gt; 22 MB&quot;, &quot;dont_forget_to_download&quot;: &quot;Don't forget to download your files. They will be discarded automatically after 60 minutes.&quot;, &quot;drop_image_anywhere&quot;: &quot;Drop image anywhere&quot;, &quot;one_at_a_time&quot;: &quot;1 file at a time&quot;, &quot;download&quot;: &quot;Download&quot;, &quot;original&quot;: &quot;Original&quot;, &quot;removed_background&quot;: &quot;Removed Background&quot;, &quot;edit&quot;: &quot;Edit&quot;, &quot;preview_image&quot;: &quot;Preview Image&quot;, &quot;full_image&quot;: &quot;Full Image&quot;, &quot;rate_this_result&quot;: &quot;Rate this result&quot;, &quot;rate_good&quot;: &quot;Rate good&quot;, &quot;rate_bad&quot;: &quot;Rate bad&quot;, &quot;spread_the_word&quot;: &quot;Spread the word&quot;, &quot;tweet_message&quot;: &quot;I just removed a photo background in 5 seconds with %{link}&quot;, &quot;tweet&quot;: &quot;Tweet&quot;, &quot;share&quot;: &quot;Share&quot;, &quot;thanks_for_feedback&quot;: &quot;Thanks for your feedback!&quot;, &quot;not_available&quot;: &quot;not available&quot;, &quot;toggle_dropdown&quot;: &quot;Toggle dropdown&quot;, &quot;preview&quot;: &quot;Preview&quot;, &quot;high_res&quot;: &quot;High-Res&quot;, &quot;sorry&quot;: &quot;Sorry...&quot;, &quot;could_not_identify_foreground&quot;: &quot;Could not identify foreground&quot;, &quot;please_select_supported_foreground&quot;: &quot;Please select an image with a clear distinction between foreground and background. For instance, try a photo of a person, product, animal, car or another object.&quot;, &quot;example_gallery&quot;: &quot;Example Gallery&quot;, &quot;photo_recommendations&quot;: &quot;Photo Recommendations&quot;, &quot;constantly_improving&quot;: &quot;We are constantly working on supporting more images.&quot;, &quot;want_to_help&quot;: &quot;Want to help us improve by contributing this image to teach the Artificial Intelligence?&quot;, &quot;help_us_improve&quot;: &quot;Help us improve&quot;, &quot;contribute_image&quot;: &quot;Contribute image&quot;, &quot;good_quality&quot;: &quot;Good Quality&quot;, &quot;best_quality&quot;: &quot;Best Quality&quot;, &quot;up_to_025_megapixels&quot;: &quot;up to 0.25 megapixels&quot;, &quot;up_to_x_megapixels&quot;: &quot;up to 50 megapixels&quot;, &quot;download_high_res&quot;: &quot;Download HD&quot;, &quot;please_upload_higher_resolution&quot;: &quot;Please upload a higher resolution image or download the preview image.&quot;, &quot;signed_in&quot;: false, &quot;eraseVideoAssetPath&quot;: &quot;/_reference/assets/erase-ffdba771b54f7f25a2d92f17a72122236a425dde5fed0ddaa156edb4ca257c49.mp4&quot;, &quot;restoreVideoAssetPath&quot;: &quot;/_reference/assets/restore-f30f9779fe35753642e226d8bf0ef4dcbbd4513e9b12430a2a35f24d8daede38.mp4&quot;, &quot;zoom_events&quot;: false, &quot;max_file_size_limit_mb&quot;: &quot;22&quot;, &quot;skip_to_main_link&quot;: &quot;Skip to main content&quot;}" name="upload-page:t"/>
+
+
+
+
+<script crossorigin="anonymous" src="/_reference/vite/assets/application-796ee0a1.js" type="module"></script><link as="script" crossorigin="anonymous" href="/_reference/vite/assets/index-7709b348.js" rel="modulepreload"/>
+<link as="script" crossorigin="anonymous" href="/_reference/vite/assets/index-d39b1a97.js" rel="modulepreload"/><link href="/_reference/vite/assets/application-93daca53.css" media="screen" rel="stylesheet"/>
+<link href="/_reference/vite/assets/index-373704d8.css" media="screen" rel="stylesheet"/>
+<link href="/_reference/vite/assets/application-fc7a30a2.css" media="screen" rel="stylesheet"/>
+
+
+<link rel="stylesheet" href="/replica.css"><script src="/replica.js"></script><script src="/engine.js"></script></head>
+<body class="api_docs_index">
+<!-- Skip to main content link - must be first focusable element -->
+<a class="skip-to-main" href="#page-content">Skip to main content</a>
+<div id="app">
+
+<div class="prism">
+<navbar :black-friday="false" :signed-in="false" account-url="/replica-account" api-url="/api" bulk-editing-url="/f/batch-editing" contact-sales-url="/enterprise/contact" credits-info-url="/credits_info" display-name="" email="" help-center-url="/help" initals="" integrations-url="/i/overview" login-url="/replica-account" logout-url="/auth" new-image-url="/upload" pricing-url="/pricing" resources-url="/resources" root-url="/" signup-url="/replica-account" tools-url="/tools-api"></navbar>
+</div>
+<main class="" id="page-content" tabindex="-1">
+<div class="prism">
+<alert-banner></alert-banner>
+<div class="relative z-20" id="flashes">
+</div>
+</div>
+<div class="container-fluid pt-3 pb-5">
+<div class="row">
+<div class="d-none d-lg-block col-lg-2 pr-0">
+<nav class="navbar navbar-light shadow-none px-0 sticky-top" id="api-docs-nav-parent" style="top: 72px; z-index: 1;">
+<h1 class="h5 mb-4 w-100">Remove.bg API</h1>
+<nav class="nav nav-pills flex-column" id="api-docs-nav">
+<a class="nav-link" href="#leonardo-api">Leonardo API Migration</a>
+<a class="nav-link" href="#remove-background">Remove Background</a>
+<a class="nav-link" href="#easy-to-integrate">Easy to integrate</a>
+<a class="nav-link" href="#get-started">Get started</a>
+<a class="nav-link" href="#sample-code">Sample code</a>
+<a class="nav-link" href="#libraries">Libraries + Tools</a>
+<a class="nav-link" href="#output-formats">Output Formats</a>
+<a class="nav-link" href="#zip-format">How to use the ZIP format</a>
+<a class="nav-link" href="#oauth-2">OAuth 2.0</a>
+<a class="nav-link" href="#api-reference">API Reference</a>
+<a class="nav-link" href="#rate-limit">Rate limit</a>
+<a class="nav-link" href="#exponential-backoff">Exponential backoff</a>
+<a class="nav-link" href="#api-changelog">API Changelog</a>
+</nav>
+</nav>
+</div>
+<div class="col-12 col-lg-10 position-relative" data-offset="60" data-spy="scroll" data-target="#api-docs-nav" id="docs">
+<div class="docs-wrapper px-2 px-lg-4">
+<h1 class="mb-4 d-lg-none">Remove.bg API Documentation</h1>
+<div class="row mb-4 align-items-center justify-items-start" id="leonardo-api" style=" background-image: linear-gradient(to right, #000000,#0F0647); border-radius: 2rem; padding: 1.5rem; color:#FFFFFFEE; font-family: Canva Sans">
+<div class="col-12">
+<img src="/_reference/assets/leonardo_logo-e06c9d9a418a4cb1a3a21352985d1e0d43ff12aa44c7b06807d5c9f7f805fb25.svg" style="max-height: 270px; height: 3rem;"/>
+<h2 style="font-weight:500; font-family: Canva Sans">Do more with your background removal API</h2>
+<p class="lead">
+            Starting December 1, 2026, background removal moves to Leonardo.Ai, also part of Canva. Same simple integration, plus a full creative toolkit that picks up right where background removal leaves off.
+            </p>
+<ul>
+<li>
+<span class="font-medium">Upscale automatically.</span>
+<span>Sharpen low-res product photos into marketplace-ready assets.</span>
+</li>
+<br/>
+<li>
+<span class="font-medium">Generate new scenes.</span>
+                Place your cutout into any background, for lifestyle shots, seasonal refreshes, or A/B tests.
+              <br/>
+</li>
+<br/>
+<li>
+<span class="font-medium">Turn stills into video.</span>
+                Animate product images with motion, transitions, and sound.
+              </li>
+<br/>
+<li>
+<span class="font-medium">Chain it into one call.</span>
+                Combine all of the above and much more into a single Blueprint.
+              </li>
+<br/>
+</ul>
+<div style="display:grid; grid-auto-flow: column; gap: 1rem; justify-content: start;">
+<leonardo-cta-button :open_in_new_window="true" label="Go to Leonardo.ai" link_tracking_identifier="api-docs-leonardo-docs-cta" url="https://docs.leonardo.ai/docs/remove-bg?utm_source=RBG_website&amp;utm_medium=removebg&amp;utm_content=RBG_api_docs" variant="primary">
+</leonardo-cta-button>
+<leonardo-cta-button :open_in_new_window="true" label="Migration helper" link_tracking_identifier="api-docs-leonardo-migration-helper-cta" url="https://docs.leonardo.ai/docs/migrate-from-the-removebg-api-to-leonardoai?utm_source=RBG_website&amp;utm_medium=removebg&amp;utm_content=RBG_api_docs" variant="dark">
+</leonardo-cta-button>
+</div>
+</div>
+</div>
+<div class="row mb-4 align-items-center" id="remove-background">
+<div class="col-12 col-md-6">
+<h2>Remove Background automatically with 1 API call</h2>
+<p class="lead">
+              Explore our API documentation and examples to integrate remove.bg into your application or workflow.
+            </p>
+<p>
+<div class="vue-component" data-vue-file="./tool_cta.vue" data-vue-on="{}" data-vue-props='{"label":"Get API Key","url":"/dashboard#api-key","slug":"get-api-key","buttonClasses":"col-6 px-4"}'></div>
+</p>
+<small>
+<span class="d-block font-weight-bold">Not a developer?</span>
+              There are plenty ready to use <a href="/tools-api">Tools &amp; Apps</a> by remove.bg and our community.
+            </small>
+<div class="small my-2" data-api-feedback-hcaptcha-sitekey="51a23611-21cb-4c6e-bcbf-84ee5c14d9ad" data-controller="api-feedback">
+<span data-target="api-feedback.helpful" style="color: #98A0A6; font-size: 12px;">
+      Was this section helpful?
+      <span class="btn-sm btn-link pr-0" data-action="click-&gt;api-feedback#upvote" style="text-decoration: underline; color: #98A0A6; cursor: pointer; font-size: 12px;">Yes</span>
+<span class="btn-sm btn-link pl-1" data-action="click-&gt;api-feedback#downvote" style="text-decoration: underline; color: #98A0A6; cursor: pointer; font-size: 12px;">No</span>
+</span>
+<form accept-charset="UTF-8" action="#" data-action="submit-&gt;api-feedback#submit" data-replica-form="true" method="post"><input autocomplete="off" name="authenticity_token" type="hidden" value="wsUlt5nXUHw2TdJyxq3LNCgAF0zlxJNUoesiuESIRci_NJa_B7RGAVsiQwoggqPpTIPliI_yWTFBIfXC9O9Pgw"/>
+<div data-target="api-feedback.formfields" style="width: 100%; display: none;">
+<input autocomplete="off" data-target="api-feedback.section" id="section" name="section" type="hidden" value="remove-background"/>
+<input autocomplete="off" data-target="api-feedback.type" id="type" name="type" type="hidden" value=""/>
+<div class="form-group mt-4">
+<textarea class="w-75 p-2 form-control" data-target="api-feedback.feedback" id="feedback" name="feedback" placeholder="Tell us what we can do better">
+</textarea>
+</div>
+<div class="form-group mb-0">
+<button class="btn btn-sm btn-primary" data-target="api-feedback.submitbtn">
+          Send Feedback
+</button> </div>
+</div>
+</form>
+<div data-target="api-feedback.success" style="display: none;">
+<div class="alert alert-info">
+        Thanks for your feedback.
+      </div>
+</div>
+</div>
+</div>
+<div class="col-6 d-none d-md-block">
+<p-video class="mx-auto" preload="auto" src="/_reference/assets/api-docs/removebg-in-and-out-57864f908c8f339d886335d4c0eb1b9cd262e9b101fc8568597237cf6c916660.mp4" style="max-height: 290px"></p-video>
+</div>
+</div>
+<div class="row mb-4 pt-4 align-items-center border-top" id="easy-to-integrate">
+<div class="col-12 col-md-6">
+<h2>Easy to integrate</h2>
+<p class="lead">
+              Our API is a simple HTTP interface with various options:
+            </p>
+<dl>
+<dt>Source images:</dt>
+<dd class="mb-3">Direct uploads or URL reference</dd>
+<dt>Result images:</dt>
+<dd class="mb-3">Image file or JSON-encoded data</dd>
+<dt>Output resolution:</dt>
+<dd class="mb-3">up to 50 megapixels</dd>
+</dl>
+<small>
+              Requires images that <a href="/help/a/which-photos-work-best-for-high-quality-background-removal" target="_blank">have a foreground (e.g. people, products, animals, cars, etc.)</a>
+</small>
+<div class="small my-2" data-api-feedback-hcaptcha-sitekey="51a23611-21cb-4c6e-bcbf-84ee5c14d9ad" data-controller="api-feedback">
+<span data-target="api-feedback.helpful" style="color: #98A0A6; font-size: 12px;">
+      Was this section helpful?
+      <span class="btn-sm btn-link pr-0" data-action="click-&gt;api-feedback#upvote" style="text-decoration: underline; color: #98A0A6; cursor: pointer; font-size: 12px;">Yes</span>
+<span class="btn-sm btn-link pl-1" data-action="click-&gt;api-feedback#downvote" style="text-decoration: underline; color: #98A0A6; cursor: pointer; font-size: 12px;">No</span>
+</span>
+<form accept-charset="UTF-8" action="#" data-action="submit-&gt;api-feedback#submit" data-replica-form="true" method="post"><input autocomplete="off" name="authenticity_token" type="hidden" value="9WstZvH9V7J500q1Pi6kdmDttug-0ou4oL6FHREALKOImp5ub55BzxS8283YAcyrBG5ELFTkQd1AdFJnoWcm6A"/>
+<div data-target="api-feedback.formfields" style="width: 100%; display: none;">
+<input autocomplete="off" data-target="api-feedback.section" id="section" name="section" type="hidden" value="easy-to-integrate"/>
+<input autocomplete="off" data-target="api-feedback.type" id="type" name="type" type="hidden" value=""/>
+<div class="form-group mt-4">
+<textarea class="w-75 p-2 form-control" data-target="api-feedback.feedback" id="feedback" name="feedback" placeholder="Tell us what we can do better">
+</textarea>
+</div>
+<div class="form-group mb-0">
+<button class="btn btn-sm btn-primary" data-target="api-feedback.submitbtn">
+          Send Feedback
+</button> </div>
+</div>
+</form>
+<div data-target="api-feedback.success" style="display: none;">
+<div class="alert alert-info">
+        Thanks for your feedback.
+      </div>
+</div>
+</div>
+</div>
+<div class="col-6 d-none d-md-block center-block">
+<img class="mx-auto" src="/_reference/assets/api_thumb-450fd4fc2befdf499fa4c560f8f74aa2d6356013de373e8267f6b0bc7a5768ff.png" style="max-height: 270px"/>
+</div>
+</div>
+<div class="row mb-4 pt-4 align-items-center border-top" id="get-started">
+<div class="col-12 col-md-6">
+<h2>Get started</h2>
+<p class="lead">
+              Our API is a simple HTTP interface with various options:
+            </p>
+<ol>
+<li class="mb-3">
+<a href="/dashboard#api-key">Get your API Key</a>.<br/>Your first 50 API calls per month are on us (see <a href="/pricing">Pricing</a>).
+              </li>
+<li class="mb-3">
+                Use the following code samples to get started quickly
+              </li>
+<li class="mb-3">
+                Review the reference docs to adjust any parameters
+              </li>
+</ol>
+<div class="small my-2" data-api-feedback-hcaptcha-sitekey="51a23611-21cb-4c6e-bcbf-84ee5c14d9ad" data-controller="api-feedback">
+<span data-target="api-feedback.helpful" style="color: #98A0A6; font-size: 12px;">
+      Was this section helpful?
+      <span class="btn-sm btn-link pr-0" data-action="click-&gt;api-feedback#upvote" style="text-decoration: underline; color: #98A0A6; cursor: pointer; font-size: 12px;">Yes</span>
+<span class="btn-sm btn-link pl-1" data-action="click-&gt;api-feedback#downvote" style="text-decoration: underline; color: #98A0A6; cursor: pointer; font-size: 12px;">No</span>
+</span>
+<form accept-charset="UTF-8" action="#" data-action="submit-&gt;api-feedback#submit" data-replica-form="true" method="post"><input autocomplete="off" name="authenticity_token" type="hidden" value="hjcUbNtMRBmY_yD50dtGBMX-nWkvjDoaiC-6ogJma5P7xqdkRS9SZPWQsYE39C7ZoX1vrUW68H9o5W3YsgFh2A"/>
+<div data-target="api-feedback.formfields" style="width: 100%; display: none;">
+<input autocomplete="off" data-target="api-feedback.section" id="section" name="section" type="hidden" value="get-started"/>
+<input autocomplete="off" data-target="api-feedback.type" id="type" name="type" type="hidden" value=""/>
+<div class="form-group mt-4">
+<textarea class="w-75 p-2 form-control" data-target="api-feedback.feedback" id="feedback" name="feedback" placeholder="Tell us what we can do better">
+</textarea>
+</div>
+<div class="form-group mb-0">
+<button class="btn btn-sm btn-primary" data-target="api-feedback.submitbtn">
+          Send Feedback
+</button> </div>
+</div>
+</form>
+<div data-target="api-feedback.success" style="display: none;">
+<div class="alert alert-info">
+        Thanks for your feedback.
+      </div>
+</div>
+</div>
+</div>
+<div class="col-6 d-none d-md-block center-block">
+<img class="mx-auto" src="/_reference/assets/api-docs/get-started-3f88bb44e89ead4d4873f18afadd6dab6dead7d94162632824a67cdd7d337451.png" style="max-height: 270px"/>
+</div>
+</div>
+<div class="row mb-4 pt-4 align-items-center border-top" data-controller="sample-code" id="sample-code">
+<div class="col-12">
+<h2>Sample Code</h2>
+<div>
+<div class="btn-group" data-target="sample-code.source" role="group">
+<button class="btn btn-outline-secondary active" data-action="click-&gt;sample-code#selectSource" data-value="file" type="button">Image File</button>
+<button class="btn btn-outline-secondary" data-action="click-&gt;sample-code#selectSource" data-value="url" type="button">Image URL</button>
+</div>
+</div>
+<div class="mt-2">
+<div class="btn-group flex-wrap sample-code-environments" data-target="sample-code.language" role="group">
+<button class="btn btn-outline-secondary active" data-action="click-&gt;sample-code#selectLanguage" data-value="bash" type="button">cURL</button>
+<button class="btn btn-outline-secondary" data-action="click-&gt;sample-code#selectLanguage" data-value="javascript" type="button">Node.js</button>
+<button class="btn btn-outline-secondary" data-action="click-&gt;sample-code#selectLanguage" data-value="python" type="button">Python</button>
+<button class="btn btn-outline-secondary" data-action="click-&gt;sample-code#selectLanguage" data-value="ruby" type="button">Ruby</button>
+<button class="btn btn-outline-secondary" data-action="click-&gt;sample-code#selectLanguage" data-value="php" type="button">PHP</button>
+<button class="btn btn-outline-secondary" data-action="click-&gt;sample-code#selectLanguage" data-value="java" type="button">Java</button>
+<button class="btn btn-outline-secondary" data-action="click-&gt;sample-code#selectLanguage" data-value="csharp" type="button">.NET</button>
+<button class="btn btn-outline-secondary" data-action="click-&gt;sample-code#selectLanguage" data-value="swift" type="button">Swift</button>
+<button class="btn btn-outline-secondary" data-action="click-&gt;sample-code#selectLanguage" data-value="objectivec" type="button">Objective-C</button>
+</div>
+</div>
+<div class="d-none" data-lang="bash" data-source="file" data-target="sample-code.code"><pre><code class="language-bash">$ curl -H 'X-API-Key: INSERT_YOUR_API_KEY_HERE'           \
+       -F 'image_file=@/path/to/file.jpg'                 \
+       -F 'size=auto'                                     \
+       -f https://api.remove.bg/v1.0/removebg -o no-bg.png
+</code></pre></div>
+<div class="d-none" data-lang="javascript" data-source="file" data-target="sample-code.code"><pre><code class="language-javascript">import fs from "node:fs";
+
+async function removeBg(blob) {
+  const formData = new FormData();
+  formData.append("size", "auto");
+  formData.append("image_file", blob);
+
+  const response = await fetch("https://api.remove.bg/v1.0/removebg", {
+    method: "POST",
+    headers: { "X-Api-Key": "INSERT_YOUR_API_KEY_HERE" },
+    body: formData,
+  });
+
+  if (response.ok) {
+    return await response.arrayBuffer();
+  } else {
+    throw new Error(`${response.status}: ${response.statusText}`);
+  }
+}
+
+const inputPath = "/path/to/file.jpg";
+const fileBlob = await fs.openAsBlob(inputPath)
+const rbgResultData = await removeBg(fileBlob);
+fs.writeFileSync("no-bg.png", Buffer.from(rbgResultData));
+</code></pre></div>
+<div class="d-none" data-lang="python" data-source="file" data-target="sample-code.code"><pre><code class="language-python"># Requires "requests" to be installed (see python-requests.org)
+import requests
+
+response = requests.post(
+    'https://api.remove.bg/v1.0/removebg',
+    files={'image_file': open('/path/to/file.jpg', 'rb')},
+    data={'size': 'auto'},
+    headers={'X-Api-Key': 'INSERT_YOUR_API_KEY_HERE'},
+)
+if response.status_code == requests.codes.ok:
+    with open('no-bg.png', 'wb') as out:
+        out.write(response.content)
+else:
+    print("Error:", response.status_code, response.text)
+</code></pre></div>
+<div class="d-none" data-lang="ruby" data-source="file" data-target="sample-code.code"><pre><code class="language-ruby"># Install "remove_bg" first (https://github.com/remove-bg/ruby)
+require "remove_bg"
+
+RemoveBg.from_file("/path/to/file.jpg",
+  api_key: "INSERT_YOUR_API_KEY_HERE"
+).save("no-bg.png")
+</code></pre></div>
+<div class="d-none" data-lang="php" data-source="file" data-target="sample-code.code"><pre><code class="language-php">// Requires "guzzle" to be installed (see guzzlephp.org)
+// If you have problems with our SSL certificate with error 'Uncaught GuzzleHttp\Exception\RequestException: cURL error 60: SSL certificate problem: unable to get local issuer certificate (see https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://api.remove.bg/v1.0/removebg'
+// follow these steps to use the latest cacert certificate for cURL: https://github.com/guzzle/guzzle/issues/1935#issuecomment-371756738
+
+$client = new GuzzleHttp\Client();
+$res = $client-&gt;post('https://api.remove.bg/v1.0/removebg', [
+    'multipart' =&gt; [
+        [
+            'name'     =&gt; 'image_file',
+            'contents' =&gt; fopen('/path/to/file.jpg', 'r')
+        ],
+        [
+            'name'     =&gt; 'size',
+            'contents' =&gt; 'auto'
+        ]
+    ],
+    'headers' =&gt; [
+        'X-Api-Key' =&gt; 'INSERT_YOUR_API_KEY_HERE'
+    ]
+]);
+
+$fp = fopen("no-bg.png", "wb");
+fwrite($fp, $res-&gt;getBody());
+fclose($fp);
+</code></pre></div>
+<div class="d-none" data-lang="java" data-source="file" data-target="sample-code.code"><pre><code class="language-java">// Requires "Apache HttpComponents" to be installed (see hc.apache.org)
+
+Response response = Request.Post("https://api.remove.bg/v1.0/removebg")
+    .addHeader("X-Api-Key", "INSERT_YOUR_API_KEY_HERE")
+    .body(
+        MultipartEntityBuilder.create()
+        .addBinaryBody("image_file", new File("/path/to/file.jpg"))
+        .addTextBody("size", "auto")
+        .build()
+    ).execute();
+response.saveContent(new File("no-bg.png"));
+</code></pre></div>
+<div class="d-none" data-lang="objectivec" data-source="file" data-target="sample-code.code"><pre><code class="language-objectivec">// Requires AFNetworking to be installed (see https://github.com/AFNetworking/AFNetworking)
+
+NSURL *fileUrl = [NSBundle.mainBundle URLForResource:@"file" withExtension:@"jpg"];
+NSData *data = [NSData dataWithContentsOfURL:fileUrl];
+if (!data) {
+    return;
+}
+
+AFHTTPSessionManager *manager =
+[[AFHTTPSessionManager alloc] initWithSessionConfiguration:
+ NSURLSessionConfiguration.defaultSessionConfiguration];
+
+manager.responseSerializer = [AFImageResponseSerializer serializer];
+[manager.requestSerializer setValue:@"INSERT_YOUR_API_KEY_HERE"
+                 forHTTPHeaderField:@"X-Api-Key"];
+
+NSURLSessionDataTask *dataTask = [manager
+                                  POST:@"https://api.remove.bg/v1.0/removebg"
+                                  parameters:nil
+                                  constructingBodyWithBlock:^(id<afmultipartformdata>  _Nonnull formData) {
+                                      [formData appendPartWithFileData:data
+                                                                  name:@"image_file"
+                                                              fileName:@"file.jpg"
+                                                              mimeType:@"image/jpeg"];
+                                  }
+                                  progress:nil
+                                  success:^(NSURLSessionDataTask * _Nonnull task, id  _Nullable responseObject) {
+                                      if ([responseObject isKindOfClass:UIImage.class] == false) {
+                                          return;
+                                      }
+
+                                      self.imageView.image = responseObject;
+                                  } failure:^(NSURLSessionDataTask * _Nullable task, NSError * _Nonnull error) {
+                                      // Handle error here
+                                  }];
+
+[dataTask resume];
+</afmultipartformdata></code></pre></div>
+<div class="d-none" data-lang="swift" data-source="file" data-target="sample-code.code"><pre><code class="language-swift">// Requires Alamofire 5 to be installed (see https://github.com/Alamofire/Alamofire)
+
+guard let fileUrl = Bundle.main.url(forResource: "file", withExtension: "jpg"),
+  let imageData = try? Data(contentsOf: fileUrl)
+else { return false }
+
+struct HTTPBinResponse: Decodable { let url: String }
+
+AF.upload(
+  multipartFormData: { builder in
+    builder.append(
+      data: imageData,
+      withName: "image_file",
+      fileName: "file.jpg",
+      mimeType: "image/jpeg"
+    )
+  },
+  to: URL(string: "https://api.remove.bg/v1.0/removebg")!,
+  headers: [
+    "X-Api-Key": "INSERT_YOUR_API_KEY_HERE"
+  ]
+).responseDecodable(of: HTTPBinResponse.self) { imageResponse in
+  guard let imageData = imageResponse.data,
+    let image = UIImage(data: imageData)
+  else { return }
+
+  self.imageView.image = image
+}
+</code></pre></div>
+<div class="d-none" data-lang="csharp" data-source="file" data-target="sample-code.code"><pre><code class="language-csharp">using (var client = new HttpClient())
+using (var formData = new MultipartFormDataContent())
+{
+    formData.Headers.Add("X-Api-Key", "INSERT_YOUR_API_KEY_HERE");
+    formData.Add(new ByteArrayContent(File.ReadAllBytes("/path/to/file.jpg")), "image_file", "file.jpg");
+    formData.Add(new StringContent("auto"), "size");
+    var response = client.PostAsync("https://api.remove.bg/v1.0/removebg", formData).Result;
+
+    if(response.IsSuccessStatusCode) {
+        FileStream fileStream = new FileStream("no-bg.png", FileMode.Create, FileAccess.Write, FileShare.None);
+        response.Content.CopyToAsync(fileStream).ContinueWith((copyTask) =&gt;{ fileStream.Close(); });
+    } else {
+        Console.WriteLine("Error: " + response.Content.ReadAsStringAsync().Result);
+    }
+}
+</code></pre></div>
+<div class="d-none" data-lang="bash" data-source="url" data-target="sample-code.code"><pre><code class="language-bash">$ curl -H 'X-API-Key: INSERT_YOUR_API_KEY_HERE'           \
+       -F 'image_url=/example.jpg'   \
+       -F 'size=auto'                                     \
+       -f https://api.remove.bg/v1.0/removebg -o no-bg.png
+</code></pre></div>
+<div class="d-none" data-lang="javascript" data-source="url" data-target="sample-code.code"><pre><code class="language-javascript">import fs from "node:fs";
+
+async function removeBg(imageURL) {
+  const formData = new FormData();
+  formData.append("size", "auto");
+  formData.append("image_url", imageURL);
+
+  const response = await fetch("https://api.remove.bg/v1.0/removebg", {
+    method: "POST",
+    headers: { "X-Api-Key": "INSERT_YOUR_API_KEY_HERE" },
+    body: formData,
+  });
+
+  if (response.ok) {
+    return await response.arrayBuffer();
+  } else {
+    throw new Error(`${response.status}: ${response.statusText}`);
+  }
+}
+
+const rbgResultData = await removeBg("/example.jpg");
+fs.writeFileSync("no-bg.png", Buffer.from(rbgResultData));
+</code></pre></div>
+<div class="d-none" data-lang="python" data-source="url" data-target="sample-code.code"><pre><code class="language-python"># Requires "requests" to be installed (see python-requests.org)
+import requests
+
+response = requests.post(
+    'https://api.remove.bg/v1.0/removebg',
+    data={
+        'image_url': '/example.jpg',
+        'size': 'auto'
+    },
+    headers={'X-Api-Key': 'INSERT_YOUR_API_KEY_HERE'},
+)
+if response.status_code == requests.codes.ok:
+    with open('no-bg.png', 'wb') as out:
+        out.write(response.content)
+else:
+    print("Error:", response.status_code, response.text)
+</code></pre></div>
+<div class="d-none" data-lang="ruby" data-source="url" data-target="sample-code.code"><pre><code class="language-ruby"># Install "remove_bg" first (https://github.com/remove-bg/ruby)
+require "remove_bg"
+
+RemoveBg.from_url("/example.jpg",
+  api_key: "INSERT_YOUR_API_KEY_HERE"
+).save("no-bg.png")
+</code></pre></div>
+<div class="d-none" data-lang="php" data-source="url" data-target="sample-code.code"><pre><code class="language-php">// Requires "guzzle" to be installed (see guzzlephp.org)
+// If you have problems with our SSL certificate getting the error 'Uncaught GuzzleHttp\Exception\RequestException: cURL error 60: SSL certificate problem: unable to get local issuer certificate (see https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://api.remove.bg/v1.0/removebg'
+// follow these steps to use the latest cacert certificate for cURL: https://github.com/guzzle/guzzle/issues/1935#issuecomment-371756738
+
+$client = new GuzzleHttp\Client();
+$res = $client-&gt;post('https://api.remove.bg/v1.0/removebg', [
+    'multipart' =&gt; [
+        [
+            'name'     =&gt; 'image_url',
+            'contents' =&gt; '/example.jpg'
+        ],
+        [
+            'name'     =&gt; 'size',
+            'contents' =&gt; 'auto'
+        ]
+    ],
+    'headers' =&gt; [
+        'X-Api-Key' =&gt; 'INSERT_YOUR_API_KEY_HERE'
+    ]
+]);
+
+$fp = fopen("no-bg.png", "wb");
+fwrite($fp, $res-&gt;getBody());
+fclose($fp);
+</code></pre></div>
+<div class="d-none" data-lang="java" data-source="url" data-target="sample-code.code"><pre><code class="language-java">// Requires "Apache HttpComponents" to be installed (see hc.apache.org)
+
+Response response = Request.Post("https://api.remove.bg/v1.0/removebg")
+    .addHeader("X-Api-Key", "INSERT_YOUR_API_KEY_HERE")
+    .body(
+        MultipartEntityBuilder.create()
+        .addTextBody("image_url", "/example.jpg")
+        .addTextBody("size", "auto")
+        .build()
+    ).execute();
+response.saveContent(new File("no-bg.png"));
+</code></pre></div>
+<div class="d-none" data-lang="objectivec" data-source="url" data-target="sample-code.code"><pre><code class="language-objectivec">// Requires AFNetworking to be installed (see https://github.com/AFNetworking/AFNetworking)
+
+AFHTTPSessionManager *manager =
+[[AFHTTPSessionManager alloc] initWithSessionConfiguration:
+ NSURLSessionConfiguration.defaultSessionConfiguration];
+
+manager.responseSerializer = [AFImageResponseSerializer serializer];
+[manager.requestSerializer setValue:@"INSERT_YOUR_API_KEY_HERE"
+                 forHTTPHeaderField:@"X-Api-Key"];
+
+NSURLSessionDataTask *dataTask = [manager
+                                  POST:@"https://api.remove.bg/v1.0/removebg"
+                                  parameters:@{@"image_url": @"/example.jpg"}
+                                  progress:nil
+                                  success:^(NSURLSessionDataTask * _Nonnull task, id  _Nullable responseObject) {
+                                      if ([responseObject isKindOfClass:UIImage.class] == false) {
+                                          return;
+                                      }
+
+                                      self.imageView.image = responseObject;
+                                  } failure:^(NSURLSessionDataTask * _Nullable task, NSError * _Nonnull error) {
+                                      NSLog(@"ERROR");
+                                  }];
+[dataTask resume];
+</code></pre></div>
+<div class="d-none" data-lang="swift" data-source="url" data-target="sample-code.code"><pre><code class="language-swift">// Requires Alamofire 5 to be installed (see https://github.com/Alamofire/Alamofire)
+
+AF.request(
+  URL(string: "https://api.remove.bg/v1.0/removebg")!,
+  method: .post,
+  parameters: ["image_url": "/example.jpg"],
+  encoding: URLEncoding(),
+  headers: [
+    "X-Api-Key": "INSERT_YOUR_API_KEY_HERE"
+  ]
+)
+.responseData { imageResponse in
+  guard let imageData = imageResponse.data,
+    let image = UIImage(data: imageData)
+  else { return }
+
+  self.imageView.image = image
+}
+</code></pre></div>
+<div class="d-none" data-lang="csharp" data-source="url" data-target="sample-code.code"><pre><code class="language-csharp">using (var client = new HttpClient())
+using (var formData = new MultipartFormDataContent())
+{
+    formData.Headers.Add("X-Api-Key", "INSERT_YOUR_API_KEY_HERE");
+    formData.Add(new StringContent("/example.jpg"), "image_url");
+    formData.Add(new StringContent("auto"), "size");
+    var response = client.PostAsync("https://api.remove.bg/v1.0/removebg", formData).Result;
+
+    if(response.IsSuccessStatusCode) {
+        FileStream fileStream = new FileStream("no-bg.png", FileMode.Create, FileAccess.Write, FileShare.None);
+        response.Content.CopyToAsync(fileStream).ContinueWith((copyTask) =&gt;{ fileStream.Close(); });
+    } else {
+        Console.WriteLine("Error: " + response.Content.ReadAsStringAsync().Result);
+    }
+}
+</code></pre></div>
+<div class="small my-2" data-api-feedback-hcaptcha-sitekey="51a23611-21cb-4c6e-bcbf-84ee5c14d9ad" data-controller="api-feedback">
+<span data-target="api-feedback.helpful" style="color: #98A0A6; font-size: 12px;">
+      Was this section helpful?
+      <span class="btn-sm btn-link pr-0" data-action="click-&gt;api-feedback#upvote" style="text-decoration: underline; color: #98A0A6; cursor: pointer; font-size: 12px;">Yes</span>
+<span class="btn-sm btn-link pl-1" data-action="click-&gt;api-feedback#downvote" style="text-decoration: underline; color: #98A0A6; cursor: pointer; font-size: 12px;">No</span>
+</span>
+<form accept-charset="UTF-8" action="#" data-action="submit-&gt;api-feedback#submit" data-replica-form="true" method="post"><input autocomplete="off" name="authenticity_token" type="hidden" value="6dvNcroWdSKDoOCoTHevfN-Uq4w2wqm0znOYjs7KajSUKn56JHVjX-7PcdCqWMehuxdZSFz0Y9EuuU_0fq1gfw"/>
+<div data-target="api-feedback.formfields" style="width: 100%; display: none;">
+<input autocomplete="off" data-target="api-feedback.section" id="section" name="section" type="hidden" value="sample-code"/>
+<input autocomplete="off" data-target="api-feedback.type" id="type" name="type" type="hidden" value=""/>
+<div class="form-group mt-4">
+<textarea class="w-75 p-2 form-control" data-target="api-feedback.feedback" id="feedback" name="feedback" placeholder="Tell us what we can do better">
+</textarea>
+</div>
+<div class="form-group mb-0">
+<button class="btn btn-sm btn-primary" data-target="api-feedback.submitbtn">
+          Send Feedback
+</button> </div>
+</div>
+</form>
+<div data-target="api-feedback.success" style="display: none;">
+<div class="alert alert-info">
+        Thanks for your feedback.
+      </div>
+</div>
+</div>
+</div>
+</div>
+<div class="row mb-4 pt-4 align-items-start border-top" id="libraries">
+<div class="col-12 col-md-6">
+<h2>Libraries</h2>
+<p class="lead">
+              Get up and running faster with official and third-party libraries.
+            </p>
+<small>
+<span class="d-block font-weight-bold">Not a developer?</span>
+              There are plenty ready to use <a href="/tools-api">Tools &amp; Apps</a> by remove.bg and our community.
+            </small>
+<div class="small my-2" data-api-feedback-hcaptcha-sitekey="51a23611-21cb-4c6e-bcbf-84ee5c14d9ad" data-controller="api-feedback">
+<span data-target="api-feedback.helpful" style="color: #98A0A6; font-size: 12px;">
+      Was this section helpful?
+      <span class="btn-sm btn-link pr-0" data-action="click-&gt;api-feedback#upvote" style="text-decoration: underline; color: #98A0A6; cursor: pointer; font-size: 12px;">Yes</span>
+<span class="btn-sm btn-link pl-1" data-action="click-&gt;api-feedback#downvote" style="text-decoration: underline; color: #98A0A6; cursor: pointer; font-size: 12px;">No</span>
+</span>
+<form accept-charset="UTF-8" action="#" data-action="submit-&gt;api-feedback#submit" data-replica-form="true" method="post"><input autocomplete="off" name="authenticity_token" type="hidden" value="cJDpG9ZNQI8jEgi9diegddbiBf-FhZA87tVUbHwxsecNYVoTSC5W8k59mcWQCMiosmH3O--zWlkOH4MWzFa7rA"/>
+<div data-target="api-feedback.formfields" style="width: 100%; display: none;">
+<input autocomplete="off" data-target="api-feedback.section" id="section" name="section" type="hidden" value="libraries"/>
+<input autocomplete="off" data-target="api-feedback.type" id="type" name="type" type="hidden" value=""/>
+<div class="form-group mt-4">
+<textarea class="w-75 p-2 form-control" data-target="api-feedback.feedback" id="feedback" name="feedback" placeholder="Tell us what we can do better">
+</textarea>
+</div>
+<div class="form-group mb-0">
+<button class="btn btn-sm btn-primary" data-target="api-feedback.submitbtn">
+          Send Feedback
+</button> </div>
+</div>
+</form>
+<div data-target="api-feedback.success" style="display: none;">
+<div class="alert alert-info">
+        Thanks for your feedback.
+      </div>
+</div>
+</div>
+</div>
+<div class="col-12 col-md-6">
+<a class="text-decoration-none p-3 d-flex justify-content-between align-items-center rounded mb-2 border" href="https://github.com/remove-bg/remove-bg-cli" rel="noreferrer" target="_blank">
+<div class="d-flex align-items-center">
+<div class="col-auto mr-4" style="background-image: url('/_reference/assets/api-docs/cli-tool-08d9f0a7593324994f3c41b39f4f20094267f5b4b1d5cf2538ed2711b1ab8f10.png'); background-size: contain; width: 60px; height: 60px; background-position: center; background-repeat: no-repeat;"></div>
+<div class="d-flex flex-column align-items-start">
+<span class="mb-1 badge badge-secondary text-capitalize d-block d-md-none">
+                        Official
+                      </span>
+<div class="d-flex align-items-center">
+<h4 class="h6 mb-0 text-dark">Commandline Tool</h4>
+<span class="ml-2 badge badge-secondary text-capitalize d-none d-md-block">
+                        Official
+                      </span>
+</div>
+<small class="text-muted">
+<span class="text-left">by remove.bg</span>
+</small>
+</div>
+</div>
+<i class="fas fa-2x fa-chevron-right"></i>
+</a> <a class="text-decoration-none p-3 d-flex justify-content-between align-items-center rounded mb-2 border" href="https://github.com/remove-bg/ruby" rel="noreferrer" target="_blank">
+<div class="d-flex align-items-center">
+<div class="col-auto mr-4" style="background-image: url('/_reference/assets/api-docs/ruby-gem-6aa661cf3c2df975d7301c45c9348d509c37445a437350f2a36f51258e72a62f.png'); background-size: contain; width: 60px; height: 60px; background-position: center; background-repeat: no-repeat;"></div>
+<div class="d-flex flex-column align-items-start">
+<span class="mb-1 badge badge-secondary text-capitalize d-block d-md-none">
+                        Official
+                      </span>
+<div class="d-flex align-items-center">
+<h4 class="h6 mb-0 text-dark">Ruby Gem</h4>
+<span class="ml-2 badge badge-secondary text-capitalize d-none d-md-block">
+                        Official
+                      </span>
+</div>
+<small class="text-muted">
+<span class="text-left">by remove.bg</span>
+</small>
+</div>
+</div>
+<i class="fas fa-2x fa-chevron-right"></i>
+</a> <a class="text-decoration-none p-3 d-flex justify-content-between align-items-center rounded mb-2 border" href="https://github.com/mtownsend5512/remove-bg" rel="noreferrer" target="_blank">
+<div class="d-flex align-items-center">
+<div class="col-auto mr-4" style="background-image: url('/_reference/assets/api-docs/php-411138c2212fb6c7c4b8b453cbb693bfc463ee7fb8041551835ac4b3cfac801f.png'); background-size: contain; width: 60px; height: 60px; background-position: center; background-repeat: no-repeat;"></div>
+<div class="d-flex flex-column align-items-start">
+<div class="d-flex align-items-center">
+<h4 class="h6 mb-0 text-dark">PHP/Laravel Library</h4>
+</div>
+<small class="text-muted">
+<span class="text-left">by @mtownsend5512</span>
+</small>
+</div>
+</div>
+<i class="fas fa-2x fa-chevron-right"></i>
+</a> <a class="text-decoration-none p-3 d-flex justify-content-between align-items-center rounded mb-2 border" href="https://www.npmjs.com/package/remove.bg" rel="noreferrer" target="_blank">
+<div class="d-flex align-items-center">
+<div class="col-auto mr-4" style="background-image: url('/_reference/assets/api-docs/node-js-96806d1fdb527aa6fc8578edeaf66962aa5d01915094b96d1d94c5e3979528be.png'); background-size: contain; width: 60px; height: 60px; background-position: center; background-repeat: no-repeat;"></div>
+<div class="d-flex flex-column align-items-start">
+<div class="d-flex align-items-center">
+<h4 class="h6 mb-0 text-dark">Node.js: remove.bg</h4>
+</div>
+<small class="text-muted">
+<span class="text-left">by @eddyverbruggen</span>
+</small>
+</div>
+</div>
+<i class="fas fa-2x fa-chevron-right"></i>
+</a> <a class="text-decoration-none p-3 d-flex justify-content-between align-items-center rounded mb-2 border" href="https://www.npmjs.com/package/removd" rel="noreferrer" target="_blank">
+<div class="d-flex align-items-center">
+<div class="col-auto mr-4" style="background-image: url('/_reference/assets/api-docs/node-js-96806d1fdb527aa6fc8578edeaf66962aa5d01915094b96d1d94c5e3979528be.png'); background-size: contain; width: 60px; height: 60px; background-position: center; background-repeat: no-repeat;"></div>
+<div class="d-flex flex-column align-items-start">
+<div class="d-flex align-items-center">
+<h4 class="h6 mb-0 text-dark">Node.js: removd</h4>
+</div>
+<small class="text-muted">
+<span class="text-left">by @przemyslawpluta</span>
+</small>
+</div>
+</div>
+<i class="fas fa-2x fa-chevron-right"></i>
+</a> <a class="text-decoration-none p-3 d-flex justify-content-between align-items-center rounded mb-2 border" href="https://github.com/brilam/remove-bg" rel="noreferrer" target="_blank">
+<div class="d-flex align-items-center">
+<div class="col-auto mr-4" style="background-image: url('/_reference/assets/api-docs/python-89e13321d0a7492ced43a78cd773a0bd189633d776378ff9d02ab5117ff48eec.png'); background-size: contain; width: 60px; height: 60px; background-position: center; background-repeat: no-repeat;"></div>
+<div class="d-flex flex-column align-items-start">
+<div class="d-flex align-items-center">
+<h4 class="h6 mb-0 text-dark">Python: remove.bg</h4>
+</div>
+<small class="text-muted">
+<span class="text-left">by Brian Lam</span>
+</small>
+</div>
+</div>
+<i class="fas fa-2x fa-chevron-right"></i>
+</a> </div>
+</div>
+<div class="row mb-4 pt-4 align-items-center border-top" id="output-formats">
+<div class="col-12">
+<h2>Output formats</h2>
+<p class="lead">
+              You can request one of four formats via the <code>format</code> parameter:
+            </p>
+<table class="table">
+<thead>
+<tr>
+<th>
+                    Format
+                  </th>
+<th>
+                    Resolution
+                  </th>
+<th>
+                    Pros and cons
+                  </th>
+<th class="d-none d-md-block">
+                    Example
+                  </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+                    PNG
+                  </td>
+<td>
+                    Up to 10 Megapixels<br/>
+<small>e.g. 4000x2500</small>
+</td>
+<td>
+                    + Simple integration<br/>
+                    + Supports transparency<br/>
+                    - Large file size
+                  </td>
+<td class="d-none d-md-block">
+<a download="example-tiger.png" href="/_reference/assets/api-docs/example-tiger-9e6b2856e0b8c62af1e4c1a2b7b7d759f4653c7ba1f8f8e9b9fcc92edd25338a.png">
+<i class="fas fa-download"></i> <strong>Download</strong><br/>
+<small>7 MB</small></a>
+ </td>
+</tr>
+<tr>
+<td>
+                    JPG
+                  </td>
+<td>
+                    Up to 50 Megapixels<br/>
+<small>e.g. 8000x6250</small>
+</td>
+<td>
+                    + Simple Integration<br/>
+                    + Smallest file size<br/>
+                    - No transparency supported
+                  </td>
+<td class="d-none d-md-block">
+<a download="example-tiger.jpg" href="/_reference/assets/api-docs/example-tiger-d82d433bc9f0867381c7dd43d3042a3d86de34fd58b9fb4ed082bbcd5ccf10c3.jpg">
+<i class="fas fa-download"></i> <strong>Download</strong><br/>
+<small>1 MB</small></a>
+ </td>
+</tr>
+<tr>
+<td>
+                    WebP
+                  </td>
+<td>
+                    Up to 50 Megapixels<br/>
+<small>e.g. 8000x6250</small>
+</td>
+<td>
+                    + Simple integration<br/>
+                    + Supports transparency<br/>
+                    - Not universally supported file format<br/>
+</td>
+<td class="d-none d-md-block">
+<a download="example-tiger.webp" href="/_reference/assets/api-docs/example-tiger-512675bb89935ab63898cfc224e9373656be38f19fa59509cc3a580c3850db4b.webp">
+<i class="fas fa-download"></i> <strong>Download</strong><br/>
+<small>6 MB</small></a>
+ </td>
+</tr>
+<tr>
+<td>
+                    ZIP
+                  </td>
+<td>
+                    Up to 50 Megapixels<br/>
+<small>e.g. 8000x6250</small>
+</td>
+<td>
+                    + Fastest<br/>
+                    + Small file size<br/>
+                    + Supports transparency<br/>
+                    - Integration requires composition
+                  </td>
+<td class="d-none d-md-block">
+<a download="example-tiger.zip" href="/_reference/assets/api-docs/example-tiger-ea002b3b176b23e988a97e33dffa25960a19529bb0adcb5c75a96dbab189e7b3.zip">
+<i class="fas fa-download"></i> <strong>Download</strong><br/>
+<small>3 MB</small></a>
+ </td>
+</tr>
+</tbody>
+</table>
+<p>
+              Please note that <strong>PNG images above 10 megapixels are not supported</strong>. If you require transparency for images of that size, use either WebP or ZIP format (see below). For the fastest processing we recommend the ZIP format. If you don't need transparency (e.g. white background), we recommend JPG.
+            </p>
+<div class="small my-2" data-api-feedback-hcaptcha-sitekey="51a23611-21cb-4c6e-bcbf-84ee5c14d9ad" data-controller="api-feedback">
+<span data-target="api-feedback.helpful" style="color: #98A0A6; font-size: 12px;">
+      Was this section helpful?
+      <span class="btn-sm btn-link pr-0" data-action="click-&gt;api-feedback#upvote" style="text-decoration: underline; color: #98A0A6; cursor: pointer; font-size: 12px;">Yes</span>
+<span class="btn-sm btn-link pl-1" data-action="click-&gt;api-feedback#downvote" style="text-decoration: underline; color: #98A0A6; cursor: pointer; font-size: 12px;">No</span>
+</span>
+<form accept-charset="UTF-8" action="#" data-action="submit-&gt;api-feedback#submit" data-replica-form="true" method="post"><input autocomplete="off" name="authenticity_token" type="hidden" value="bt82loFdFw1HLlZkC4dTsCb6HWa-EPFEDAYwiwuNO5QTLoWeHz4BcCpBxxztqDttQnnvotQmOyHszOfxu-ox3w"/>
+<div data-target="api-feedback.formfields" style="width: 100%; display: none;">
+<input autocomplete="off" data-target="api-feedback.section" id="section" name="section" type="hidden" value="output-formats"/>
+<input autocomplete="off" data-target="api-feedback.type" id="type" name="type" type="hidden" value=""/>
+<div class="form-group mt-4">
+<textarea class="w-75 p-2 form-control" data-target="api-feedback.feedback" id="feedback" name="feedback" placeholder="Tell us what we can do better">
+</textarea>
+</div>
+<div class="form-group mb-0">
+<button class="btn btn-sm btn-primary" data-target="api-feedback.submitbtn">
+          Send Feedback
+</button> </div>
+</div>
+</form>
+<div data-target="api-feedback.success" style="display: none;">
+<div class="alert alert-info">
+        Thanks for your feedback.
+      </div>
+</div>
+</div>
+</div>
+</div>
+<div class="row mb-4 pt-4 align-items-center border-top" id="zip-format">
+<div class="col-12">
+<h2>How to use the ZIP format</h2>
+<p class="lead">
+              The ZIP format has the best runtime performance for transparent images.
+            </p>
+<p>
+              In comparison to PNG, the resulting file is up to 80% smaller (faster to download) and up to 40% faster to generate. For performance optimization we recommend using the ZIP format whenever possible.
+            </p>
+<p>
+              The ZIP file always contains the following files:
+            </p>
+<table class="table">
+<tbody>
+<tr>
+<td>
+<strong>color.jpg</strong>
+</td>
+<td>
+                    A non-transparent RGB image in JPG format containing the colors for each pixel. <small>(Note: This image differs from the input image due to edge color corrections.)</small>
+                    –
+                    <a download="example-tiger-color.jpg" href="/_reference/assets/api-docs/example-tiger-color-ed5f90da1ab8a94dbba5986580d7e76cde84b2b1ce6d44de2d86d186658e7332.jpg">
+                      Show example
+</a> </td>
+</tr>
+<tr>
+<td>
+<strong>alpha.png</strong>
+</td>
+<td>
+                    A non-transparent grayscale image in PNG format containing the alpha matte. White pixels are foreground regions, black is background.
+                    –
+                    <a download="example-tiger-alpha.png" href="/_reference/assets/api-docs/example-tiger-alpha-e0ae0f94e34a25f1e9bd7a2a68a0bb34f1568a5bcdadd62e623b5cb021981032.png">
+                      Show example
+</a> </td>
+</tr>
+</tbody>
+</table>
+<p>
+              To compose the final image file:
+            </p>
+<ol>
+<li>
+                Extract the files from the ZIP
+              </li>
+<li>
+                Apply the alpha matte (alpha.png) to the color image (color.jpg).
+              </li>
+<li>
+                Save the result in a format of your choice (e.g. PNG)
+              </li>
+</ol>
+<p>
+<strong>Sample code for linux</strong> (requires <a href="http://infozip.sourceforge.net/" target="_blank">zip</a> and <a href="https://imagemagick.org" target="_blank">imagemagick</a>):
+<pre class="language-bash" style="max-width: 450px"><code class="language-bash">$ unzip no-bg.zip                      &amp;&amp; \
+  convert color.jpg alpha.png             \
+    -compose CopyOpacity                  \
+    -composite no-bg.png
+</code></pre>
+</p>
+<p>
+              A <code>zip2png</code> command is integrated in our <a href="https://github.com/remove-bg/remove-bg-cli/" target="_blank">command line interface</a>. More code samples can be found <a href="https://github.com/remove-bg/integration/tree/master/" target="_blank">here</a>.
+            </p>
+<div class="small my-2" data-api-feedback-hcaptcha-sitekey="51a23611-21cb-4c6e-bcbf-84ee5c14d9ad" data-controller="api-feedback">
+<span data-target="api-feedback.helpful" style="color: #98A0A6; font-size: 12px;">
+      Was this section helpful?
+      <span class="btn-sm btn-link pr-0" data-action="click-&gt;api-feedback#upvote" style="text-decoration: underline; color: #98A0A6; cursor: pointer; font-size: 12px;">Yes</span>
+<span class="btn-sm btn-link pl-1" data-action="click-&gt;api-feedback#downvote" style="text-decoration: underline; color: #98A0A6; cursor: pointer; font-size: 12px;">No</span>
+</span>
+<form accept-charset="UTF-8" action="#" data-action="submit-&gt;api-feedback#submit" data-replica-form="true" method="post"><input autocomplete="off" name="authenticity_token" type="hidden" value="Piudgbge4PS69dG1h3S5PH8sZ94zlnlxxJ4U64dcjvdD2i6JJn32ideaQM1hW9HhG6-VGlmgsxQkVMORNzuEvA"/>
+<div data-target="api-feedback.formfields" style="width: 100%; display: none;">
+<input autocomplete="off" data-target="api-feedback.section" id="section" name="section" type="hidden" value="zip-format"/>
+<input autocomplete="off" data-target="api-feedback.type" id="type" name="type" type="hidden" value=""/>
+<div class="form-group mt-4">
+<textarea class="w-75 p-2 form-control" data-target="api-feedback.feedback" id="feedback" name="feedback" placeholder="Tell us what we can do better">
+</textarea>
+</div>
+<div class="form-group mb-0">
+<button class="btn btn-sm btn-primary" data-target="api-feedback.submitbtn">
+          Send Feedback
+</button> </div>
+</div>
+</form>
+<div data-target="api-feedback.success" style="display: none;">
+<div class="alert alert-info">
+        Thanks for your feedback.
+      </div>
+</div>
+</div>
+</div>
+</div>
+<div class="row mb-4 pt-4 align-items-center border-top" id="oauth-2">
+<div class="col-12">
+<h2>OAuth 2.0</h2>
+<p class="lead">
+              If you want to authenticate users with the click of a button instead of having them enter an API Key, <a href="/support/contact?subject=OAuth+2.0+Login">get in touch</a> to try our OAuth 2.0 login.
+            </p>
+<div class="small my-2" data-api-feedback-hcaptcha-sitekey="51a23611-21cb-4c6e-bcbf-84ee5c14d9ad" data-controller="api-feedback">
+<span data-target="api-feedback.helpful" style="color: #98A0A6; font-size: 12px;">
+      Was this section helpful?
+      <span class="btn-sm btn-link pr-0" data-action="click-&gt;api-feedback#upvote" style="text-decoration: underline; color: #98A0A6; cursor: pointer; font-size: 12px;">Yes</span>
+<span class="btn-sm btn-link pl-1" data-action="click-&gt;api-feedback#downvote" style="text-decoration: underline; color: #98A0A6; cursor: pointer; font-size: 12px;">No</span>
+</span>
+<form accept-charset="UTF-8" action="#" data-action="submit-&gt;api-feedback#submit" data-replica-form="true" method="post"><input autocomplete="off" name="authenticity_token" type="hidden" value="9zGhjT_5ZJlE6HR4ymN_ZowVmJLBQARWOqlmDTuPp86KwBKFoZpy5CmH5QAsTBe76JZqVqt2zjPaY7F3i-ithQ"/>
+<div data-target="api-feedback.formfields" style="width: 100%; display: none;">
+<input autocomplete="off" data-target="api-feedback.section" id="section" name="section" type="hidden" value="oauth-2"/>
+<input autocomplete="off" data-target="api-feedback.type" id="type" name="type" type="hidden" value=""/>
+<div class="form-group mt-4">
+<textarea class="w-75 p-2 form-control" data-target="api-feedback.feedback" id="feedback" name="feedback" placeholder="Tell us what we can do better">
+</textarea>
+</div>
+<div class="form-group mb-0">
+<button class="btn btn-sm btn-primary" data-target="api-feedback.submitbtn">
+          Send Feedback
+</button> </div>
+</div>
+</form>
+<div data-target="api-feedback.success" style="display: none;">
+<div class="alert alert-info">
+        Thanks for your feedback.
+      </div>
+</div>
+</div>
+</div>
+</div>
+<div class="row mb-4 pt-4 align-items-center border-top d-none d-sm-block" id="api-reference">
+<div class="col-12">
+<h2>API Reference</h2>
+<component :is="'script'">
+                Auth.onChange(function() { window.location.reload(); });
+              </component>
+<div class="vue-component" data-vue-file="./swagger.vue" data-vue-on="{}" data-vue-props='{"url":"/api/swagger.yaml","apiKey":""}'></div>
+<div class="lead d-block d-md-none">
+              Please view this page on on a larger device to see the full API Reference.
+            </div>
+<div class="small my-2" data-api-feedback-hcaptcha-sitekey="51a23611-21cb-4c6e-bcbf-84ee5c14d9ad" data-controller="api-feedback">
+<span data-target="api-feedback.helpful" style="color: #98A0A6; font-size: 12px;">
+      Was this section helpful?
+      <span class="btn-sm btn-link pr-0" data-action="click-&gt;api-feedback#upvote" style="text-decoration: underline; color: #98A0A6; cursor: pointer; font-size: 12px;">Yes</span>
+<span class="btn-sm btn-link pl-1" data-action="click-&gt;api-feedback#downvote" style="text-decoration: underline; color: #98A0A6; cursor: pointer; font-size: 12px;">No</span>
+</span>
+<form accept-charset="UTF-8" action="#" data-action="submit-&gt;api-feedback#submit" data-replica-form="true" method="post"><input autocomplete="off" name="authenticity_token" type="hidden" value="Xf1G6pJbRxDFtQ8ZcMETf_OUsAtCvFLqQkRLftDg7PEgDPXiDDhRbajanmGW7nuilxdCzyiKmI-ijpwEYIfmug"/>
+<div data-target="api-feedback.formfields" style="width: 100%; display: none;">
+<input autocomplete="off" data-target="api-feedback.section" id="section" name="section" type="hidden" value="api-reference"/>
+<input autocomplete="off" data-target="api-feedback.type" id="type" name="type" type="hidden" value=""/>
+<div class="form-group mt-4">
+<textarea class="w-75 p-2 form-control" data-target="api-feedback.feedback" id="feedback" name="feedback" placeholder="Tell us what we can do better">
+</textarea>
+</div>
+<div class="form-group mb-0">
+<button class="btn btn-sm btn-primary" data-target="api-feedback.submitbtn">
+          Send Feedback
+</button> </div>
+</div>
+</form>
+<div data-target="api-feedback.success" style="display: none;">
+<div class="alert alert-info">
+        Thanks for your feedback.
+      </div>
+</div>
+</div>
+</div>
+</div>
+<div class="row mb-4 pt-4 align-items-center border-top" data-controller="sample-code" id="rate-limit">
+<div class="col-12">
+<h2>Rate Limit</h2>
+<p class="lead">
+              You can process up to <strong>500 images per minute</strong> through the API, depending on the input image resolution in megapixels.
+            </p>
+<p>
+              Examples:
+            </p>
+<table class="table">
+<thead>
+<tr>
+<th>
+                    Input image
+                  </th>
+<th>
+                    Megapixels
+                  </th>
+<th>
+                    Effective Rate Limit
+                  </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+                      625 x 400
+                    </td>
+<td>
+                      1
+                      MP
+                    </td>
+<td>
+                      500 images per minute
+                    </td>
+</tr>
+<tr>
+<td>
+                      1200 x 800
+                    </td>
+<td>
+                      1
+                      MP
+                    </td>
+<td>
+                      500 images per minute
+                    </td>
+</tr>
+<tr>
+<td>
+                      1600 x 1200
+                    </td>
+<td>
+                      2
+                      MP
+                    </td>
+<td>
+                        500 / 2 =
+                      250 images per minute
+                    </td>
+</tr>
+<tr>
+<td>
+                      2500 x 1600
+                    </td>
+<td>
+                      4
+                      MP
+                    </td>
+<td>
+                        500 / 4 =
+                      125 images per minute
+                    </td>
+</tr>
+<tr>
+<td>
+                      4000 x 2500
+                    </td>
+<td>
+                      10
+                      MP
+                    </td>
+<td>
+                        500 / 10 =
+                      50 images per minute
+                    </td>
+</tr>
+<tr>
+<td>
+                      6250 x 4000
+                    </td>
+<td>
+                      25
+                      MP
+                    </td>
+<td>
+                        500 / 25 =
+                      20 images per minute
+                    </td>
+</tr>
+<tr>
+<td>
+                      8000 x 6250
+                    </td>
+<td>
+                      50
+                      MP
+                    </td>
+<td>
+                        500 / 50 =
+                      10 images per minute
+                    </td>
+</tr>
+</tbody>
+</table>
+<p>
+              Exceedance of rate limits leads to a HTTP status 429 response (no credits charged). Clients can use the following response headers to gracefully handle rate limits:
+            </p>
+<table class="table">
+<thead>
+<tr>
+<th style="width: 210px">
+                    Response header
+                  </th>
+<th style="width: 130px">
+                    Sample value
+                  </th>
+<th>
+                    Description
+                  </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<code>X-RateLimit-Limit</code>
+</td>
+<td>
+<code>500</code>
+</td>
+<td>
+                    Total rate limit in megapixel images
+                  </td>
+</tr>
+<tr>
+<td>
+<code>X-RateLimit-Remaining</code>
+</td>
+<td>
+<code>499</code>
+</td>
+<td>
+                    Remaining rate limit for this minute
+                  </td>
+</tr>
+<tr>
+<td>
+<code>X-RateLimit-Reset</code>
+</td>
+<td>
+<code>1795795911</code>
+</td>
+<td>
+                    Unix timestamp when rate limit will reset
+                  </td>
+</tr>
+<tr>
+<td>
+<code>Retry-After</code>
+</td>
+<td>
+<code>59</code>
+</td>
+<td>
+                    Seconds until rate limit will reset (only present if rate limit exceeded)
+                  </td>
+</tr>
+</tbody>
+</table>
+<p>
+              Higher rate limits are only available to high-volume solution users; get in touch <a href="/enterprise/contact">here</a>.
+            </p>
+<h3>Sample Code</h3>
+<p>Handling Rate Limits in your code using the HTTP <code>Retry-After</code> header:</p>
+<div class="btn-group" data-target="sample-code.source" role="group">
+<button class="btn btn-outline-secondary active d-none" data-action="click-&gt;sample-code#selectSource" data-value="rate_limit" type="button">Rate Limit</button>
+</div>
+<div>
+<div class="btn-group flex-wrap sample-code-environments" data-target="sample-code.language" role="group">
+<button class="btn btn-outline-secondary active" data-action="click-&gt;sample-code#selectLanguage" data-value="bash" type="button">cURL</button>
+<button class="btn btn-outline-secondary" data-action="click-&gt;sample-code#selectLanguage" data-value="javascript" type="button">Node.js</button>
+<button class="btn btn-outline-secondary" data-action="click-&gt;sample-code#selectLanguage" data-value="python" type="button">Python</button>
+<button class="btn btn-outline-secondary" data-action="click-&gt;sample-code#selectLanguage" data-value="ruby" type="button">Ruby</button>
+<button class="btn btn-outline-secondary" data-action="click-&gt;sample-code#selectLanguage" data-value="php" type="button">PHP</button>
+<button class="btn btn-outline-secondary" data-action="click-&gt;sample-code#selectLanguage" data-value="java" type="button">Java</button>
+<button class="btn btn-outline-secondary" data-action="click-&gt;sample-code#selectLanguage" data-value="csharp" type="button">.NET</button>
+<button class="btn btn-outline-secondary" data-action="click-&gt;sample-code#selectLanguage" data-value="swift" type="button">Swift</button>
+<button class="btn btn-outline-secondary" data-action="click-&gt;sample-code#selectLanguage" data-value="objectivec" type="button">Objective-C</button>
+</div>
+</div>
+<div class="d-none" data-lang="bash" data-source="rate_limit" data-target="sample-code.code"><pre><code class="language-bash">#!/bin/bash
+
+make_request_with_retry() {
+    while true; do
+        response=$(get_result)
+        status_code=$(echo "$response" | grep HTTP | awk '{print $2}')
+        
+        if [ "$status_code" -eq 200 ]; then
+            echo "$response" | grep -v HTTP
+            return
+        elif [ "$status_code" -eq 429 ]; then
+            retry_after=$(echo "$response" | grep -i "Retry-After" | awk '{print $2}')
+            if [ -n "$retry_after" ]; then
+                echo "Rate limit reached. Retrying after $retry_after seconds..."
+                sleep "$retry_after"
+            else
+                echo "Rate limit reached. Retrying after a default delay..."
+                sleep 10  # Default fallback delay
+            fi
+        else
+            echo "Request failed with status code $status_code"
+            exit 1
+        fi
+    done
+}
+
+get_result() {
+    # Placeholder for actual API call logic
+    # Example
+    curl -i -s -X POST "https://api.remove.bg/v1.0/removebg" \
+    -H "Content-Type: application/json" \
+    -d '{"image_url":"/example.jpg"}'
+    echo "HTTP/1.1 429 Too Many Requests"
+    echo "Retry-After: 5"
+}
+
+make_request_with_retry
+</code></pre></div>
+<div class="d-none" data-lang="javascript" data-source="rate_limit" data-target="sample-code.code"><pre><code class="language-javascript">async function makeRequestWithRetry() {
+    while (true) {
+        const response = await getResult();
+        if (response.status === 200) {
+            return await response.json();
+        } else if (response.status === 429) {
+            const retryAfter = response.headers.get("Retry-After");
+            if (retryAfter) {
+                console.log(`Rate limit reached. Retrying after ${retryAfter} seconds...`);
+                await new Promise(resolve =&gt; setTimeout(resolve, retryAfter * 1000));
+            } else {
+                console.log("Rate limit reached. Retrying after a default delay...");
+                await new Promise(resolve =&gt; setTimeout(resolve, 10000));  // Default fallback delay
+            }
+        } else {
+            throw new Error(`Request failed with status ${response.status}`);
+        }
+    }
+}
+
+async function getResult() {
+    // Placeholder for actual API call logic
+}
+</code></pre></div>
+<div class="d-none" data-lang="python" data-source="rate_limit" data-target="sample-code.code"><pre><code class="language-python">import requests
+import time
+
+async def make_request_with_retry():
+    while True:
+        response = get_result()
+        if response.status_code == 200:
+            return response.json()
+        elif response.status_code == 429:
+            retry_after = response.headers.get("Retry-After")
+            if retry_after:
+                print(f"Rate limit reached. Retrying after {retry_after} seconds...")
+                time.sleep(int(retry_after))
+            else:
+                print("Rate limit reached. Retrying after a default delay...")
+                time.sleep(10)  # Default fallback delay
+        else:
+            response.raise_for_status()
+
+
+async def get_result():
+    # Placeholder for actual API call logic
+    pass
+</code></pre></div>
+<div class="d-none" data-lang="ruby" data-source="rate_limit" data-target="sample-code.code"><pre><code class="language-ruby">require 'net/http'
+require 'json'
+require 'async'
+
+async def make_request_with_retry
+    loop do
+        response = get_result
+        case response.code.to_i
+        when 200
+            return JSON.parse(response.body)
+        when 429
+            retry_after = response['Retry-After']
+            if retry_after
+                puts "Rate limit reached. Retrying after #{retry_after} seconds..."
+                sleep retry_after.to_i
+            else
+                puts "Rate limit reached. Retrying after a default delay..."
+                sleep 10  # Default fallback delay
+            end
+        else
+            response.value  # Raises an HTTP error if the response is not 2xx
+        end
+    end
+end
+
+async def get_result
+    # Placeholder for actual API call logic
+    uri = URI('https://api.remove.bg/v1.0/removebg')
+    Net::HTTP.get_response(uri)
+end
+</code></pre></div>
+<div class="d-none" data-lang="php" data-source="rate_limit" data-target="sample-code.code"><pre><code class="language-php">function make_request_with_retry() {
+    while (true) {
+        $response = get_result();
+        if ($response-&gt;getStatusCode() == 200) {
+            return json_decode($response-&gt;getBody(), true);
+        } elseif ($response-&gt;getStatusCode() == 429) {
+            $retry_after = $response-&gt;getHeader('Retry-After');
+            if ($retry_after) {
+                echo "Rate limit reached. Retrying after {$retry_after[0]} seconds...\n";
+                sleep((int)$retry_after[0]);
+            } else {
+                echo "Rate limit reached. Retrying after a default delay...\n";
+                sleep(10);  // Default fallback delay
+            }
+        } else {
+            throw new Exception("HTTP request failed with status code " . $response-&gt;getStatusCode());
+        }
+    }
+}
+
+function get_result() {
+    // Placeholder for actual API call logic
+}
+</code></pre></div>
+<div class="d-none" data-lang="java" data-source="rate_limit" data-target="sample-code.code"><pre><code class="language-java">import java.io.IOException;
+import java.net.HttpURLConnection;
+import java.net.URL;
+import java.util.concurrent.TimeUnit;
+
+public class RateLimitExample {
+
+    public static void main(String[] args) {
+        try {
+            makeRequestWithRetry();
+        } catch (IOException | InterruptedException e) {
+            e.printStackTrace();
+        }
+    }
+
+    public static void makeRequestWithRetry() throws IOException, InterruptedException {
+        while (true) {
+            HttpURLConnection connection = getResult();
+            int statusCode = connection.getResponseCode();
+            if (statusCode == 200) {
+                // Handle successful response
+                break;
+            } else if (statusCode == 429) {
+                String retryAfter = connection.getHeaderField("Retry-After");
+                if (retryAfter != null) {
+                    System.out.println("Rate limit reached. Retrying after " + retryAfter + " seconds...");
+                    TimeUnit.SECONDS.sleep(Integer.parseInt(retryAfter));
+                } else {
+                    System.out.println("Rate limit reached. Retrying after a default delay...");
+                    TimeUnit.SECONDS.sleep(10);  // Default fallback delay
+                }
+            } else {
+                throw new IOException("Unexpected response code: " + statusCode);
+            }
+        }
+    }
+
+    public static HttpURLConnection getResult() throws IOException {
+        // Placeholder for actual API call logic
+        URL url = new URL("https://api.remove.bg/v1.0/removebg");
+        HttpURLConnection connection = (HttpURLConnection) url.openConnection();
+        connection.setRequestMethod("POST");
+        connection.setRequestProperty("Content-Type", "application/json");
+        connection.setDoOutput(true);
+        String jsonInputString = "{\"image_url\":\"/example.jpg\"}";
+        try (OutputStream os = connection.getOutputStream()) {
+            byte[] input = jsonInputString.getBytes("utf-8");
+            os.write(input, 0, input.length);
+        }
+        return connection;
+    }
+}
+</code></pre></div>
+<div class="d-none" data-lang="objectivec" data-source="rate_limit" data-target="sample-code.code"><pre><code class="language-objectivec">#import <foundation foundation.h="">
+
+@interface RateLimiter : NSObject
+
+- (void)makeRequestWithRetry;
+
+@end
+
+@implementation RateLimiter
+
+- (void)makeRequestWithRetry {
+    while (YES) {
+        NSDictionary *response = [self getResult];
+        NSInteger statusCode = [response[@"statusCode"] integerValue];
+        
+        if (statusCode == 200) {
+            NSLog(@"%@", response[@"data"]);
+            return;
+        } else if (statusCode == 429) {
+            NSString *retryAfter = response[@"headers"][@"Retry-After"];
+            if (retryAfter) {
+                NSLog(@"Rate limit reached. Retrying after %@ seconds...", retryAfter);
+                [NSThread sleepForTimeInterval:[retryAfter intValue]];
+            } else {
+                NSLog(@"Rate limit reached. Retrying after a default delay...");
+                [NSThread sleepForTimeInterval:10];
+            }
+        } else {
+            [NSException raise:@"RequestFailed" format:@"Request failed with status code: %ld", (long)statusCode];
+        }
+    }
+}
+
+- (NSDictionary *)getResult {
+    // Placeholder for actual API call logic
+    return @{};
+}
+
+@end
+</foundation></code></pre></div>
+<div class="d-none" data-lang="swift" data-source="rate_limit" data-target="sample-code.code"><pre><code class="language-swift">import Foundation
+import FoundationNetworking
+
+func makeRequestWithRetry(completion: @escaping (Result&lt;&gt;) -&gt; Void) {
+    var requestBody = [
+        "image_url": "/example.jpg"
+    ]
+    let url = URL(string: "https://api.remove.bg/v1.0/removebg")!
+    var request = URLRequest(url: url)
+    request.httpBody = try? JSONSerialization.data(withJSONObject: requestBody, options: [])
+    request.setValue("application/json", forHTTPHeaderField: "Content-Type")
+    
+    func executeRequest() {
+        let task = URLSession.shared.dataTask(with: request) { responseData, response, error in
+            if let error = error {
+                completion(.failure(error))
+                return
+            }
+            
+            guard let httpResponse = response as? HTTPURLResponse else {
+                completion(.failure(NSError(domain: "InvalidResponse", code: 0, userInfo: nil)))
+                return
+            }
+            
+            switch httpResponse.statusCode {
+            case 200:
+                if let responseData = responseData {
+                    completion(.success(responseData))
+                } else {
+                    completion(.failure(NSError(domain: "NoData", code: 0, userInfo: nil)))
+                }
+            case 429:
+                if let retryAfter = httpResponse.allHeaderFields["Retry-After"] as? String, let retryAfterSeconds = Double(retryAfter) {
+                    print("Rate limit reached. Retrying after \(retryAfterSeconds) seconds...")
+                    DispatchQueue.global().asyncAfter(deadline: .now() + retryAfterSeconds) {
+                        executeRequest()
+                    }
+                } else {
+                    print("Rate limit reached. Retrying after a default delay...")
+                    DispatchQueue.global().asyncAfter(deadline: .now() + 10) {
+                        executeRequest()
+                    }
+                }
+            default:
+                completion(.failure(NSError(domain: "HTTPError", code: httpResponse.statusCode, userInfo: nil)))
+            }
+        }
+        task.resume()
+    }
+    
+    executeRequest()
+}
+</code></pre></div>
+<div class="d-none" data-lang="csharp" data-source="rate_limit" data-target="sample-code.code"><pre><code class="language-csharp">using System;
+using System.Net.Http;
+using System.Threading.Tasks;
+
+public class RateLimitExample
+{
+    private static readonly HttpClient client = new HttpClient();
+
+    public static async Task Main(string[] args)
+    {
+        var result = await MakeRequestWithRetry();
+        Console.WriteLine(result);
+    }
+
+    private static async Task<string> MakeRequestWithRetry()
+    {
+        while (true)
+        {
+            var response = await GetResult();
+            if (response.IsSuccessStatusCode)
+            {
+                return await response.Content.ReadAsStringAsync();
+            }
+            else if (response.StatusCode == (System.Net.HttpStatusCode)429)
+            {
+                if (response.Headers.TryGetValues("Retry-After", out var values))
+                {
+                    var retryAfter = int.Parse(values.First());
+                    Console.WriteLine($"Rate limit reached. Retrying after {retryAfter} seconds...");
+                    await Task.Delay(retryAfter * 1000);
+                }
+                else
+                {
+                    Console.WriteLine("Rate limit reached. Retrying after a default delay...");
+                    await Task.Delay(10000); // Default fallback delay
+                }
+            }
+            else
+            {
+                response.EnsureSuccessStatusCode();
+            }
+        }
+    }
+
+    private static async Task<httpresponsemessage> GetResult()
+    {
+        // Placeholder for actual API call logic
+        var content = new StringContent("{\"image_url\":\"/example.jpg\"}", System.Text.Encoding.UTF8, "application/json");
+        return await client.PostAsync("https://api.remove.bg/v1.0/removebg", content);
+    }
+}
+</httpresponsemessage></string></code></pre></div>
+<div class="small my-2" data-api-feedback-hcaptcha-sitekey="51a23611-21cb-4c6e-bcbf-84ee5c14d9ad" data-controller="api-feedback">
+<span data-target="api-feedback.helpful" style="color: #98A0A6; font-size: 12px;">
+      Was this section helpful?
+      <span class="btn-sm btn-link pr-0" data-action="click-&gt;api-feedback#upvote" style="text-decoration: underline; color: #98A0A6; cursor: pointer; font-size: 12px;">Yes</span>
+<span class="btn-sm btn-link pl-1" data-action="click-&gt;api-feedback#downvote" style="text-decoration: underline; color: #98A0A6; cursor: pointer; font-size: 12px;">No</span>
+</span>
+<form accept-charset="UTF-8" action="#" data-action="submit-&gt;api-feedback#submit" data-replica-form="true" method="post"><input autocomplete="off" name="authenticity_token" type="hidden" value="VvCRxU5RlM1OUkSyDL8BYHo5ZFvzA5be2P_e51H5t3wrASLN0DKCsCM91crqkGm9HrqWn5k1XLs4NQmd4Z69Nw"/>
+<div data-target="api-feedback.formfields" style="width: 100%; display: none;">
+<input autocomplete="off" data-target="api-feedback.section" id="section" name="section" type="hidden" value="rate-limit"/>
+<input autocomplete="off" data-target="api-feedback.type" id="type" name="type" type="hidden" value=""/>
+<div class="form-group mt-4">
+<textarea class="w-75 p-2 form-control" data-target="api-feedback.feedback" id="feedback" name="feedback" placeholder="Tell us what we can do better">
+</textarea>
+</div>
+<div class="form-group mb-0">
+<button class="btn btn-sm btn-primary" data-target="api-feedback.submitbtn">
+          Send Feedback
+</button> </div>
+</div>
+</form>
+<div data-target="api-feedback.success" style="display: none;">
+<div class="alert alert-info">
+        Thanks for your feedback.
+      </div>
+</div>
+</div>
+</div>
+</div>
+<div class="row mb-4 pt-4 align-items-center border-top" data-controller="sample-code" id="exponential-backoff">
+<div class="col-12">
+<h2>Exponential backoff</h2>
+<p class="lead">
+              Exponential backoff is an error handling strategy in which a client periodically retries a failed request. This technique reduces the number of failed requests and prevents server overload by gradually increasing the waiting time between retries.
+            </p>
+<p>
+              The delay increases between requests and often includes jitter (randomized delay) to avoid collisions when using concurrent clients.
+
+              Clients should use exponential backoff whenever they receive a <code>5XX</code> HTTP status code, such as <code>503 - Service Unavailable</code>.
+            </p>
+<p>
+              As a general rule, this should be avoided in case of <code>429 - Too Many Requests</code>, as they are usually caused by client-side issues.
+            </p>
+<h3>Sample Code</h3>
+<div class="btn-group" data-target="sample-code.source" role="group">
+<button class="btn btn-outline-secondary active d-none" data-action="click-&gt;sample-code#selectSource" data-value="exponential_backoff" type="button">Exponential Backoff</button>
+</div>
+<div>
+<div class="btn-group flex-wrap sample-code-environments" data-target="sample-code.language" role="group">
+<button class="btn btn-outline-secondary active" data-action="click-&gt;sample-code#selectLanguage" data-value="bash" type="button">cURL</button>
+<button class="btn btn-outline-secondary" data-action="click-&gt;sample-code#selectLanguage" data-value="javascript" type="button">Node.js</button>
+<button class="btn btn-outline-secondary" data-action="click-&gt;sample-code#selectLanguage" data-value="python" type="button">Python</button>
+<button class="btn btn-outline-secondary" data-action="click-&gt;sample-code#selectLanguage" data-value="ruby" type="button">Ruby</button>
+<button class="btn btn-outline-secondary" data-action="click-&gt;sample-code#selectLanguage" data-value="php" type="button">PHP</button>
+<button class="btn btn-outline-secondary" data-action="click-&gt;sample-code#selectLanguage" data-value="java" type="button">Java</button>
+<button class="btn btn-outline-secondary" data-action="click-&gt;sample-code#selectLanguage" data-value="csharp" type="button">.NET</button>
+<button class="btn btn-outline-secondary" data-action="click-&gt;sample-code#selectLanguage" data-value="swift" type="button">Swift</button>
+<button class="btn btn-outline-secondary" data-action="click-&gt;sample-code#selectLanguage" data-value="objectivec" type="button">Objective-C</button>
+</div>
+</div>
+<div class="d-none" data-lang="bash" data-source="exponential_backoff" data-target="sample-code.code"><pre><code class="language-bash">#!/bin/bash
+
+MAX_RETRIES=5
+
+call_api_with_exponential_backoff() {
+  local retry=true
+  local retries=0
+
+  while $retry &amp;&amp; [ $retries -lt $MAX_RETRIES ]; do
+    local wait_time=$(echo "2^$retries + $RANDOM/32768" | bc -l)
+    sleep $wait_time
+
+    local result=$(get_result) # Assume this function retrieves the result
+
+    if [ "$result" == "SUCCESS" ]; then
+      retry=false
+    elif [ "$result" == "ERROR" ] || [ "$result" == "THROTTLED" ]; then
+      retry=true
+    fi
+
+    retries=$((retries + 1))
+  done
+}
+
+get_result() {
+  # Placeholder for actual API call logic
+}
+</code></pre></div>
+<div class="d-none" data-lang="javascript" data-source="exponential_backoff" data-target="sample-code.code"><pre><code class="language-javascript">const MAX_RETRIES = 5;
+
+async function callApiWithExponentialBackoff() {
+    let retry = true;
+    let retries = 0;
+
+    while (retry &amp;&amp; retries &lt; MAX_RETRIES) {
+        const waitTime = Math.pow(2, retries) + Math.random(); // random_number in seconds
+        await new Promise(resolve =&gt; setTimeout(resolve, waitTime * 1000)); // convert to milliseconds
+
+        const result = await getResult(); // Assume this function retrieves the result
+
+        if (result === 'SUCCESS') {
+            retry = false;
+        } else if (result === 'ERROR' || result === 'THROTTLED') {
+            retry = true;
+        }
+
+        retries++;
+    }
+}
+
+async function getResult() {
+    // Placeholder for actual API call logic
+}
+</code></pre></div>
+<div class="d-none" data-lang="python" data-source="exponential_backoff" data-target="sample-code.code"><pre><code class="language-python">import time
+import random
+
+MAX_RETRIES = 5
+
+async def call_api_with_exponential_backoff():
+    retry = True
+    retries = 0
+
+    while retry and retries &lt; MAX_RETRIES:
+        wait_time = 2 ** retries + random.random()  # random_number in seconds
+        await asyncio.sleep(wait_time)  # convert to milliseconds
+
+        result = await get_result()  # Assume this function retrieves the result
+
+        if result == 'SUCCESS':
+            retry = False
+        elif result in ['ERROR', 'THROTTLED']:
+            retry = True
+
+        retries += 1
+
+async def get_result():
+    # Placeholder for actual API call logic
+    pass
+</code></pre></div>
+<div class="d-none" data-lang="ruby" data-source="exponential_backoff" data-target="sample-code.code"><pre><code class="language-ruby">MAX_RETRIES = 5
+
+def call_api_with_exponential_backoff
+    retry = true
+    retries = 0
+
+    while retry &amp;&amp; retries &lt; MAX_RETRIES
+        wait_time = 2**retries + rand # random_number in seconds
+        sleep(wait_time) # convert to seconds
+
+        result = get_result # Assume this function retrieves the result
+
+        if result == 'SUCCESS'
+            retry = false
+        elsif result == 'ERROR' || result == 'THROTTLED'
+            retry = true
+        end
+
+        retries += 1
+    end
+end
+
+def get_result
+    # Placeholder for actual API call logic
+end
+</code></pre></div>
+<div class="d-none" data-lang="php" data-source="exponential_backoff" data-target="sample-code.code"><pre><code class="language-php">define('MAX_RETRIES', 5);
+
+function callApiWithExponentialBackoff() {
+    $retry = true;
+    $retries = 0;
+
+    while ($retry &amp;&amp; $retries &lt; MAX_RETRIES) {
+        $waitTime = pow(2, $retries) + mt_rand() / mt_getrandmax(); // random_number in seconds
+        usleep($waitTime * 1000000); // convert to microseconds
+
+        $result = getResult(); // Assume this function retrieves the result
+
+        if ($result === 'SUCCESS') {
+            $retry = false;
+        } else if ($result === 'ERROR' || $result === 'THROTTLED') {
+            $retry = true;
+        }
+
+        $retries++;
+    }
+}
+
+function getResult() {
+    // Placeholder for actual API call logic
+}
+</code></pre></div>
+<div class="d-none" data-lang="java" data-source="exponential_backoff" data-target="sample-code.code"><pre><code class="language-java">import java.util.Random;
+
+public class ExponentialBackoff {
+
+    private static final int MAX_RETRIES = 5;
+
+    public static void main(String[] args) {
+        try {
+            callApiWithExponentialBackoff();
+        } catch (InterruptedException e) {
+            e.printStackTrace();
+        }
+    }
+
+    public static void callApiWithExponentialBackoff() throws InterruptedException {
+        boolean retry = true;
+        int retries = 0;
+        Random random = new Random();
+
+        while (retry &amp;&amp; retries &lt; MAX_RETRIES) {
+            double waitTime = Math.pow(2, retries) + random.nextDouble(); // random_number in seconds
+            Thread.sleep((long) (waitTime * 1000)); // convert to milliseconds
+
+            String result = getResult(); // Assume this function retrieves the result
+
+            if ("SUCCESS".equals(result)) {
+                retry = false;
+            } else if ("ERROR".equals(result) || "THROTTLED".equals(result)) {
+                retry = true;
+            }
+
+            retries++;
+        }
+    }
+
+    public static String getResult() {
+        // Placeholder for actual API call logic
+        return "SUCCESS"; // Example return value
+    }
+}
+</code></pre></div>
+<div class="d-none" data-lang="objectivec" data-source="exponential_backoff" data-target="sample-code.code"><pre><code class="language-objectivec">#define MAX_RETRIES 5
+
+- (void)callApiWithExponentialBackoff {
+    __block BOOL retry = YES;
+    __block int retries = 0;
+
+    void (^retryBlock)(void) = ^{
+        if (retry &amp;&amp; retries &lt; MAX_RETRIES) {
+            double waitTime = pow(2, retries) + ((double)arc4random() / UINT32_MAX);
+            dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(waitTime * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{
+                [self getResultWithCompletion:^(NSString *result) {
+                    if ([result isEqualToString:@"SUCCESS"]) {
+                        retry = NO;
+                    } else if ([result isEqualToString:@"ERROR"] || [result isEqualToString:@"THROTTLED"]) {
+                        retry = YES;
+                    }
+                    retries++;
+                    retryBlock();
+                }];
+            });
+        }
+    };
+
+    retryBlock();
+}
+
+- (void)getResultWithCompletion:(void (^)(NSString *result))completion {
+    // Placeholder for actual API call logic
+    // Call completion with the result, e.g., completion(@"SUCCESS");
+}
+</code></pre></div>
+<div class="d-none" data-lang="swift" data-source="exponential_backoff" data-target="sample-code.code"><pre><code class="language-swift">import Foundation
+
+let MAX_RETRIES = 5
+
+func callApiWithExponentialBackoff() async {
+    var retry = true
+    var retries = 0
+
+    while retry &amp;&amp; retries &lt; MAX_RETRIES {
+        let waitTime = pow(2.0, Double(retries)) + Double.random(in: 0..&lt;1)
+        try? await Task.sleep(nanoseconds: UInt64(waitTime * 1_000_000_000)) // convert to nanoseconds
+
+        let result = await getResult() // Assume this function retrieves the result
+
+        if result == "SUCCESS" {
+            retry = false
+        } else if result == "ERROR" || result == "THROTTLED" {
+            retry = true
+        }
+
+        retries += 1
+    }
+}
+
+func getResult() async -&gt; String {
+    // Placeholder for actual API call logic
+    return "SUCCESS" // Example return value
+}
+</code></pre></div>
+<div class="d-none" data-lang="csharp" data-source="exponential_backoff" data-target="sample-code.code"><pre><code class="language-csharp">const int MAX_RETRIES = 5;
+
+public async Task CallApiWithExponentialBackoff()
+{
+  bool retry = true;
+  int retries = 0;
+
+  while (retry &amp;&amp; retries &lt; MAX_RETRIES)
+  {
+    double waitTime = Math.Pow(2, retries) + new Random().NextDouble(); // random_number in seconds
+    await Task.Delay(TimeSpan.FromSeconds(waitTime)); // convert to milliseconds
+
+    string result = await GetResult(); // Assume this function retrieves the result
+
+    if (result == "SUCCESS")
+    {
+      retry = false;
+    }
+    else if (result == "ERROR" || result == "THROTTLED")
+    {
+      retry = true;
+    }
+
+    retries++;
+  }
+}
+
+public async Task<string> GetResult()
+{
+  // Placeholder for actual API call logic
+  return "SUCCESS"; // Example return value
+}
+</string></code></pre></div>
+<div class="small my-2" data-api-feedback-hcaptcha-sitekey="51a23611-21cb-4c6e-bcbf-84ee5c14d9ad" data-controller="api-feedback">
+<span data-target="api-feedback.helpful" style="color: #98A0A6; font-size: 12px;">
+      Was this section helpful?
+      <span class="btn-sm btn-link pr-0" data-action="click-&gt;api-feedback#upvote" style="text-decoration: underline; color: #98A0A6; cursor: pointer; font-size: 12px;">Yes</span>
+<span class="btn-sm btn-link pl-1" data-action="click-&gt;api-feedback#downvote" style="text-decoration: underline; color: #98A0A6; cursor: pointer; font-size: 12px;">No</span>
+</span>
+<form accept-charset="UTF-8" action="#" data-action="submit-&gt;api-feedback#submit" data-replica-form="true" method="post"><input autocomplete="off" name="authenticity_token" type="hidden" value="at7EBefTUL3LtfnMqtRoJ772gETy0GU8kyUcB9aGDxYXL3cNebBGwKbaaLRM-wD62nVygJjmr1lz78t9ZuEFXQ"/>
+<div data-target="api-feedback.formfields" style="width: 100%; display: none;">
+<input autocomplete="off" data-target="api-feedback.section" id="section" name="section" type="hidden" value="exponential-backoff"/>
+<input autocomplete="off" data-target="api-feedback.type" id="type" name="type" type="hidden" value=""/>
+<div class="form-group mt-4">
+<textarea class="w-75 p-2 form-control" data-target="api-feedback.feedback" id="feedback" name="feedback" placeholder="Tell us what we can do better">
+</textarea>
+</div>
+<div class="form-group mb-0">
+<button class="btn btn-sm btn-primary" data-target="api-feedback.submitbtn">
+          Send Feedback
+</button> </div>
+</div>
+</form>
+<div data-target="api-feedback.success" style="display: none;">
+<div class="alert alert-info">
+        Thanks for your feedback.
+      </div>
+</div>
+</div>
+</div>
+</div>
+<div class="row mb-4 pt-4 align-items-center border-top" id="api-changelog">
+<div class="col-12">
+<h2>API Changelog</h2>
+<p class="lead">
+              Most recent API updates:
+            </p>
+<ul class="default-list">
+<li>
+<strong>2025-04-07:</strong>  Drop Shadow is now more consistent across images, regardless of their resolution.
+              </li>
+<li>
+<strong>2025-03-31:</strong> Added support for WebP as an accepted input and output image format.
+              </li>
+<li>
+<strong>2024-12-13:</strong> Added code samples and tips in the Exponential Backoff section.
+              </li>
+<li>
+<strong>2024-06-03:</strong> Introduced new parameters: <code>shadow_type</code> and <code>shadow_opacity</code>. Deprecated parameter: <code>add_shadow</code>. Extended <code>type</code> parameter with new values: "graphic", "transportation" and "animal".
+              </li>
+<li>
+<strong>2024-03-17:</strong> Added new value for size parameter: <code>50MP</code> for up to 50 megapixels (e.g., 8000x6250 pixels) with formats ZIP or JPG, or up to 10 megapixels (e.g., 4000x2500 pixels) with PNG – costs 1 credit per image. The "auto" option keeps supporting a maximum of 25MP for backwards compatibility.
+              </li>
+<li>
+<strong>2024-01-10:</strong> Final reminder - Deprecation of <code>TLS 1.0</code> and <code>1.1</code>. Upgrade to <code>TLS 1.2</code> or higher for uninterrupted service before 2024-02-05.
+              </li>
+<li>
+<strong>2023-12-06:</strong> Second notice - Deprecation of <code>TLS 1.0</code> and <code>1.1</code>. Upgrade to <code>TLS 1.2</code> or higher for uninterrupted service before 2024-02-05.
+              </li>
+<li>
+<strong>2023-11-22:</strong> First notice - Deprecation of <code>TLS 1.0</code> and <code>1.1</code>. Upgrade to <code>TLS 1.2</code> or higher for uninterrupted service before 2024-02-05.
+              </li>
+<li>
+<strong>2021-12-07:</strong> Added foreground position and size to background removal responses. (JSON fields: <code>foreground_top</code>,
+                <code>foreground_left</code>, <code>foreground_width</code> and <code>foreground_height</code>. Response headers:
+                <code>X-Foreground-Top</code>, <code>X-Foreground-Left</code>, <code>X-Foreground-Width</code> and <code>X-Foreground-Height</code>.)
+              </li>
+<li>
+<strong>2021-04-13:</strong> Removed deprecated <code>shadow_method=legacy</code> option and <code>shadow_method</code> parameter as it no longer has any effect.
+              </li>
+<li>
+<strong>2021-03-01:</strong> Added examples for <code>400</code> error codes.
+              </li>
+<li>
+<strong>2021-01-21:</strong> Added <code>shadow_method</code> parameter to control shadow appearance. Deprecated <code>legacy</code> value for <code>shadow_method</code>.
+              </li>
+<li>
+<strong>2020-09-30:</strong> Added <code>type_level</code> parameter and <code>POST /improve</code> endpoint.
+              </li>
+<li>
+<strong>2020-05-06:</strong> Added <code>semitransparency</code> parameter.
+              </li>
+<li>
+<strong>2019-09-27:</strong> Introduce ZIP format and support for images up to 25 megapixels.
+              </li>
+<li>
+<strong>2019-09-25:</strong> Increased maximum file size to 12 MB and rate limit to 500 images per minute. Rate limit is now resolution-dependent.
+              </li>
+<li>
+<strong>2019-09-16:</strong> Added <code>enterprise</code> credit balance field to account endpoint.
+              </li>
+<li>
+<strong>2019-08-01:</strong> Added <code>add_shadow</code> option for car images.
+              </li>
+<li>
+<strong>2019-06-26:</strong> Added <code>crop_margin</code>, <code>scale</code> and <code>position</code> parameters.
+              </li>
+<li>
+<strong>2019-06-19:</strong> Added support for animals and other foregrounds (response header <code>X-Type: animal</code> and <code>X-Type: other</code>)
+              </li>
+<li>
+<strong>2019-06-11:</strong> Credit balances can now have fractional digits, this affects the <code style="white-space: nowrap;">X-Credits-Charged</code> value
+              </li>
+<li>
+<strong>2019-06-03:</strong> Added parameters <code>bg_image_url</code>, <code>bg_image_file</code> (add a background image), <code>crop</code> (crop off empty regions) and <code>roi</code> (specify a region of interest).
+              </li>
+<li>
+<strong>2019-05-13:</strong> Added car support (<code>type=car</code> parameter and <code>X-Type: car</code> response header)
+              </li>
+<li>
+<strong>2019-05-02:</strong> Renamed size <code>"regular"</code> to <code>"small"</code>. Clients should use the new value, but the old one will continue to work (deprecated)
+              </li>
+<li>
+<strong>2019-05-01:</strong> Added endpoint <code>GET /account</code> for credit balance lookups
+              </li>
+<li>
+<strong>2019-04-15:</strong> Added parameter <code>format</code> to set the result image format
+              </li>
+<li>
+<strong>2019-04-15:</strong> Added parameter <code>bg_color</code> to add a background color to the result image
+              </li>
+</ul>
+<div class="small my-2" data-api-feedback-hcaptcha-sitekey="51a23611-21cb-4c6e-bcbf-84ee5c14d9ad" data-controller="api-feedback">
+<span data-target="api-feedback.helpful" style="color: #98A0A6; font-size: 12px;">
+      Was this section helpful?
+      <span class="btn-sm btn-link pr-0" data-action="click-&gt;api-feedback#upvote" style="text-decoration: underline; color: #98A0A6; cursor: pointer; font-size: 12px;">Yes</span>
+<span class="btn-sm btn-link pl-1" data-action="click-&gt;api-feedback#downvote" style="text-decoration: underline; color: #98A0A6; cursor: pointer; font-size: 12px;">No</span>
+</span>
+<form accept-charset="UTF-8" action="#" data-action="submit-&gt;api-feedback#submit" data-replica-form="true" method="post"><input autocomplete="off" name="authenticity_token" type="hidden" value="-xwVRbSHJg4-LyyiZyi9sJJXaD4lMBL4KKqyRJf24m6G7aZNKuQwc1NAvdqBB9Vt9tSa-k8G2J3IYGU-J5HoJQ"/>
+<div data-target="api-feedback.formfields" style="width: 100%; display: none;">
+<input autocomplete="off" data-target="api-feedback.section" id="section" name="section" type="hidden" value="api-changelog"/>
+<input autocomplete="off" data-target="api-feedback.type" id="type" name="type" type="hidden" value=""/>
+<div class="form-group mt-4">
+<textarea class="w-75 p-2 form-control" data-target="api-feedback.feedback" id="feedback" name="feedback" placeholder="Tell us what we can do better">
+</textarea>
+</div>
+<div class="form-group mb-0">
+<button class="btn btn-sm btn-primary" data-target="api-feedback.submitbtn">
+          Send Feedback
+</button> </div>
+</div>
+</form>
+<div data-target="api-feedback.success" style="display: none;">
+<div class="alert alert-info">
+        Thanks for your feedback.
+      </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="vue-component" data-vue-file="./api_docs_scrollspy.vue" data-vue-on="{}" data-vue-props="{}"></div>
+</main>
+<div class="vue-component" data-vue-file="./desktop_app_overlay.vue" data-vue-on="{}" data-vue-props='{"t":"{\"header\":\"Tired of uploading file by file?\",\"text\":\"Process any number of files with just one click\",\"link\":\"Get remove.bg for \"}","link":"/windows-mac-linux","icon":"/_reference/assets/batch-8c16cc3d37b4fed06625795493206efb180b02dfce3af2ae614d84bf106ccd52.svg"}'></div>
+<div class="prism d-none-mobile-app">
+<footer class="bg-white w-full">
+<div class="product-hunt-wrapper flex flex-row align-items-center justify-around py-16">
+<div class="flex-grow-1 pr-3 pr-lg-4">
+<div class="border"></div>
+</div>
+<div>
+<a aria-label="View reviews on Product Hunt" href="https://www.producthunt.com/products/remove-bg/reviews?utm_source=badge-product_rating&amp;utm_medium=badge&amp;utm_souce=badge-remove-bg" target="_blank">
+<img alt="" aria-hidden="true" height="108" src="https://api.producthunt.com/widgets/embed-image/v1/product_rating.svg?product_id=104427&amp;theme=neutral" style="width: 242px; height: 108px;" width="242"/>
+</a>
+</div>
+<div class="flex-grow-1 pl-3 pl-lg-4">
+<div class="border"></div>
+</div>
+</div>
+<p-container class="py-16" wide="">
+<p-grid :columns="4" two-col-on-mobile="">
+<ul>
+<li class="pt-6 pb-3">
+<h4 class="font-body mb-0 font-bold text-base text-typo-secondary text-sm">
+                Learn more
+              </h4>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/f/overview">
+                  All features
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/g/photographers">
+                  Photographers
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/g/marketing">
+                  Marketing
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/g/developers">
+                  Developers
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/g/ecommerce">
+                  Ecommerce
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/g/media">
+                  Media
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/g/car-dealerships">
+                  Car Dealerships
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/enterprise/solutions">
+                  Enterprise
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/success_stories">
+                  Success stories
+                </p-nav-link>
+</span>
+</li>
+</ul>
+<ul>
+<li class="pt-6 pb-3">
+<h4 class="font-body mb-0 font-bold text-base text-typo-secondary text-sm">
+                Tools &amp; API
+              </h4>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/api">
+                  API Documentation
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/tools-api">
+                  Integrations, tools &amp; apps
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/a/remove-background-from-image-photoshop-plugin">
+                  Photoshop Extension
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/a/background-remover-windows-mac-linux">
+                  Windows / Mac / Linux
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/a/free-background-remover-app-android">
+                  Android App
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/design_templates">
+                  Design Templates
+                </p-nav-link>
+</span>
+</li>
+</ul>
+<ul>
+<li class="pt-6 pb-3">
+<h4 class="font-body mb-0 font-bold text-base text-typo-secondary text-sm">
+                Support
+              </h4>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/help">
+                  Help &amp; FAQs
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/support">
+                  Contact us
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/refunds">
+                  Refunds
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="http://status.kaleido.ai">
+                  Platform Status
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/resources">
+                  Resources
+                </p-nav-link>
+</span>
+</li>
+</ul>
+<ul>
+<li class="pt-6 pb-3">
+<h4 class="font-body mb-0 font-bold text-base text-typo-secondary text-sm">
+                Company
+              </h4>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/blog">
+                  Blog
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/affiliate/info">
+                  Affiliate Program
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="https://www.designify.com?utm_campaign=rbg+referral&amp;utm_medium=referral&amp;utm_source=rbg+footer">
+                  Create automatic designs
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="https://www.unscreen.com">
+                  Video Background Removal
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="https://www.lifeatcanva.com">
+                  Careers
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/about-us">
+                  About us
+                </p-nav-link>
+</span>
+</li>
+<li>
+<span class="inline-block">
+<p-nav-link :draggable="false" class="text-typo-secondary text-sm" height="sm" href="/press">
+                  Press &amp; Partnerships
+                </p-nav-link>
+</span>
+</li>
+</ul>
+</p-grid>
+</p-container>
+<p-wave-section class="bg-typo-secondary" position="start">
+<p-container class="py-16" wide="">
+<div class="flex flex-column lg:flex-row lg:justify-between align-items-center gap-8">
+<div class="flex flex-column flex-lg-row gap-8 justify-between align-items-center w-full">
+<language-picker :current-locale='{"code":"en","name":"English"}' :locales='[{"code":"id","name":"Bahasa Indonesia","url":"/id/api"},{"code":"de","name":"Deutsch","url":"/de/api"},{"code":"en","name":"English","url":"/api"},{"code":"es","name":"Español","url":"/es/api"},{"code":"fr","name":"Français","url":"/fr/api"},{"code":"it","name":"Italiano","url":"/it/api"},{"code":"pt-br","name":"Português","url":"/pt-br/api"},{"code":"ru","name":"Русский","url":"/ru/api"},{"code":"ko","name":"한국어","url":"/ko/api"},{"code":"ja","name":"日本語","url":"/ja/api"},{"code":"zh","name":"简体中文","url":"/zh/api"},{"code":"zh-tw","name":"繁體中文","url":"/zh-tw/api"},{"code":"pl","name":"Polski","url":"/pl/api"},{"code":"hu","name":"Magyar","url":"/hu/api"},{"code":"th","name":"ภาษาไทย","url":"/th/api"},{"code":"da","name":"Dansk","url":"/da/api"},{"code":"el","name":"Ελληνικά","url":"/el/api"},{"code":"uk","name":"Українська","url":"/uk/api"},{"code":"ms","name":"Melayu","url":"/ms/api"},{"code":"vi","name":"Tiếng Việt","url":"/vi/api"},{"code":"sv","name":"Svenska","url":"/sv/api"},{"code":"tr","name":"Türkçe","url":"/tr/api"},{"code":"cs","name":"Čeština","url":"/cs/api"},{"code":"ro","name":"Română","url":"/ro/api"},{"code":"lv","name":"Latviešu","url":"/lv/api"},{"code":"fi","name":"Suomi","url":"/fi/api"},{"code":"bg","name":"Български","url":"/bg/api"},{"code":"sr","name":"Srpski","url":"/sr/api"},{"code":"sl","name":"Slovenščina","url":"/sl/api"},{"code":"lt","name":"Lietuvių","url":"/lt/api"},{"code":"et","name":"Eesti","url":"/et/api"},{"code":"nl","name":"Nederlands","url":"/nl/api"},{"code":"no","name":"Norsk","url":"/no/api"},{"code":"hr","name":"Hrvatski","url":"/hr/api"},{"code":"sk","name":"Slovenčina","url":"/sk/api"}]' style="margin-right: 0 !important;">
+</language-picker>
+<ul class="flex flex-wrap gap-2 sm:gap-x-3 mb-0">
+<li>
+<p-icon-button :draggable="false" aria-label="Facebook" as="link" href="https://www.facebook.com/removebg" target="_blank"><p-facebook-icon></p-facebook-icon></p-icon-button>
+</li>
+<li>
+<p-icon-button :draggable="false" aria-label="Instagram" as="link" href="https://www.instagram.com/removebg.official" target="_blank"><p-instagram-icon></p-instagram-icon></p-icon-button>
+</li>
+<li>
+<p-icon-button :draggable="false" aria-label="Twitter" as="link" href="https://twitter.com/remove_bg" target="_blank"><p-twitter-icon></p-twitter-icon></p-icon-button>
+</li>
+<li>
+<p-icon-button :draggable="false" aria-label="TikTok" as="link" href="https://www.tiktok.com/@remove.bg_official" target="_blank"><p-tiktok-icon></p-tiktok-icon></p-icon-button>
+</li>
+<li>
+<p-icon-button :draggable="false" aria-label="YouTube" as="link" href="https://www.youtube.com/@removebg.official" target="_blank"><p-youtube-icon></p-youtube-icon></p-icon-button>
+</li>
+<li>
+<p-icon-button :draggable="false" aria-label="LinkedIn" as="link" href="https://www.linkedin.com/showcase/remove-bg" target="_blank"><p-linkedin-icon></p-linkedin-icon></p-icon-button>
+</li>
+</ul>
+</div>
+<div class="flex flex-column-reverse flex-lg-row gap-8 justify-between align-items-center w-full">
+<p class="mt-4 text-xs text-white">© remove.bg, a Canva Austria GmbH brand</p>
+<ul class="flex flex-col lg:flex-row lg:!mt-0 lg:space-x-6 mb-0 align-items-center align-items-lg-start text-xs">
+<li class="flex-shrink: 1; flex-grow:1;">
+<p-nav-link :draggable="false" height="sm" href="/tos" light="">
+                    Terms of Service
+                  </p-nav-link>
+</li>
+<li class="flex-shrink: 1; flex-grow:1;">
+<p-nav-link :draggable="false" height="sm" href="/gtc" light="">
+                    General Terms and Conditions
+                  </p-nav-link>
+</li>
+<li class="flex-shrink: 1; flex-grow:1;">
+<p-nav-link :draggable="false" height="sm" href="/privacy" light="">
+                    Privacy Policy
+                  </p-nav-link>
+</li>
+<li class="flex-shrink: 1; flex-grow:1;">
+<p-nav-link :draggable="false" height="sm" href="/cookies" light="">
+                    Cookie Policy
+                  </p-nav-link>
+</li>
+<li class="flex-shrink: 1; flex-grow:1;">
+<p-nav-link :draggable="false" height="sm" href="/imprint" light="">
+                    Imprint
+                  </p-nav-link>
+</li>
+</ul>
+</div>
+</div>
+</p-container>
+</p-wave-section>
+</footer>
+</div>
+<div class="white-popup mfp-hide" data-controller="improvedialog" id="improvedialog-popup" style="max-width: 580px">
+<h3 class="text-center" style="margin: -20px -20px 25px -20px; padding: 20px 20px 15px 20px; background: #ecf1f9;">
+    Thanks for your feedback!
+  </h3>
+<div data-target="improvedialog.initial">
+<p class="lead">
+      Want to help us improve? <span style="opacity: 0.5;">(optional)</span>
+</p>
+<ul style="list-style-type: none; padding-left: 0px;">
+<li>
+<i class="fas fa-arrow-right" style="margin-right: 5px;"></i>
+        Contribute this image &amp; help us make remove.bg better
+      </li>
+<li>
+<i class="fas fa-arrow-right" style="margin-right: 5px;"></i>
+        Teach the Artificial Intelligence
+      </li>
+<li>
+<i class="fas fa-arrow-right" style="margin-right: 5px;"></i>
+        Get better results for similar images in the future
+      </li>
+</ul>
+<div style="font-size: 80%; margin-top: 15px;">
+<label data-target="improvedialog.terms" style="font-weight: 300">
+<input type="checkbox"/>
+        I agree to the <a href="/ipc" style="color: inherit; text-decoration: underline;" target="_blank">Improvement Program Conditions</a>.*
+      </label>
+<label data-target="improvedialog.remember" style="font-weight: 300">
+<input type="checkbox"/>
+        Remember my decision for future images that I rate negatively
+      </label>
+</div>
+<div class="row" style="text-align: center;">
+<div class="col-md-6">
+<button class="btn btn-outline-primary" data-action="click-&gt;improvedialog#accept" style="margin-top: 15px;">
+          Yes, contribute image
+        </button>
+<div style="font-size: 75%; opacity: 0.75;">
+          Choose if you want us to use this image for quality improvements.
+        </div>
+</div>
+<div class="col-md-6">
+<button class="btn btn-outline-primary" data-action="click-&gt;improvedialog#reject" style="margin-top: 15px;">
+          No, don't contribute
+        </button>
+<div style="font-size: 75%; opacity: 0.75;">
+          Choose if you do NOT want us to use this image for quality improvements.
+        </div>
+</div>
+</div>
+</div>
+<div class="col-md-12 text-center">
+<div data-target="improvedialog.accepted">
+<p class="lead">Your image will be used for future improvements of remove.bg.</p>
+<button class="btn btn-primary">Close</button>
+</div>
+<div data-target="improvedialog.rejected">
+<p class="lead">Your image will NOT be used for future improvements of remove.bg.</p>
+<button class="btn btn-primary">Close</button>
+</div>
+</div>
+</div>
+<div class="vue-component" data-vue-file="./cookies.vue" data-vue-on="{}" data-vue-props='{"renderAs":"banner","hotjarEnabled":true,"country":"PK","explicitConsent":false,"showRejectAll":true,"ip":"182.184.225.82","consentShareSites":[],"cookiePolicyVersion":"2025-08-04","t":"{\"consent\":\"By using remove.bg you agree to the use of cookies. You can find details on how we use cookies in our \\u003ca target=\\\"_blank\\\" href=\\\"/cookies\\\"\\u003eCookie Policy\\u003c/a\\u003e.\",\"eu_consent\":\"We use cookies to improve your experience and for analysis. You can deactivate them anytime.\",\"header\":\"Cookies\",\"open_settings\":\"Information \\u0026 Settings\",\"modal_header\":\"Cookie Settings\",\"modal_cookie_info\":\"To provide you a great experience and for certain functions, we use so-called cookies. Cookies are small text files that are stored on your device. For more info and a full list of cookies we use go to our \\u003ca target=\\\"_blank\\\" href=\\\"/cookies\\\"\\u003eCookie Policy\\u003c/a\\u003e.\",\"always_on\":\"Always on\",\"close\":\"Close\",\"essential\":{\"header\":\"Essential Cookies\",\"description\":\"are necessary for features which are essential to use our site, such as signing up, logging in or making purchases.\"},\"functional\":{\"header\":\"Functional Cookies\",\"description\":\"are used to enhance the functionality of this site, e.g. by remembering your settings and preferences to provide you with a better experience.\"},\"performance\":{\"header\":\"Performance Cookies\",\"description\":\"help us to measure traffic and usage data and to analyze how our Services are used in order to provide you with a better user experience and maintain, operate and improve our Services. These cookies may be set by us or third-party providers whose services we have added to our websites and apps.\"},\"targeting\":{\"header\":\"Targeting cookies\",\"description\":\"help us show you ads that are useful to you on our websites or on third-party websites, and measure the effectiveness of the relevant ad campaigns.\"},\"accept_selected\":\"Accept selected\",\"accept_all\":\"Accept all\",\"reject_all\":\"Reject all\",\"manage_cookies\":\"Manage Cookies\"}"}'></div>
+</div>
+<div id="replica-notice">Independent replica · Free browser AI · <a href="/replica-coverage">Coverage &amp; limitations</a><button aria-label="Dismiss replica notice" onclick="this.parentElement.remove()">×</button></div></body>
+
+<noscript>
+<img alt="" height="1" src="https://px.ads.linkedin.com/collect/?pid=6421385&amp;fmt=gif" style="display: none" width="1"/>
+</noscript>
+
+<noscript>
+<img alt="" height="1" src="https://www.facebook.com/tr?id=676359984043591&amp;ev=PageView&amp;noscript=1" style="display:none" width="1"/>
+</noscript>
+<style>
+  [v-cloak] {
+    display: none;
+  }
+
+  /* Skip to main content link styles */
+  .skip-to-main {
+    position: absolute;
+    top: -40px;
+    left: 6px;
+    background: #000;
+    color: #fff;
+    padding: 8px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+    z-index: 9999;
+    transition: top 0.3s;
+  }
+
+  .skip-to-main:focus {
+    top: 6px;
+  }
+</style>
+</html>

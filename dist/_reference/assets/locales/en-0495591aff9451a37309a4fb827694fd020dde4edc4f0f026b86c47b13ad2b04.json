@@ -1,0 +1,1150 @@
+{
+  "en": {
+    "a11y": {
+      "skip_to_main_link": "Skip to main content"
+    },
+    "about": {
+      "about_us_body": "Founded in 2018, remove.bg has quickly distinguished itself as the leading solution for background removal. As a part of <a href=\"%{link}\" target=\"_blank\">Canva</a>, we strive to make <strong>high-quality background removal accessible to everyone,</strong> from corporates and app developers to small business owners, professional photographers, and individuals.",
+      "about_us_heading": "About Us",
+      "content_title": "About remove.bg: our story, vision & mission | remove.bg",
+      "join_our_team": "Join our team",
+      "meta_description": "Discover more about remove.bg's story, learn about our company's mission and gain insight into our vision for the future of AI-powered background removal.",
+      "mission_body": "Our mission is to make complex image editing processes simple and fast while maintaining an exceptional output. remove.bg processes more than <strong>150 million images</strong> every month and serves over <strong>32 million monthly active users</strong> worldwide - among which are more than <strong>240 enterprise clients</strong>, who are making use of our high-volume & bulk processing capabilities.",
+      "mission_cta_link": "remove.bg for enterprise",
+      "mission_heading": "Our Mission",
+      "our_promise_body": "<strong>We are constantly</strong> improving the quality of our services by <strong>training our AI</strong> to refine the images down to every minute detail and complexity. Looking towards the future, we remain committed to pushing the boundaries in the AI space while <strong>providing our users with unparalleled service quality. Sounds interesting? Why not join our journey:</strong>",
+      "our_promise_heading": "Our Promise",
+      "trusted_by_enterprise": "Trusted by 240+ enterprise clients worldwide"
+    },
+    "accessibility": {
+      "not_selected": "(not selected)",
+      "selected": "(selected)"
+    },
+    "activerecord": {
+      "attributes": {
+        "api_key": {
+          "ip_passlist": "IP passlist"
+        }
+      }
+    },
+    "ai_brush": {
+      "error": {
+        "insufficient_credits": "You don't have enough credits to download high resolution images.",
+        "internal_response_processing_failed": "Sorry, something went wrong while processing this image. Please try again later.",
+        "invalid_file_type": "Sorry, something went wrong while processing this image. Please try again later.",
+        "iterations_exceeded": "Sorry, we allow max. 10 iterations per image.",
+        "no_foreground_detected_erase": "Try brushing over the whole object you want to erase.",
+        "no_foreground_detected_restore": "Try brushing over the whole object you want to keep.",
+        "no_foreground_updates": "Sorry, we couldn't detect this object. Please brush over a bigger part of the image.",
+        "no_foreground_updates_erase": "Area already erased. Switch to restore to keep as foreground.",
+        "no_foreground_updates_restore": "Area already restored. Switch to erase to remove.",
+        "sorry_something_went_wrong_please_try_again_later": "Sorry, something went wrong while processing this image. Please try again later.",
+        "unknown_error": "Sorry, something went wrong while processing this image. Please try again later."
+      }
+    },
+    "blog": {
+      "all_posts": "All blog posts",
+      "toc": "Table of contents"
+    },
+    "cancel_subscription": {
+      "reason": {
+        "bad_results": "Results do not look good",
+        "missing_feature": "Missing feature",
+        "no_need": "I don't need it anymore",
+        "other_provider": "I switched to a different solution",
+        "other_reason": "Other reason",
+        "technical_issue": "It doesn't work / technical issue",
+        "too_many_credits": "I have more credits than I need"
+      }
+    },
+    "canva": {
+      "coupon_button_keep_me_updated": "Keep me updated",
+      "coupon_button_text": "Redeem Coupon",
+      "coupon_heading": "Get 50% off Canva Pro for the first 3 months.",
+      "coupon_not_available_text": "Aw, sorry but we’ve run out of coupons for now. Don’t worry though, there will be more coming soon.",
+      "coupon_text": "Be quick, this coupon will expire on December 25th."
+    },
+    "canva_cta": {
+      "common": {
+        "create": "Create your free design",
+        "design_anything": "Design anything with your image",
+        "design_anything_description": "Quickly turn your image into a beautiful design with Canva (it's free!)",
+        "open": "Open",
+        "tos_link_html": "By sending your image to Canva you agree to <a href=\"%{link}\" target=\"_blank\" class=\"underline\">Canva's Terms of Service</link>."
+      },
+      "documents": {
+        "facebook_cover": "Facebook Cover",
+        "flyer": "Flyer A4",
+        "image": "Image",
+        "instagram_post": "Instagram Post 4:5",
+        "instagram_story": "Instagram Story",
+        "presentation": "Presentation (16:9)",
+        "social_media_post": "Social Media Post 1:1",
+        "t_shirt": "T-shirt",
+        "youtube_thumbnail": "Youtube Thumbnail"
+      },
+      "flows": {
+        "add_elements": "Add elements",
+        "add_filters": "Add filters",
+        "add_text_to_image": "Add text",
+        "color_and_light": "Color & light",
+        "crop_and_place": "Crop & place",
+        "erase_distractions": "Erase distractions",
+        "expand_image": "Expand image",
+        "use_template": "Use a template"
+      }
+    },
+    "canva_value_props": {
+      "ai_powered_social_posts": "Make AI-powered social posts, videos, presentations, and more with Canva",
+      "bg_generation": "Generate backgrounds",
+      "bulk_bg_removal": "Remove backgrounds in bulk",
+      "distraction_removal": "Remove distractions",
+      "image_upscaler": "Upscale images",
+      "leonardo_api": "Go to <a href=%{link} class=\"underline\">Leonardo.ai for API Pricing</a>",
+      "same_bg_remover": "The same one-click background remover you know and love. Free to try in HD and part of Canva's Visual Suite.",
+      "templates": "Access 3.6M+ templates",
+      "try_canva": "Try Canva for Free"
+    },
+    "checkout": {
+      "change": "Change",
+      "complete_your_purchase": "Complete your purchase",
+      "continue": "Continue",
+      "country": "Country",
+      "credit_package": "Credit package",
+      "enter_country_below": "Please enter your country below. We collect this information to help combat fraud, and to keep your payment secure.",
+      "good_company": "You are in good company",
+      "if_you_pay_via": "If you pay via",
+      "never_cut_manually": "Never cut out images manually again",
+      "new_subscribed_plan_html": "You are now subscribed to the <strong>%{plan}</strong> plan",
+      "remove_backgrounds": "Remove Backgrounds",
+      "roll_over": "Unused credits roll over",
+      "sales_tax": "Sales tax",
+      "survey": {
+        "foot_note": "Getting to know our users better helps us improve what we offer — including personalizing updates just for you. For more see %{privacy_policy}",
+        "post_submit_subheader": "Your insights will help us enhance your experience with remove.bg.",
+        "submit": "Submit",
+        "thank_you": "Thank you!",
+        "use_case": {
+          "options": {
+            "marketing": {
+              "description": "Ads, campaigns, corporate branding, etc.",
+              "title": "Marketing"
+            },
+            "online_selling": {
+              "description": "Products, vehicles, real estate, etc.",
+              "title": "Online Selling"
+            },
+            "other": {
+              "description": "Please specify",
+              "title": "Other"
+            },
+            "personal_hobby": {
+              "description": "IDs, family photos, fun edits, etc.",
+              "title": "Personal & hobby"
+            },
+            "printing": {
+              "description": "Merch, packaging, posters, etc.",
+              "title": "Printing"
+            },
+            "professional_design": {
+              "description": "Graphic design, digital art, etc.",
+              "title": "Professional Design"
+            },
+            "professional_photography": {
+              "description": "Commercial shoots, portraits, etc.",
+              "title": "Professional Photography"
+            },
+            "software_development": {
+              "description": "Custom tools or apps using our API",
+              "title": "Software Development"
+            }
+          },
+          "sub_heading": "What will you mainly use remove.bg for?"
+        }
+      },
+      "thank_you": "Thank you for your purchase!",
+      "total": "Total",
+      "was_added_to_your_account": "Was added to your account",
+      "were_added_to_your_account": "were added to your account",
+      "where_located": "Where are you located?",
+      "you_will_be_charged": "you will be charged",
+      "your_subscription": "Your subscription"
+    },
+    "comments": {
+      "answer": "Answer",
+      "char_counter": "of %{max_length} characters",
+      "display_name_placeholder": "Your Name (Publicly visible)",
+      "heading": "Comments",
+      "no_comments": "No comments so far.",
+      "official_badge_text": "Official",
+      "placeholder": "Start writing your comment here",
+      "submit": "Submit Comment"
+    },
+    "cookies": {
+      "accept_all": "Accept all",
+      "accept_selected": "Accept selected",
+      "always_on": "Always on",
+      "consent_html": "By using %{service_name} you agree to the use of cookies. You can find details on how we use cookies in our %{privacy_policy}.",
+      "cookie_policy": "Cookie Policy",
+      "essential": {
+        "description": "are necessary for features which are essential to use our site, such as signing up, logging in or making purchases.",
+        "header": "Essential Cookies"
+      },
+      "eu_consent": "We use cookies to improve your experience and for analysis. You can deactivate them anytime.",
+      "functional": {
+        "description": "are used to enhance the functionality of this site, e.g. by remembering your settings and preferences to provide you with a better experience.",
+        "header": "Functional Cookies"
+      },
+      "header": "Cookies",
+      "manage_cookies": "Manage Cookies",
+      "modal_cookie_info_html": "To provide you a great experience and for certain functions, we use so-called cookies. Cookies are small text files that are stored on your device. For more info and a full list of cookies we use go to our %{cookie_policy}.",
+      "modal_header": "Cookie Settings",
+      "open_settings": "Information & Settings",
+      "performance": {
+        "description": "help us to measure traffic and usage data and to analyze how our Services are used in order to provide you with a better user experience and maintain, operate and improve our Services. These cookies may be set by us or third-party providers whose services we have added to our websites and apps.",
+        "header": "Performance Cookies"
+      },
+      "reject_all": "Reject all",
+      "targeting": {
+        "description": "help us show you ads that are useful to you on our websites or on third-party websites, and measure the effectiveness of the relevant ad campaigns.",
+        "header": "Targeting cookies"
+      }
+    },
+    "dashboard": {
+      "account_log": "Account Log",
+      "account_settings": "Account Settings",
+      "all_usage": "All usage",
+      "amount": "Amount",
+      "api_html": "API",
+      "api_key": "API Key",
+      "api_key_widget": {
+        "advanced_options": "Advanced options",
+        "cancel": "Cancel",
+        "copy": "Copy",
+        "create": "Create API Key",
+        "delete_confirm": "I understand, delete this key",
+        "delete_explainer_0": "Any software using this key will immediately lose access to the remove.bg API. You cannot undo this action.",
+        "delete_explainer_1": "The credit usage history of this key will still be visible in the usage charts and CSV exports.",
+        "delete_key": "Delete Key",
+        "delete_title": "Delete API Key?",
+        "error_contact": "Please try again or contact team@remove.bg if the problem persists.",
+        "ip_passlist_label": "Allowed IPs",
+        "ip_passlist_restrict_label": "Restrict API access to specific IP addresses / ranges",
+        "key_label": "Key label",
+        "label_help": "What is this key for?",
+        "last_used": "Last used",
+        "never_used": "Never used",
+        "new_api_key": "New API Key",
+        "reissue_deactivate_10_minutes": "in 10 minutes",
+        "reissue_deactivate_12_hours": "in 12 hours",
+        "reissue_deactivate_1_hour": "in 1 hour",
+        "reissue_deactivate_24_hours": "in 24 hours",
+        "reissue_deactivate_immediately": "Immediately",
+        "reissue_deactivate_label": "Deactivate the old key",
+        "reissue_explainer_0": "This will generate a new key. Be aware that any scripts or applications using this key will need to be updated.",
+        "reissue_explainer_1": "The key label and any other configuration will stay the same. The reporting of the credit history is not affected.",
+        "reissue_key": "Re-issue key",
+        "reissue_popup": "<p>This will generate a new key. The key label and configuration will stay the same. The reporting of the credit history is not affected. You can decide if the old key stops working immediately, or after a grace period.</p>",
+        "reissue_title": "Re-issue API key: Are you sure?",
+        "rotate_at_message": "This API Key was re-issued. The old key will stop working at",
+        "save_changes": "Save changes",
+        "too_many_api_keys_contact_us": "Contact us",
+        "too_many_api_keys_explainer_0": "Your plan includes a maximum of",
+        "too_many_api_keys_explainer_enterprise": "If you need more, please contact our Customer Success Team.",
+        "too_many_api_keys_explainer_non_enterprise": "If you need more, please consider upgrading. Contact us to learn more about the options and pricing!",
+        "too_many_api_keys_title": "You've reached your API Key limit",
+        "untitled": "Untitled API Key"
+      },
+      "api_keys": "API Keys",
+      "api_keys_controller": {
+        "api_key_added": "API key has been added.",
+        "api_key_deleted": "API key has been deleted.",
+        "api_key_reissue_successful": "Re-issue successful.",
+        "api_key_reissued_immediately": "This API Key was re-issued. The old key will stop working immediately.",
+        "api_key_updated": "API key updated.",
+        "max_api_key_limit": "Max API key limit reached."
+      },
+      "billing_history": "Billing History",
+      "buy_credits": "Buy Credits",
+      "buy_credits_or_subscribe": "Buy Credits or Subscribe",
+      "cancel_subscription": "Cancel subscription",
+      "change_payment_method": "Change payment method",
+      "change_subscription": "Change Subscription",
+      "copied": "Copied",
+      "copy_to_clipboard": "Copy to clipboard",
+      "credit_balance": "Credit Balance",
+      "credits": {
+        "one": "%{count} Credit",
+        "other": "%{count} Credits"
+      },
+      "credits_per_month": "%{credits_monthly} credits per month",
+      "credits_plan": "Credits & Plan",
+      "daily": "Daily",
+      "date": "Date",
+      "description": "Description",
+      "download_as_csv": "Download as CSV",
+      "earn_credits": "Earn credits",
+      "earn_description": "You'll receive %{reward} when the person you invite signs up\nfor a remove.bg account, and they'll also get 1 extra credit to get started\n(on top of the 1 credit for signing up). Win-Win!\n",
+      "earn_reward": "1 credit",
+      "enter_email": "Enter email address",
+      "enterprise_credits": "Enterprise Credits",
+      "enterprise_credits_expire": "Your enterprise credits expire on %{date}",
+      "enterprise_credits_expired": "Your enterprise credits expired on %{date}",
+      "filter_by_usage": "Filter by usage",
+      "free_api_calls_of_total": "of",
+      "free_plan": "Free Plan",
+      "free_previews_description": "The first %{total} preview images per month via the API or apps are free.\n\nAfter that, additional preview images are ¼ (= 0.25) credit per image.\n",
+      "free_previews_via_api": "Free Previews via API",
+      "get_in_touch": "Get in touch with your Customer Success Manager for more information",
+      "go_back": "Go back",
+      "granularity": "Granularity",
+      "heading": "My Dashboard",
+      "hourly": "Hourly",
+      "info": "API Keys let you use remove.bg from within other tools or your own software.<br/>Check out our %{list_of_tools_html} and %{api_html} to see what you can do!",
+      "invite_a_friend": "Invite a friend",
+      "invite_friends": "Invite Friends and Earn Credits",
+      "invoice": "Invoice",
+      "ip_passlist_hint": "Please specify one value per line. You can provide multiple IPv4/IPv6 addresses and CIDR ranges e.g.",
+      "list_of_tools_html": "list of tools",
+      "manage_kaleido_account": "Manage Kaleido Account",
+      "monthly": "Monthly",
+      "next_balance_refill": "Your balance will refill on %{refill_date}.",
+      "next_receive_credits": "You get %{credits_monthly} new credits\non %{date}\n",
+      "no_payment_methods": "You have no payment methods configured.",
+      "no_payments": "Your payment history is empty.",
+      "noncommercial_use_only": "Non-commercial use only",
+      "not_renewed_after": "Your subscription will not be renewed after %{date}.",
+      "overdraft_active_tooltip": "Don’t worry, you and your users won't experience any disruption of service. If you have any questions, reach out to your Customer Success Manager.",
+      "overdraft_available": "Overdraft available",
+      "overdraft_available_tooltip": "When you run out of credits, your account switches to overdraft. Switching to overdraft happens automatically. Don’t worry, you and your users won't experience any disruption of service.",
+      "overdraft_is_active": "Overdraft is active",
+      "payg_credits": "Pay as you go Credits",
+      "payg_description": "Your Pay as you go credits are valid for 2 years after the purchase.\n\nRegular size image = 1 credit,\nPreview size image = ¼ (0.25) credit\n",
+      "payment_billing": "Payment & Billing",
+      "payment_method": "Payment Method",
+      "random_tip": "Random tip: %{link_html}",
+      "renews_on": "Renews on %{date}",
+      "send_invite": "Send invite",
+      "share": "Share",
+      "share_on_social_media": "Share on Social Media",
+      "share_this_link": "Share this link",
+      "special_offer_expires_on": "Special offer expires on %{date}",
+      "subscription": "Subscription",
+      "subscription_credits": "Subscription Credits",
+      "subscription_description": "With your subscription you get %{credits_monthly} credits every month.\n\nYou can roll over up to 5 × your monthly credit budget (= %{rollover_credits} credits) and keep them as long as your subscription is active.\n\nMaximum subscription credits:\n%{max_rollover} (= %{credits_monthly} current month + %{rollover_credits} roll over credits)\n",
+      "subscription_description_default": "With a subscription you get a certain amount of credits every month.\n\nYou can roll over up to 5 × your monthly credit budget and keep them as long as your subscription is active.\n",
+      "subscription_description_no_rollover": "Use/spend up to %{credits_monthly} credits every month.",
+      "time_frame": "Time frame",
+      "time_zone": "Time zone",
+      "title": "My Dashboard",
+      "total_credits": "Total Credits",
+      "transaction_history": "Transaction History",
+      "transaction_history_empty": "The history is empty.",
+      "transaction_history_note": "Note: It may take a few minutes for recent actions to show up in your history.",
+      "tweet": "Tweet",
+      "twitter_message": "Remove Image Backgrounds 100% automatically",
+      "upgrade_plan": "Upgrade Plan",
+      "usage_chart": "Usage Chart",
+      "want_to_manage_account": "Want to change your account email or password, or delete your account?",
+      "weekly": "Weekly",
+      "your_payg_credits": "Your Pay as you go credits",
+      "your_plan_and_credits": "Your plan and credits",
+      "your_plans_and_credits": "Your plans and credits"
+    },
+    "designify": {
+      "cta_variant_a": {
+        "bold_text": "NEW:",
+        "text": "Automatically turn this image into a design -"
+      },
+      "cta_variant_d": {
+        "bold_text": "Like the result?",
+        "text": "Have a look at what else our AI can do -"
+      },
+      "cta_variant_e": {
+        "bold_text": "Like the result?",
+        "text": "Have a look at what else our AI can do -"
+      },
+      "free": "100% free",
+      "try_now": "Try now"
+    },
+    "desktop_app_overlay": {
+      "header": "Tired of uploading file by file?",
+      "link": "Get remove.bg for %{os}",
+      "text": "Process any number of files with just one click"
+    },
+    "editor": {
+      "adjust": "Adjust",
+      "ai_generate": "AI Scene",
+      "apply": "Apply",
+      "apply_effects": "Effects",
+      "apply_shadow": "Add Shadow",
+      "are_you_sure": "Are you sure you want to delete this image?",
+      "background": "Background",
+      "background_image_search": {
+        "browse_collections": "Handpicked backgrounds",
+        "collections": {
+          "city": "City",
+          "farm": "Farm",
+          "fun": "Fun",
+          "gradient": "Gradient",
+          "home": "Home",
+          "lifestyle": "Lifestyle",
+          "minimalist": "Minimalist",
+          "nature": "Nature",
+          "night": "Night",
+          "notes": "Notes",
+          "office": "Office",
+          "pattern": "Pattern",
+          "pedestal": "Pedestal",
+          "road": "Road",
+          "screen": "Screen",
+          "showroom": "Showroom",
+          "studio": "Studio",
+          "table": "Table",
+          "urban": "Urban"
+        },
+        "error": {
+          "close": "Go back",
+          "feature_unavailable": "This feature is currently not available. We're sorry for the inconvenience.",
+          "no_results": "Sorry, we couldn't find any results.",
+          "something_went_wrong": "Something went wrong. Try searching again or reloading.",
+          "try_again": "Try searching for something else, or browse our collections."
+        },
+        "search_backgrounds": "Search %{x}+ million backgrounds powered by Pexels"
+      },
+      "beta": "Beta",
+      "blur": "Blur",
+      "blur_amount": "Blur amount",
+      "blur_background": "Blur background",
+      "brush_size": "Brush Size",
+      "cancel": "Cancel",
+      "color": "Color",
+      "contribute": {
+        "cta": "Contribute this image"
+      },
+      "create_design": "Create design",
+      "cutout": "Cutout",
+      "delete": "Delete",
+      "delete_image_dialog": {
+        "body": "This can't be undone.",
+        "header": "Delete purchased content?"
+      },
+      "delete_selected": "Delete selected",
+      "design": "Design",
+      "dismiss": "Dismiss",
+      "done": "Done",
+      "download": "Download",
+      "download_menu": {
+        "free": "Free",
+        "max_quality": "Max",
+        "unlock": "Unlock",
+        "unlocked": "Unlocked"
+      },
+      "easily_erase_or_restore_anything": "Easily Erase or Restore Anything",
+      "edit_cutout": "Edit cutout",
+      "edit_in_canva": "Edit in Canva",
+      "erase": "Erase",
+      "erase_restore": "Erase/Restore",
+      "error": {
+        "failed_to_download_image_from_url": {
+          "details": "Please make sure the image is publicly accessible or try another image.",
+          "message": "Failed to download image."
+        },
+        "image_resolution_too_high": {
+          "details": "The maximum image resolution is 25 megapixels.",
+          "message": "Image resolution too high."
+        },
+        "invalid_file_type": {
+          "details": "Please try another image.",
+          "message": "Unsupported file type."
+        },
+        "no_foreground_found": {
+          "details": "Want to help us improve by contributing this image?",
+          "message": "Bummer, we couldn't identify the foreground of this image."
+        },
+        "original_is_too_large": {
+          "details": "The maximum file size is %{max_file_size_limit_mb} MB.",
+          "message": "Image too large."
+        }
+      },
+      "hold_to_compare": "Hold to compare",
+      "image_too_small": "Image too small",
+      "magic": "Magic",
+      "magic_background": {
+        "create_ai_scene": "Create AI Scene",
+        "creating_ai_scene": "Creating AI Scene",
+        "generate": "Match to subject",
+        "generate_again": "Match again",
+        "generate_generic_error": "Something went wrong",
+        "guide_video_copy": "Select an inspiration and create a matching scene with AI.",
+        "navigation": {
+          "back": "Back",
+          "forward": "Forward"
+        },
+        "report_result": "Report result",
+        "select_template": "Select an inspiration",
+        "variants": {
+          "variant_a": {
+            "create_ai_scene": "Magic background",
+            "creating_ai_scene": "Generating background",
+            "generate": "Generate Background",
+            "generate_again": "Generate again",
+            "guide_video_copy": "<strong>Select an image</strong>, then <strong>press %{cta_label}</strong> to magically match your subject using AI.",
+            "select_template": "Select an image",
+            "signup_to_try": "Sign up to try"
+          }
+        }
+      },
+      "magic_brush": "Magic Brush",
+      "manually_erase_or_restore": "Manually Erase or Restore",
+      "modal_close": "Close",
+      "no_shadow_tooltip": "This image does not support shadows",
+      "opacity": "Opacity",
+      "photo": "Photo",
+      "redo": "Redo",
+      "refunded": "Refunded",
+      "reset": "Reset",
+      "restore": "Restore",
+      "search": "Search",
+      "shadow": "Shadow",
+      "try_another_image": "Try another image",
+      "undo": "Undo",
+      "window_tint": "Window Tint",
+      "you_purchased": "You purchased the HD version of this image, if you delete it you will not be able to download it again.",
+      "zoom_in": "Zoom in",
+      "zoom_out": "Zoom out"
+    },
+    "enterprise": {
+      "leads": {
+        "address_your_questions_html": "We are here to address all your questions and help you integrate remove.bg into your organization and workflow. For any questions around smaller plans, support, or how to use remove.bg, please get in touch <a href=\"%{link}\">here</a>.",
+        "captcha_failed": "No-bot verification failed.",
+        "company": "Company",
+        "contact_heading_html": "Got questions? <br> We'll answer.",
+        "country": "Country",
+        "email": "Email",
+        "enterprise_account_executive": "Enterprise Account Executive",
+        "enterprise_submission_form": "Enterprise submission form",
+        "fields_missing": "Please fill out the Company, Last Name, Email, Images per Year and Message fields to submit your request.",
+        "fill_out_this_form": "Our sales team is here to address all your questions and help you better understand how you can integrate remove.bg into your organization. We cover everything from implementation to benefits and more.",
+        "first_name": "First Name",
+        "get_back_shortly": "We will get back to you shortly.",
+        "go_to_start": "Go to start page",
+        "how_did_you_hear_about_us": "How did you hear about us",
+        "images_per_year": "Images per Year",
+        "industries": {
+          "automotive": "Automotive",
+          "ecommerce": "E-Commerce",
+          "media": "Media",
+          "photography": "Photography",
+          "z_other": "Other"
+        },
+        "industry": "Industry",
+        "job_position": "Job position",
+        "last_name": "Last Name",
+        "message": "Message",
+        "need_more_than_100k_images_html": "Need more<br>than 100,000 images?",
+        "phone": "Telephone",
+        "phone_number": "Phone number",
+        "region": "Region",
+        "regions": {
+          "apac": "APAC",
+          "benelux": "BENELUX",
+          "dach": "DACH",
+          "latam": "LATAM",
+          "middle_east": "Middle East",
+          "nordics": "Nordics",
+          "north_america": "North America",
+          "other": "Other",
+          "rest_of_europe": "Rest of Europe",
+          "uki": "UKI"
+        },
+        "sales_development_representative": "Sales Development Representative",
+        "select_images_per_year": {
+          "100k_300k": "100K - 300K images",
+          "300k_500k": "300K - 500K images",
+          "500k_800k": "500K - 800K images",
+          "over_800k": "over 800K images"
+        },
+        "sources": {
+          "01_search_engine": "Search Engine (Google, Bing, etc.)",
+          "02_linkedin": "LinkedIn",
+          "03_social": "Social (FB, IG, Twitter, TikTok, etc.)",
+          "04_email": "E-mail",
+          "05_review_website": "Review Website",
+          "06_third_party_website": "Third-Party Website/Newsletter",
+          "07_youtube": "YouTube",
+          "08_webinar": "Webinar",
+          "09_event": "Event/Trade Show",
+          "10_recommended": "Recommended by friend/company",
+          "11_other": "Other (please specify in ‘Message’)"
+        },
+        "submit_button": "Send message",
+        "title": "Title"
+      },
+      "read_success_stories": "Read Success Stories"
+    },
+    "footer": {
+      "headings": {
+        "company": "Company",
+        "learn_more": "Learn more",
+        "support": "Support",
+        "tools_api": "Tools & API"
+      },
+      "links": {
+        "about": "About us",
+        "affiliate_program": "Affiliate Program",
+        "all_features": "All features",
+        "android_app": "Android App",
+        "api_documentation": "API Documentation",
+        "blog": "Blog",
+        "careers": "Careers",
+        "contact_us": "Contact us",
+        "create_automatic_designs": "Create automatic designs",
+        "design_templates": "Design Templates",
+        "general_terms_and_conditions": "General Terms and Conditions",
+        "help_faq": "Help & FAQs",
+        "imprint": "Imprint",
+        "integration_tools_apps": "Integrations, tools & apps",
+        "photoshop_extension": "Photoshop Extension",
+        "platform_status": "Platform Status",
+        "press": "Press & Partnerships",
+        "privacy_policy": "Privacy Policy",
+        "refunds": "Refunds",
+        "resources": "Resources",
+        "see_more_articles": "See more articles",
+        "success_stories": "Success stories",
+        "terms_of_service": "Terms of Service",
+        "video_background_removal": "Video Background Removal",
+        "windows_mac_linux": "Windows / Mac / Linux"
+      }
+    },
+    "full_image": {
+      "already_have_account": "Already have an account?",
+      "browser_hint_recommended": "Please use a %{recommended_browser} or proceed at your own risk.",
+      "description_credit": "Higher resolution downloads up to 25 megapixels (e.g. 6250x4000) are available for 1 credit per image.",
+      "description_free": "Images with up to 0.25 megapixels (e.g. 625x400) are always free on remove.bg.",
+      "description_learn_more": "Learn more",
+      "download": "Download",
+      "download_full_image": "Download Full Image",
+      "edit_full_image": "Edit Full Image",
+      "get_credits": "Get Credits",
+      "get_this_free": "Get this image for free",
+      "login": "Login",
+      "not_available": "This image is not available in high resolution.",
+      "recommended_browser": "recommended browser",
+      "sign_up_free": "Sign up free",
+      "upgrade_plan": "Upgrade Plan",
+      "what_are_credits": "What are credits?",
+      "you_have_credits": "You have %{credits} credits",
+      "your_credit_balance": "Your credit balance"
+    },
+    "hcaptcha": {
+      "form_protected_html": "This form is protected by hCaptcha and its %{privacy_policy_html} and %{terms_of_service_html} apply.",
+      "privacy_policy_html": "Privacy Policy",
+      "terms_of_service_html": "Terms of Service"
+    },
+    "image": {
+      "background_attribution": "%{author} on Pexels",
+      "best_quality": "Best Quality",
+      "constantly_improving": "We are constantly working on supporting more images.",
+      "contribute_image": "Contribute image",
+      "could_not_identify_foreground": "Could not identify foreground",
+      "download": "Download",
+      "download_high_res": "Download HD",
+      "download_high_res_for_1_credit": "Download HD for 1 credit",
+      "download_high_res_image": "Download HD Image",
+      "edit": "Edit",
+      "example_gallery": "Example Gallery",
+      "full_image": "Full Image",
+      "good_quality": "Good Quality",
+      "help_us_improve": "Help us improve",
+      "high_res": "High-Res",
+      "ios_restricted_download_message": "<span class='text-xl'>Oh no!</span> Your image is too large. iOS browsers currently only support images up to 16 megapixels in size. You can still log in on another device to get the full resolution.",
+      "not_available": "not available",
+      "original": "Original",
+      "photo_recommendations": "Photo Recommendations",
+      "please_select_supported_foreground": "Please select an image with a clear distinction between foreground and background. For instance, try a photo of a person, product, animal, car or another object.",
+      "please_upload_higher_resolution": "Please upload a higher resolution image or download the preview image.",
+      "preview": "Preview",
+      "preview_image": "Preview Image",
+      "rate_bad": "Rate bad",
+      "rate_good": "Rate good",
+      "rate_this_result": "Rate this result",
+      "removed_background": "Removed Background",
+      "scaled_preview": "Scaled Preview",
+      "scaled_preview_hd": "Scaled Preview. Download HD for best quality.",
+      "share": "Share",
+      "share_the_love": "Share the %{love_icon_html}",
+      "sorry": "Sorry...",
+      "spread_the_word": "Spread the word",
+      "thank_you_for_rating": "Thank you for rating!",
+      "thanks_for_feedback": "Thanks for your feedback!",
+      "toggle_dropdown": "Toggle dropdown",
+      "tweet": "Tweet",
+      "tweet_message": "I just removed a photo background in 5 seconds with %{link}",
+      "up_to_025_megapixels": "up to 0.25 megapixels",
+      "up_to_x_megapixels": "up to %{x} megapixels",
+      "want_to_help": "Want to help us improve by contributing this image to teach the Artificial Intelligence?"
+    },
+    "improve": {
+      "agree_to_x": "I agree to the %{x}.",
+      "close": "Close",
+      "contribute_and_improve": "Contribute this image & help us make remove.bg better",
+      "get_better": "Get better results for similar images in the future",
+      "heading": "Thanks for your feedback!",
+      "help_further_improve_ai": "Submitting your image to us will help us further improve remove.bg's AI.",
+      "ipc": "Improvement Program Conditions",
+      "no_confirmation": "Your image will NOT be used for future improvements of remove.bg.",
+      "no_contribute": "No, don't contribute",
+      "no_hint": "Choose if you do NOT want us to use this image for quality improvements.",
+      "optional": "optional",
+      "qip_agree_to_x": "<strong class='font-body text-xl font-weight-500 text-typo'>Almost there! </strong><span class='font-body text-base text-typo'>Please agree to the conditions to help us further improve remove.bg's AI.</span>",
+      "remember": "Remember my decision for future images that I rate negatively",
+      "remember_choice": "Remember my choice for future images that I report",
+      "report_result": "Report result",
+      "submit_image": "Submit Image",
+      "submit_to_improve": "Submit your image to help us further improve remove.bg's quality.",
+      "teach_ai": "Teach the Artificial Intelligence",
+      "thank_you_for_image_submit": "Thank you for submitting your image!",
+      "thanks_for_being_honest": "Thanks for being honest!",
+      "try_magic_brush_or_submit_image": "<span class=\"text-xl\">We’re sorry</span>, we couldn’t remove the background. Try brushing over it with Magic Brush, or <a id=\"no-fg-qip\" href=\"#\">submit this image</a> so we can improve.",
+      "want_to_help": "Want to help us improve?",
+      "yes_confirmation": "Your image will be used for future improvements of remove.bg.",
+      "yes_contribute": "Yes, contribute image",
+      "yes_hint": "Choose if you want us to use this image for quality improvements."
+    },
+    "inline_editor": {
+      "try_magic_brush": "Try magic brush"
+    },
+    "lec_html": "Hiya! We've changed our company name to Canva Austria GmbH and updated our <a href=\"%{link}\" target=\"_blank\" class=\"underline\">terms</link>.",
+    "locales": {
+      "choose_your_language": "Choose Your Language"
+    },
+    "maintenance_announcement": "Scheduled maintenance on %{start_date} between %{maintenance_start_time} and %{maintenance_end_time} (in %{in_x_time}) for %{for_x_time}. Please download your images before then. Thank you for your understanding.",
+    "misc": {
+      "new_badge": "NEW"
+    },
+    "navigation": {
+      "api": "API",
+      "api_integrations": "API & Integrations",
+      "apps_api": "Apps & API",
+      "bulk_editing": "Bulk Editing",
+      "explore_features": "Explore all features",
+      "features": "Features",
+      "for_business": "For business",
+      "get_started": "Get started",
+      "how_to_use": "How to use",
+      "integrations": "Integrations",
+      "login": "Log in",
+      "login_signup": "Login / Sign up",
+      "logout": "Logout",
+      "my_account": "My Account",
+      "my_dashboard": "My Dashboard",
+      "plugins": "Plugins",
+      "pricing": "Pricing",
+      "remove_background": "Remove Background",
+      "resources": "Resources",
+      "signup": "Sign up",
+      "tools_api": "Tools & API",
+      "uploads": "Uploads"
+    },
+    "newsletter": {
+      "enter_your_email": "Enter your email",
+      "get_updates": "Get Updates",
+      "newsletter_intro": "Sign up for our mailing list to receive news and updates about remove.bg products and services. You can unsubscribe at any time.",
+      "subscribe": "Subscribe"
+    },
+    "press": {
+      "for_partnerships": "For partnerships",
+      "press_contact": "Press contact",
+      "seo_description": "Visit our press page and contact our PR team for any press inquiries. We will reply to you as soon as possible!",
+      "title": "Press Page"
+    },
+    "pricing": {
+      "all_cancelled_anytime": "All plans can be cancelled or upgraded/downgraded any time.",
+      "all_packages_include": "All packages include",
+      "all_plans_include": "All plans include",
+      "balance_after_renewal": "Balance after renewal",
+      "best_value": "Best value",
+      "billed_annually": "billed annually",
+      "billed_yearly": "%{x} billed yearly",
+      "billing": "billing",
+      "billing_interval": {
+        "monthly": "monthly",
+        "yearly": "yearly"
+      },
+      "black_friday": "Black Friday",
+      "black_friday_banner": {
+        "cta": "Get it now",
+        "heading": "Black Friday exclusive",
+        "text": "%{x}% off – biggest discount of the year."
+      },
+      "black_friday_conditions_header": "Black Friday Sale Conditions",
+      "black_friday_limited_time_offer": "Limited time offer.",
+      "black_friday_price_reduced_x_percent": "The price is %{x}% reduced from the monthly base price (instead of the regular 10% discount for annual payment).",
+      "black_friday_reduction_40_200_500": "Price reduction applies to plans \"40 credits / month\", \"200 credits / month\" and \"500 credits / month\" when paid yearly.",
+      "black_friday_reduction_applies": "Price reduction applies to plans \"40 credits / month\" and \"200 credits / month\" when paid yearly.",
+      "black_friday_subscription_discounted": "The subscription is discounted for one year and renews at the regular price.",
+      "buy_now": "Buy now",
+      "cancel_anytime": "Downgrade, upgrade or cancel any time",
+      "contact_us": "Contact us",
+      "credit": "credit",
+      "credits": "credits",
+      "credits_mo": "credits / mo",
+      "current_balance": "Current balance",
+      "current_plan": "Current plan",
+      "custom_plan": "Custom plan",
+      "custom_price": "Custom",
+      "dedicated_customer": "Dedicated customer success manager",
+      "downgrade": "Downgrade",
+      "downgrade_btn": "Downgrade",
+      "downgrade_now": "Downgrade now",
+      "enterprise": "Custom",
+      "enterprise_solutions": {
+        "description_part_four": "Contact us to learn more about automating background removal with our flexible solutions.",
+        "description_part_one": "Starts at 100,000 images per year",
+        "description_part_three": "Best price, premium support",
+        "description_part_two": "Flexible API, credits, rate limit",
+        "lets_talk": "Let's talk!",
+        "title": "Enterprise Solutions"
+      },
+      "everything_in_pro": "Everything in Pro, plus",
+      "fair": "Fair",
+      "fifty_free_previews": "50 free previews",
+      "fifty_free_previews_via_api_and_apps_per_month": "50 free previews\nvia API and apps per month\n",
+      "flexible": "Flexible",
+      "flexible_api": "Flexible API, credit, and rate limits",
+      "for": "for",
+      "for_noncommercial_use_only": "For non-commercial use only",
+      "for_one_month_then_x_per_month": "%{discounted} for one month, then %{x} per month",
+      "free": {
+        "action": "Create account",
+        "plan_feature_description": "Experiment first, upgrade when needed. API and integrations included.",
+        "plan_feature_title": "Basics, at no cost",
+        "price": "Free",
+        "signed_in_action": "Signed in",
+        "subtitle_html": "1 trial <strong>credit</strong> to spend on AI edits",
+        "title": "Free"
+      },
+      "full_refund_within_14_days": "Full refund within 14 days",
+      "get_credits_unlock_features": "Get credits, unlock features",
+      "get_quote": "Get Quote",
+      "guaranteed_price": "Guaranteed best price on remove.bg",
+      "high_volume_solutions": "High-Volume Solutions",
+      "high_volume_solutions_amount": "100,000+<br>Images",
+      "image": "image",
+      "keep_this_plan": "Keep this plan",
+      "learn_more": "Learn more",
+      "learn_more_high_volume": "Learn More about High-Volume Solutions",
+      "lite": {
+        "title": "Lite"
+      },
+      "money_back": "14 Days Money Back Guarantee",
+      "month": "month",
+      "most_popular": "Most Popular",
+      "need_more_than_100_000_images_per_year": "Need more than 100,000 images/year? <a href=\"%{link}\" class=\"underline\">Let's talk!</a>",
+      "new_plan": "New plan",
+      "next_renewal": "Next renewal",
+      "no_longterm_obligation": "No long-term obligation",
+      "noncommercial": "Non-commercial",
+      "onetime_payment": "one-time payment",
+      "or": "or",
+      "pay_as_you_go": "Pay as you go",
+      "pay_monthly": "Pay Monthly",
+      "pay_once": "Pay Once",
+      "pay_yearly": "Pay Yearly",
+      "payg": {
+        "description_html": "Start small with a one-off purchase—upgrade and scale when needed.<br />\nNeed more? Top up your credits anytime, on top of your current plan.\n",
+        "section_heading": "Looking for more flexibility? We’ve got you covered!",
+        "select_package": "Select a package",
+        "sunset_description_html": "Start small with a one-off purchase—upgrade and scale when needed.<br />\n<b>Please note:</b> Credits expire %{sunset_date}. <a href=\"%{sunset_faq_link}\" target=\"_blank\" class=\"underline\">Learn more</a>.\n",
+        "title": "Pay-as-you-go"
+      },
+      "payg_any_time": "Credits available for use anytime\nwithin two years of purchase.\n",
+      "per_month": "per month",
+      "per_month_for_a_year_then_x_per_month": "%{new_price} per month for the first year, then %{regular_price} per month",
+      "per_month_for_one_year_then_x_per_month": "%{discounted} per month for the first year, then %{x} per month",
+      "plan": "Plan",
+      "plan_change_downgrade": "You currently have %{current_credits} credits, but the plan you selected can only roll over up to %{rollover_credits} credits.",
+      "plan_change_downgrade_monthly": "By downgrading you will therefore lose %{credits_lost} credits at the end of the current\nsubscription period (%{current_period_end}), if you don't use them by then.\n",
+      "plan_change_downgrade_yearly": "By downgrading you will therefore lose %{credits_lost} credits today.",
+      "plan_change_rollover_disclaimer_downgrade": "Remove.bg no longer supports rolling over credits for new plans. By switching plans, your accumulated/rollover balance of %{total_balance} credits will be lost at the end of the current subscription period (%{current_period_end}).",
+      "plan_change_rollover_disclaimer_upgrade": "Remove.bg no longer supports rolling over credits for new plans. By switching plans, your accumulated/rollover balance of %{total_balance} credits will be lost.",
+      "plan_change_upgrade": "You will get %{new_credits} new credits directly after upgrading. Your new billing period will start today.",
+      "plans_features": {
+        "add_shadows": "Add shadows",
+        "ai_background": "AI background",
+        "ai_photo_editor": "AI Photo editor",
+        "all_plugins": "All plugins",
+        "api_and_integrations": "API and integrations",
+        "api_custom_controls": "API Custom controls",
+        "automation": "Automation",
+        "bulk_editing": "Bulk editing",
+        "crop_scale_and_position": "Crop, scale, and position",
+        "custom_volume": "Custom volume",
+        "erase_and_restore": "Erase & restore",
+        "high_volume": "For scale, speed and flexibility. Need more than 100,000 images/year? <a href=\"%{link}\" class=\"underline\">Let's talk!</a>",
+        "magic_backgrounds": "Magic backgrounds",
+        "max_quality_exports": "Max quality exports",
+        "max_quality_removals": "Max quality removals",
+        "remove_background": "Remove background"
+      },
+      "price_incl_vat_if_applicable": "price incl. VAT, if applicable",
+      "price_suffix": "month",
+      "pricing_page_free_account": {
+        "apps": "Apps for Windows / Mac / Linux\nand Adobe Photoshop\n",
+        "fifty_free_previews": "50 free previews",
+        "free_account": "Free Account",
+        "free_forever": "Free Forever",
+        "free_recommended": "Recommended for personal use and evaluation",
+        "one_free_credit": "1 free credit",
+        "refer_friends": "Refer friends and earn credits",
+        "sign_up_free": "Sign up free",
+        "via_api_and_apps_per_month": "via API and apps per month"
+      },
+      "pricing_page_heading": "Unlock max quality, automation & scale",
+      "pricing_page_subheading": "Plans for every workflow. Upgrade and scale at your pace.",
+      "pro": {
+        "title": "Pro"
+      },
+      "refund_terms": "if you are unsatisfied with the results. Restricted to 50 downloads.",
+      "removebg_for_adobe_photoshop": "remove.bg for\nAdobe Photoshop\n",
+      "removebg_for_windows_mac_linux": "remove.bg for\nWindows / Mac / Linux\n",
+      "risk_free": "Risk free",
+      "roll_over": "Unused credits roll over as long as you're subscribed",
+      "roll_over_terms": "Credits are valid as long as you're subscribed.",
+      "roll_over_text": "Roll over up to 5x your monthly credit budget month to month.",
+      "save_up_to_x_percent": "Save up to %{x}%",
+      "save_x_percent": "Save %{x}%",
+      "save_x_percent_on_select_plans": "Save %{x}% for one year on select plans",
+      "select_label": "Amount",
+      "show_more": "Show more",
+      "special_offer": "SPECIAL OFFER",
+      "subscribe_now": "Subscribe now",
+      "subscription_plan": "Subscription Plan",
+      "switch_plan": "Switch plan",
+      "to_change_annual_contact_support": "To change your subscription, please get in touch with our support.",
+      "today": "Today",
+      "unlimited_free_previews": "Unlimited free previews\non remove.bg\n",
+      "upgrade": "Upgrade",
+      "upgrade_btn": "Upgrade now",
+      "upgrade_now": "Upgrade now",
+      "use_up_to_x_credits_html": "Use up to <strong>%{x} credits</strong> per month",
+      "visit_faq": "Visit FAQ",
+      "visit_help_center": "Visit Help Center",
+      "volume_plus": {
+        "title": "Volume+"
+      },
+      "x_credits": "%{x} credits",
+      "year": "year",
+      "you_are_currently_subscribed_to_an_annual_plan": "You are currently subscribed to an annual plan.",
+      "you_are_currently_subscribed_to_this_plan": "You are currently subscribed to this plan"
+    },
+    "privacy_policy": {
+      "learn_more": "To learn more about how remove.bg handles your personal data, check our %{privacy_policy_html}."
+    },
+    "ps_auth": {
+      "heading": "remove.bg for Photoshop",
+      "help": "Problems? Close Photoshop and try again.",
+      "return_to_ps": "Please return to Photoshop. You can close this window.",
+      "signed_in": "You are now signed in"
+    },
+    "sample_images": {
+      "authentic_results_claim": "The following images are 100% authentic results straight from remove.bg.",
+      "category_all": "All",
+      "category_animals": "Animals",
+      "category_cars": "Cars",
+      "category_graphics": "Graphics",
+      "category_people": "People",
+      "category_products": "Products",
+      "dont_take_our_word": "Psst – You don't have to take our word for it",
+      "sample_results": "Sample Image Results",
+      "see_how_it_performs": "See how remove.bg performs on a variety of images",
+      "seo_description": "See how remove.bg's automated background removal performs on a variety of images",
+      "try_it_yourself": "Try it yourself"
+    },
+    "sessions": {
+      "signed_in": "Signed in successfully.",
+      "signed_out": "Signed out successfully."
+    },
+    "sofia": {
+      "refunded_coupon_text": "Hi there,\n\nThanks for reaching out!\n\nWe have just cancelled your yearly subscription. Here's the coupon code with the rest worth of your yearly plan: %{coupon_code}.\n\nYou can use it at the checkout and select another plan. If you have any more questions, just let me know!\n",
+      "refunded_text": "Hi there,\n\nThanks for reaching out!\n\nWe have just refunded %{count} months of your last payment and cancelled the subscription. Please note that it may take up to 5 days to receive the refund. Now you can re-subscribe to a higher plan.\n\nHope that helps. If you have any more questions, just let me know.\n"
+    },
+    "sunset_announcement_banner": {
+      "text_html": "remove.bg is shutting down on %{sunset_date} - <a href=\"%{sunset_faq_link}\" target=\"_blank\" class=\"underline\">learn more</a>. We've also made some updates to our <a href=\"%{gtc_link}\" target=\"_blank\" class=\"underline\">General Terms and Conditions</a>.",
+      "v2_text_html": "remove.bg's background removal is moving to <a href=\"%{canva_link}\" target=\"_blank\" class=\"underline\">Canva</a>. The standalone website will no longer be available from 1 December 2026 at 9:00am CET. You can <a href=\"%{learn_more_link}\" target=\"_blank\" class=\"underline\">learn more here</a>, and visit our updated <a href=\"%{gtc_link}\" target=\"_blank\" class=\"underline\">General Terms and Conditions</a>."
+    },
+    "support": {
+      "captcha_failed": "No-bot verification failed.",
+      "contact_heading": "Contact us",
+      "contact_heading_html": "Got questions? <br> We'll answer.",
+      "contact_sales": "Contact Sales",
+      "contact_sales_intro_html": "High-volume inquiries for<br><strong>100,000+ credits/year</strong>",
+      "contact_us": "Contact us",
+      "email": "Email",
+      "english_only": "English only",
+      "estimated_response_time_html": "Estimated response time<br><strong>currently 1 - 3 days</strong>",
+      "fields_missing": "Please fill out the email, subject and message fields to submit your request.",
+      "fill_out_this_form": "Fill out this form and we will get back to you shortly.",
+      "get_back_shortly": "We will get back to you shortly.",
+      "go_to_start": "Go to start page",
+      "got_questions": "Got questions?",
+      "invalid_email": "Invalid email address",
+      "message": "Message",
+      "solves_most_problems_html": "Solves most problems in<br><strong>under 3 minutes</strong></p>",
+      "subject": "Subject",
+      "submit_button": "Send message",
+      "support_available_in_english_only": "Note: Our support is currently available in %{english_only}.",
+      "thanks": "Thank you for getting in touch.",
+      "we_will_help": "We'll help"
+    },
+    "target_groups": {
+      "for_x": "for %{x}",
+      "names": {
+        "car_dealerships": "Car Dealerships",
+        "developers": "Developers",
+        "ecommerce": "Ecommerce",
+        "enterprise": "Enterprise",
+        "individuals": "Individuals",
+        "magic_brush": "Magic Brush",
+        "marketing": "Marketing",
+        "media": "Media",
+        "photographers": "Photographers"
+      }
+    },
+    "templates": {
+      "all_templates": "All design templates",
+      "already_have_an_account": "Already have an account?",
+      "category_all": "All",
+      "category_creative": "Creative",
+      "category_fun": "Fun",
+      "category_productivity": "Productivity",
+      "change_image": "Change Image",
+      "change_logo": "Change Logo",
+      "created_by": "Created by",
+      "default": "Default",
+      "delete_template_config_confirmation": "Are you sure you want to delete this design preset?",
+      "design_preset": "Design Preset",
+      "drop_paste_text_end": " ​",
+      "drop_paste_text_start": "or drop a file, paste an image or",
+      "drop_paste_text_url": "URL",
+      "error_template_name_empty": "Name must not be empty",
+      "font": "Font",
+      "for_free": "For Free",
+      "for_free_details": {
+        "always_free": "always FREE",
+        "download_of_preview_always_free": "Downloading %{preview_images} up to 0.25 megapixels is %{always_free} on remove.bg.",
+        "full_image_charged": "%{full_images} up to %{x} megapixels will be charged 1 credit.",
+        "full_images": "Full Images",
+        "preview_images": "Preview Images"
+      },
+      "image_resized": "Note: Image resized due to file size > %{max_file_size_limit_mb} MB",
+      "image_url": "Image URL",
+      "invalid_image_url": "Invalid image URL",
+      "last_updated": "Last Updated",
+      "log_in": "Log In",
+      "max_file_size_exceeded": "The maximum file size is %{max_file_size_limit_mb} MB. Please select a file that is smaller than %{max_file_size_limit_mb} MB.",
+      "more_info": "More Info",
+      "my_settings": "My settings",
+      "need_more_designs_html": "Need more designs and features? <a href=\"%{link}\" target=\"_blank\">Try Designify</a>",
+      "only_jpg_png_supported": "Only JPG and PNG images are supported.",
+      "optional": "optional",
+      "position": "Position",
+      "preparing_image_for_download": "Preparing image for download",
+      "problem_with_template": "Problem with template \"%{name}\"",
+      "problems": "Problems?",
+      "report_a_problem": "Report a problem",
+      "save": "Save",
+      "save_as_design_preset": "Save as design preset",
+      "save_to_my_templates": "Once saved, you can use your design preset to batch process images with remove.bg for Windows / Mac / Linux with a single click.",
+      "saved": "Saved",
+      "saving": "Saving...",
+      "seo_description": "Create amazing designs with just a few clicks. Get inspired, save time and create something beautiful!",
+      "share": "Share",
+      "share_idea_content_html": "Check out <a href=\"%{link}\" target=\"_blank\">Designify</a> for even more templates and designs.",
+      "share_idea_heading": "Looking for more designs?",
+      "share_image": "Share image",
+      "share_this": "Share this",
+      "share_this_design_template": "Share this design template",
+      "share_your_image": "Share your image",
+      "sign_up": "Sign Up",
+      "sign_up_for_free": "Sign up for free to use this feature",
+      "spread_the_word": "Spread the word",
+      "template_config_deleted": "Your design preset was deleted.",
+      "too_much_text": "There may be too much text to fit.",
+      "tweet": "Tweet",
+      "upload_image": "Upload Image",
+      "upload_logo": "Upload Logo",
+      "uploading": "Uploading...",
+      "used_count": "Used",
+      "used_count_times": "%{n} times"
+    },
+    "updated_tos_banner": {
+      "text_html": "We've updated our <a href=\"%{tos_link}\" target=\"_blank\" class=\"underline\">Terms</a>."
+    },
+    "upload_page": {
+      "download_failed": "Download failed. If you are using Safari please try to download this image with Google Chrome or Firefox.",
+      "download_request_failed": "Download request failed - please try again.",
+      "downloading": "Downloading...",
+      "failed_to_fech_download_url": "Failed to fetch download url - please try again.",
+      "meta_description": "Select an image & remove the background – 100% automatically – in 5 seconds – without a single click – for free.",
+      "processing": "Processing...",
+      "processing_failed": "Processing failed - please try again.",
+      "purchased_ago": "Purchased %{distance} ago. Subsequent downloads are free.",
+      "saving": "Saving...",
+      "title": "Upload Image"
+    },
+    "upload_terms": {
+      "terms_of_service_html": "Terms of Service",
+      "tos_text": "By uploading an image or URL you agree to our %{terms_of_service_html}."
+    },
+    "upload_widget": {
+      "browser_warning": "You are using a web browser that may not support image downloads.",
+      "current_balance": "Current balance",
+      "dont_forget_to_download": "Don't forget to download your files. They will be discarded automatically after 60 minutes.",
+      "drop_image_anywhere": "Drop image anywhere",
+      "drop_paste_text_end": "​ ",
+      "drop_paste_text_start": "or drop a file, paste an image or",
+      "drop_paste_text_url": "URL",
+      "failed_to_delete_image": "Failed to delete image.",
+      "for_025_credits": "for 0.25 credits",
+      "heading": "Remove Image Background",
+      "image_corrupted": "Some of the files you are trying to upload are not compatible with remove.bg, or they have been corrupted. Please make sure all files you upload have the correct file extension and are not broken.",
+      "image_resized": "Note: Image resized due to file size > %{max_file_size_limit_mb} MB",
+      "image_url": "Image URL",
+      "invalid_image_url": "Invalid image URL",
+      "max_file_size_exceeded": "The maximum file size is %{max_file_size_limit_mb} MB.",
+      "no_image": "No image?",
+      "one_at_a_time": "1 file at a time",
+      "only_image_formats_supported": "Only JPG, PNG and WebP images are supported.",
+      "only_jpg_png_supported": "Only JPG and PNG images are supported.",
+      "or_drop_a_file": "or drop a file",
+      "or_try_one_of_these": "or try one of these",
+      "paste_text_end": "​ ",
+      "paste_text_start": "Paste image or",
+      "paste_text_url": "URL",
+      "preparing_upload": "Preparing upload...",
+      "samples_text_mobile": "or try one of these",
+      "skip": "Skip",
+      "text_desktop": "Get a transparent background for any image. Upload a file or try one of these:",
+      "text_mobile": "Get a transparent background for any image.",
+      "try_one_of_these": "Try one of these:",
+      "upload_image": "Upload Image",
+      "upload_page_heading_first_signin_html": "You got 1 free credit.<br/>Let's start.",
+      "upload_page_heading_html": "Upload an image to remove the background",
+      "uploading": "Uploading...",
+      "waiting_for_previous_images": "Waiting for previous image(s)..."
+    },
+    "views": {
+      "pagination": {
+        "first": "First",
+        "last": "Last",
+        "next": "Next",
+        "page_x": "Page %{number}",
+        "previous": "Previous",
+        "truncate": "..."
+      }
+    }
+  }
+}

@@ -1,0 +1,2 @@
+# Preserve captured payload bytes and make the SHA-256 register reproducible.
+* -text

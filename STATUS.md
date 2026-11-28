@@ -1,0 +1,98 @@
+# PluckBG — Status
+
+Updated: 2026-11-27, America/Los_Angeles.
+
+## Current result
+
+- Public site: https://background-studio-jv.mah-malik-0485.chatgpt.site/
+- GitHub destination: https://github.com/rankint360/PluckBG
+- Captured page routes reported by `dist/coverage.json`: **1,869 English routes**.
+- Public access was verified with cookie-free HTTP requests; no ChatGPT sign-in gate was returned.
+- Latest published application source: `d863e1e47e36f0ac0ea94eea14ac1c0ba579b0c8`.
+- Latest successful Sites version: **3**, `appgprj_6b09957ba8c881918c5c20317d10c0b7~appgver_cb9ae96f33a88191817aa4eac4bf3390`.
+- Latest successful deployment: `appgdep_6b09bda365e88191bdd1b5bb39521266`, confirmed 2026-11-27 at 09:28 PST.
+- This is an independent replica, **not a verified 100% clone** of remove.bg.
+
+The 1,869 figure is a route-capture count, not a count of individually tested pages or functioning backend tools. The capture pass attempted 1,873 target URLs, retrieved 1,865, and subsequently added four blog pagination routes. The legacy `english_sitemap_pages` field also includes supplemental linked targets; it is not just the original sitemap count.
+
+## Current documentation and repository task
+
+| Item | State |
+| --- | --- |
+| Inspect existing local application and deployment history | Complete |
+| Inspect GitHub destination | Complete: empty public repository; connected account reports push permission |
+| Create this status snapshot | Complete |
+| Create append-only Record Register | Complete; see `RECORD_REGISTER.md` |
+| Add operating instructions and future recordkeeping rules | Complete; see `README.md` and `AGENTS.md` |
+| Generate SHA-256 file inventory | Generator added; first inventory pending |
+| Check project files before upload | Credential-pattern scan passed within its documented scope; byte/hash checks pending |
+| Push all project files | In progress using the authenticated GitHub connector; local Git credential manager could not authenticate |
+| Verify GitHub branch, file set, and documentation | Pending |
+
+## Implementation
+
+- `dist/` is the deployable static website, including captured pages and presentation assets.
+- The original public client interface is retained where captured. Reference authentication, tracking, and private-service submissions were removed or guarded.
+- `dist/replica.js` adapts upload, account, form, search, navigation, and reference-media behavior.
+- `dist/engine.js` supplies an independent browser-side editor adapter and editable layers.
+- `dist/ai-worker.js` runs the pinned IMG.LY background-removal library in a dedicated worker, using the smaller CPU model.
+- `dist/studio/` contains the earlier independent editor, retained as a fallback.
+- `dist/background-catalog.json` contains the captured 80 photo-background collections; `dist/magic-templates.json` retains reference template metadata, not an operational scene-generation service.
+- `dist/replica-coverage/` and `dist/coverage.json` disclose implementation and verification gaps.
+- `.openai/hosting.json` retains the existing Sites project identity and static-directory configuration. Its project ID is a deployment identifier, not a credential.
+
+## Verification recorded during implementation
+
+| Check | Result and scope |
+| --- | --- |
+| Initial independent background removal | One sample completed in the earlier standalone editor |
+| Captured homepage layout and navigation | Inspected locally in the browser |
+| Category tabs and comparison widget | Exercised locally; not every combination audited |
+| Revised original-editor rendering | Verified using an already-transparent image, which does not exercise AI segmentation |
+| Background color panel | Exercised locally |
+| Effects panel | Inspected locally; not every effect combination audited |
+| Full-resolution PNG export | Download completed from the original editor interface |
+| Revised worker AI inference | **Not fully verified**; in-app browser tests timed out or encountered memory limits |
+| Every widget on every captured route | **Not verified** |
+| JavaScript syntax | Checks passed for the application adapters, worker, fallback editor, and patched reference bundle during development |
+| Anonymous public access | HTTP 200, no sign-in gate, verified after public deployment |
+| Published capture count and pagination | `coverage.json` reported 1,869; `/blog/page/2/` returned HTTP 200 anonymously |
+| Final media fallback | Published `replica.js` contained the expected repair code; the referenced erase-guidance video returned HTTP 200 at its source CDN |
+
+No browser-wide or full-site test suite was run. Syntax checks are not evidence that every feature works.
+
+## Known gaps
+
+1. Translated page variants were not mirrored.
+2. Remove.bg accounts, credits, payments, hosted API, AI scene generation, email/support delivery, and external native apps/integrations are not connected to equivalent hosted services here.
+3. The final worker-based AI pipeline still needs end-to-end validation in supported browsers and representative images.
+4. Some media and model assets continue to depend on external providers. The media fallback is not proof that every asset was audited.
+5. The capture report contains 12 failed asset candidates. Several are strings extracted from JavaScript templates rather than real asset URLs; the whole list has not been individually resolved.
+6. Eight source target URLs failed during capture. They are represented by explicit unavailable-page notices, not reconstructed source content.
+
+| Source target | Recorded failure |
+| --- | --- |
+| `/a/workflow-rapiwha` | DNS resolution failure |
+| `/g/smart-brush` | HTTP 500 |
+| `/help/a/help%2Fa` | HTTP 500 |
+| `/help/a/what-images-are-supported` | HTTP 500 |
+| `/help/help%2Fc` | HTTP 500 |
+| `/languages` | HTTP 404 |
+| `/t/change-background%20-%20general%20template` | HTTP 404 |
+| `/supported-images` | HTTP 500 |
+
+## Next work
+
+- Finish and verify the GitHub upload requested in this task.
+- Validate a complete upload → worker inference → edit → download flow without taking the transparent-image shortcut.
+- Audit actual widgets and media, especially template actions, brushes, photo backgrounds, effects, and navigation across page families.
+- Revisit failed source URLs and translated variants if they remain in scope.
+- Add independent backend services only when their hosting and integration requirements are explicitly chosen; do not present guarded reference widgets as connected services.
+
+## Recording rule
+
+Append meaningful changes, failures, checks, and publication receipts to `RECORD_REGISTER.md`; update this file to reflect the latest state. Use verified outcomes, label retrospective history, and never include credentials. `FILE_REGISTER.json` inventories the repository payload and excludes itself to avoid a self-referential hash.
+
+## Repository history handling
+
+The four original Sites source commits are retained locally and recorded in the Record Register. Because the local Git credential manager cannot authenticate, the empty GitHub repository is being initialized through the connected GitHub API. That creates a separate GitHub import history rather than reproducing the original commit objects. Preserve the original local history when aligning the checkout with GitHub; do not use a force-push to replace it.

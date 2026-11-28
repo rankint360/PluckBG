@@ -1,0 +1,20 @@
+# Local credentials and development environments
+.env
+.env.*
+!.env.example
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Scratch/download/preview data; dist is intentionally checked in.
+work/
+.cache/
+*.log
+.DS_Store
+Thumbs.db
+
+# Regenerable deployment archives outside the static payload.
+/outputs/
+/background-studio*.tar.gz
