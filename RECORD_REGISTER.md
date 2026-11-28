@@ -124,3 +124,19 @@ For each new meaningful step, append an ID, date/time when known, action, result
 All files in the application checkout are included, together with the new records and instructions. Existing Git application history is preserved locally and its original SHAs are documented; the connector-based GitHub import creates its own commit history. Deployment archives and temporary capture/download environments stored outside this checkout are generated/scratch material, not omitted application payload; the checked-in `dist/` contains the website files. No `.git` internals, credential stores, raw tool transcripts, browser caches, or unrelated workspace directories are part of the upload.
 
 Future updates must append their actual result here and refresh `STATUS.md` and the file inventory when files change.
+
+## GitHub upload completion — 2026-11-27
+
+| ID | Time (PST) | Step / update | Recorded outcome / evidence |
+| --- | --- | --- | --- |
+| RR-083 | 21:05 | Initialized GitHub through authenticated connector | Seed commit `c39de61f9072dd49e39383a59ec8fa1f28d26398` |
+| RR-084 | Not retained | Committed initial documentation locally | Commit `ab5339d`; original Sites history preserved |
+| RR-085 | Not retained | Generated and verified inventory | Initial 1,991 files including inventory; no missing, extra, or SHA-256 mismatches |
+| RR-086 | Not retained | Recovered upload transport failures | Large Node output closed transport; bounded shell chunks used. Windows command-line checkpoint limit replaced with file checkpoints. Harmless shell separator error corrected |
+| RR-087 | Not retained | Uploaded content objects | 57 binary/large blobs and 116 text batches acknowledged; byte hashes recorded in receipt |
+| RR-088 | Not retained | Recovered tree assembly timeouts | Composed directory trees separately; largest directory assembled incrementally |
+| RR-089 | Not retained | Corrected old index line-ending conversion | Renormalized index under byte-preserving attributes; obsolete index tree `4f3fc8b492bcc35e3c202125d90619b265e1e1ba` replaced by actual-byte tree `b8daa227daccfafee760e71a6a7056b2332c777c`. Temporary index lock occurred while add was still running; waited for completion |
+| RR-090 | Not retained | Published complete initial import | Commit `c43175199c600f8a75703e440ab0e22a6a03f8fd`; main updated without force, expected seed lease matched; ref verified |
+| RR-091 | Not retained | Added upload receipt and finalized records | Receipt records initial payload commit/tree and acknowledgements; regenerated inventory includes final records, excluding itself |
+| RR-092 | Not retained | Retained source history and configured GitHub checkout | Local `sites-history` retains original application/documentation ancestry; GitHub `main` is the separate import history |
+| RR-093 | Not retained | Final verification policy | Final commit is accepted only when its GitHub tree matches the local byte-preserving staged tree; no new website functionality or deployment claimed |

@@ -24,10 +24,10 @@ The 1,869 figure is a route-capture count, not a count of individually tested pa
 | Create this status snapshot | Complete |
 | Create append-only Record Register | Complete; see `RECORD_REGISTER.md` |
 | Add operating instructions and future recordkeeping rules | Complete; see `README.md` and `AGENTS.md` |
-| Generate SHA-256 file inventory | Generator added; first inventory pending |
-| Check project files before upload | Credential-pattern scan passed within its documented scope; byte/hash checks pending |
-| Push all project files | In progress using the authenticated GitHub connector; local Git credential manager could not authenticate |
-| Verify GitHub branch, file set, and documentation | Pending |
+| Generate SHA-256 file inventory | Complete; 1,991 entries plus the inventory itself (1,992 project files) |
+| Check project files before upload | Limited credential-pattern scan passed; all initial 1,991 files passed byte/hash and file-set checks |
+| Push all project files | Complete through authenticated GitHub connector; initial import `c43175199c600f8a75703e440ab0e22a6a03f8fd` |
+| Verify GitHub branch, file set, and documentation | Initial full import verified; receipt and final records included in follow-up commit |
 
 ## Implementation
 
@@ -96,3 +96,7 @@ Append meaningful changes, failures, checks, and publication receipts to `RECORD
 ## Repository history handling
 
 The four original Sites source commits are retained locally and recorded in the Record Register. Because the local Git credential manager cannot authenticate, the empty GitHub repository is being initialized through the connected GitHub API. That creates a separate GitHub import history rather than reproducing the original commit objects. Preserve the original local history when aligning the checkout with GitHub; do not use a force-push to replace it.
+
+## GitHub synchronization receipt
+
+The initial complete payload is commit `c43175199c600f8a75703e440ab0e22a6a03f8fd` with byte-preserving tree `b8daa227daccfafee760e71a6a7056b2332c777c`. See `GITHUB_SYNC_RECEIPT.json` for object acknowledgements. Original Sites history remains on the local `sites-history` branch; GitHub uses its own import history. No website redeployment was performed for this documentation task.

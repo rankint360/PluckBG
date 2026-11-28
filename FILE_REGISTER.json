@@ -4,8 +4,8 @@
   "scope": "All tracked and non-ignored new project files, excluding FILE_REGISTER.json itself",
   "self_exclusion_reason": "Avoid a self-referential content hash",
   "byte_preservation": ".gitattributes disables line-ending conversion",
-  "file_count": 1990,
-  "total_bytes": 191991647,
+  "file_count": 1991,
+  "total_bytes": 192011559,
   "files": [
     {
       "path": ".gitattributes",
@@ -40,6 +40,14 @@
       "category": "project-support"
     },
     {
+      "path": "GITHUB_SYNC_RECEIPT.json",
+      "size_bytes": 17169,
+      "sha256": "d136d38cfa5082de952b84f2d014c7ec08c7784f9116c4cf94f3de35556ad944",
+      "git_blob_sha1": "ccc0ef6e7a26f902070b6a753b63e201bc00b983",
+      "encoding": "utf-8",
+      "category": "project-support"
+    },
+    {
       "path": "README.md",
       "size_bytes": 4093,
       "sha256": "5b57a46670855d8ab63c939831547c04bf7583bd300f6ad14b638b7463dc0464",
@@ -49,17 +57,17 @@
     },
     {
       "path": "RECORD_REGISTER.md",
-      "size_bytes": 17583,
-      "sha256": "687361a0e46841469ab9dc2beaaefcdeb44016b00f4b6d20b1bc93a56f095738",
-      "git_blob_sha1": "ff8f5ef60e2adbcda3f9f2cefbc4eb5a9e3b9243",
+      "size_bytes": 19782,
+      "sha256": "d39f187b6cc5e739dfeb9720ec821178088456c6d62498285bd911a74eb48fcf",
+      "git_blob_sha1": "89abc4effd51cfaf6257275b88d9f5c1a46a86a4",
       "encoding": "utf-8",
       "category": "project-support"
     },
     {
       "path": "STATUS.md",
-      "size_bytes": 7333,
-      "sha256": "03109237cee0ecf79d8cad6c87b4027e24947fd201a1e4ebfa2a9015a302fc60",
-      "git_blob_sha1": "bd80cd83fa3490e6dbbc813f023fa1094b960e19",
+      "size_bytes": 7877,
+      "sha256": "d093981c1a658bbb28b6b5d979b92c2a5deb7cc0df7ef2cb14ba12666d5507eb",
+      "git_blob_sha1": "64850dd19d0f571ddde222fa2eae1e035de4b79b",
       "encoding": "utf-8",
       "category": "project-support"
     },
