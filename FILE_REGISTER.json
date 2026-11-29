@@ -4,8 +4,8 @@
   "scope": "All tracked and non-ignored new project files, excluding FILE_REGISTER.json itself",
   "self_exclusion_reason": "Avoid a self-referential content hash",
   "byte_preservation": ".gitattributes disables line-ending conversion",
-  "file_count": 2078,
-  "total_bytes": 198556736,
+  "file_count": 2079,
+  "total_bytes": 198560846,
   "files": [
     {
       "path": ".gitattributes",
@@ -57,9 +57,9 @@
     },
     {
       "path": "RECORD_REGISTER.md",
-      "size_bytes": 30088,
-      "sha256": "b4f5f42f956420a741e49223bfb840032cf08370651672acae2874f41791535a",
-      "git_blob_sha1": "93e058a4d8c193fd91dc8bd21a4ef42c36dfbf40",
+      "size_bytes": 31553,
+      "sha256": "9b7cfc6128e98938bebd1b9573e8cb63b624e8bf954aea81e620b3ad0fb6f64c",
+      "git_blob_sha1": "4abdaa189111543cd084b36a89ed0302c7cd8e25",
       "encoding": "utf-8",
       "category": "project-support"
     },
@@ -72,10 +72,18 @@
       "category": "project-support"
     },
     {
+      "path": "RELEASE_RECEIPT_V5_2026-11-28.json",
+      "size_bytes": 1862,
+      "sha256": "220d76011256248f70dbe4d4cbb21a8b14fdb4b67b4170f6d57bce5221928cd7",
+      "git_blob_sha1": "fba89cc3bc38395bb1fe25c58932709e53b3b0fe",
+      "encoding": "utf-8",
+      "category": "project-support"
+    },
+    {
       "path": "STATUS.md",
-      "size_bytes": 12583,
-      "sha256": "71fc3521d825320ed1d03e4ad7a4ee0ccb2c7aaa7b5788985298cd4ca2babb55",
-      "git_blob_sha1": "d83fc0034584c1ebb29692fd647f68ce8bd6cdd9",
+      "size_bytes": 13048,
+      "sha256": "ac2e2e51f845498d4c8d28bf7821d291960eea4bbaf95688062be882effacaa4",
+      "git_blob_sha1": "158b73e76462f5cdef6f20133e40969f26999907",
       "encoding": "utf-8",
       "category": "project-support"
     },
@@ -16513,9 +16521,9 @@
     },
     {
       "path": "tests/public-smoke.json",
-      "size_bytes": 9796,
-      "sha256": "29035b644a8733d31a927c5bf10dd2cf68bfebf0f5a8b7ff055b8e4dd30fcf14",
-      "git_blob_sha1": "ee7d87481ff9850b3606d2e67004f4544a9509ef",
+      "size_bytes": 9797,
+      "sha256": "0e3bcbe2acd3f0bddde754c59595216f20786317a896444f5d086c4d7d7e0097",
+      "git_blob_sha1": "5081fca7053e69b58202135d59b05f63f1f7c9a5",
       "encoding": "utf-8",
       "category": "project-support"
     },
@@ -16553,9 +16561,9 @@
     },
     {
       "path": "tests/verification.json",
-      "size_bytes": 1869,
-      "sha256": "1fc3d3e803fd9a3a6d90fde0fa5b61d1e26778c0f53b09cd8d58351a53496c13",
-      "git_blob_sha1": "077d6aa997859b655dfd9ae98c25348a8220374f",
+      "size_bytes": 2186,
+      "sha256": "af139c7b4617176bdc133f3a298b09a78ac0028b82af40767c7d8226429c8530",
+      "git_blob_sha1": "caad59a75a5c034ac37e8a4e2bf288bec59f532d",
       "encoding": "utf-8",
       "category": "project-support"
     },

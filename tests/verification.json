@@ -35,8 +35,9 @@
     "scope": "Anonymous HTTP, not widget execution"
   },
   "publication": {
-    "version": 4,
-    "state": "succeeded"
+    "version": 5,
+    "state": "succeeded",
+    "github_implementation_commit": "cd4f4e40aa55f573c754ba09b9e339528526364e"
   },
   "browser_verification": {
     "scope": "Local in-app browser; one opaque sample, not exhaustive",
@@ -61,5 +62,10 @@
     "photo_search_and_composition": "Passed with synthetic transparent red-square fixture and nature search",
     "native_file_picker": "Automation did not complete; unverified",
     "quality": "Visible residual leaves on sampled cutout; not proprietary-model parity"
+  },
+  "public_browser": {
+    "editor_page": "Rendered anonymous upload interface",
+    "adapter_version": "33707ee622b4",
+    "scope": "No duplicate heavy inference; deployed script bytes matched locally verified implementation"
   }
 }

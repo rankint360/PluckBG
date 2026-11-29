@@ -8,12 +8,12 @@ Updated: 2026-11-28, America/Los_Angeles.
 - GitHub destination: https://github.com/rankint360/PluckBG
 - Captured page routes reported by `dist/coverage.json`: **1891 source routes, including selected linked localized URLs**.
 - Public access was verified with cookie-free HTTP requests; no ChatGPT sign-in gate was returned.
-- Latest published application source: `7a48d07c2f2f745303ef4b9d86e5fec1f62c1242`.
-- Latest successful Sites version: **4**, `appgprj_6b09957ba8c881918c5c20317d10c0b7~appgver_7b699e6fee1881918ec1509e7405228b`.
-- Latest successful deployment: `appgdep_6b0ba1623ea8819187a54192d1727606`, succeeded at 2026-11-29T03:52:45Z (November 28 PST).
+- Latest published application source: `cdbfe43aaab7cb195b1580ccc999281991c2357e`.
+- Latest successful Sites version: **5**, `appgprj_6b09957ba8c881918c5c20317d10c0b7~appgver_2bb4b95138cc81919d4bb6e3d8154ebf`.
+- Latest successful deployment: `appgdep_6b0bba5c9da08191a9f56d88baba6c2d`, succeeded at 2026-11-29T05:39:28Z (November 28 PST).
 - This is an independent replica, **not a verified 100% clone** of remove.bg.
 
-The 1,869 figure is a route-capture count, not a count of individually tested pages or functioning backend tools. The capture pass attempted 1,873 target URLs, retrieved 1,865, and subsequently added four blog pagination routes. The legacy `english_sitemap_pages` field also includes supplemental linked targets; it is not just the original sitemap count.
+The historical 1,869 figure is a route-capture count, not a count of individually tested pages or functioning backend tools. The capture pass attempted 1,873 target URLs, retrieved 1,865, and subsequently added four blog pagination routes. The legacy `english_sitemap_pages` field also includes supplemental linked targets; it is not just the original sitemap count.
 
 ## Current documentation and repository task
 
@@ -24,7 +24,7 @@ The 1,869 figure is a route-capture count, not a count of individually tested pa
 | Create this status snapshot | Complete |
 | Create append-only Record Register | Complete; see `RECORD_REGISTER.md` |
 | Add operating instructions and future recordkeeping rules | Complete; see `README.md` and `AGENTS.md` |
-| Generate SHA-256 file inventory | Complete; 1,991 entries plus the inventory itself (1,992 project files) |
+| Generate SHA-256 file inventory | Regenerated for each release; current exact count is in FILE_REGISTER.json |
 | Check project files before upload | Limited credential-pattern scan passed; all initial 1,991 files passed byte/hash and file-set checks |
 | Push all project files | Complete through authenticated GitHub connector; initial import `c43175199c600f8a75703e440ab0e22a6a03f8fd` |
 | Verify GitHub branch, file set, and documentation | Complete; GitHub main verified and exact local/GitHub tree match confirmed (see receipt and register) |
@@ -52,7 +52,7 @@ The 1,869 figure is a route-capture count, not a count of individually tested pa
 | Background color panel | Exercised locally |
 | Effects panel | Inspected locally; not every effect combination audited |
 | Full-resolution PNG export | Download completed from the original editor interface |
-| Revised worker AI inference | **Not fully verified**; in-app browser tests timed out or encountered memory limits |
+| Revised worker AI inference | One opaque JPEG passed local inference, editor rendering and valid preview/HD export after the version 5 correction; representative quality/browser coverage remains open |
 | Every widget on every captured route | **Not verified** |
 | JavaScript syntax | Checks passed for the application adapters, worker, fallback editor, and patched reference bundle during development |
 | Anonymous public access | HTTP 200, no sign-in gate, verified after public deployment |
@@ -65,7 +65,7 @@ No browser-wide or full-site test suite was run. Syntax checks are not evidence 
 
 1. The full translated sitemap remains incomplete; selected linked localized URLs were added on November 28.
 2. Remove.bg accounts, credits, payments, hosted API, AI scene generation, email/support delivery, and external native apps/integrations are not connected to equivalent hosted services here.
-3. The final worker-based AI pipeline still needs end-to-end validation in supported browsers and representative images.
+3. The worker pipeline passed one local opaque-image end-to-end test; supported browsers and representative image quality still need broader validation.
 4. Some media and model assets continue to depend on external providers. The media fallback is not proof that every asset was audited.
 5. The capture report contains 12 failed asset candidates. Several are strings extracted from JavaScript templates rather than real asset URLs; the whole list has not been individually resolved.
 6. Seven source target URLs still fail after retrying all eight; RapiWha was recovered. These failures include source HTTP 404/500 responses. They are represented by explicit unavailable-page notices, not reconstructed source content.
@@ -133,4 +133,4 @@ Photo search now stays in the editor; a nature result was applied visibly behind
 
 Recovered 28 runtime media assets; disabled reference Hotjar/Snowplow initialization while retaining consent presentation. Content-derived cache versions prevent stale editor scripts. Four client contract tests and six backend contract tests passed. Full locale coverage, every widget, hosted generation/API and account/billing/email services remain incomplete. Cloudflare authentication is still required; backend is prepared, disabled and undeployed.
 
-Follow-up publication and GitHub receipts will be appended after confirmed delivery.
+Version 5 is published successfully. GitHub implementation commit: `cd4f4e40aa55f573c754ba09b9e339528526364e`. Sites and GitHub implementation trees both equal `ecd9d83629338d9ad38144816f3ff656d4001f6a`. All 31 anonymous HTTP checks passed again. Public editor loaded the content-versioned scripts (`33707ee622b4`). See RELEASE_RECEIPT_V5_2026-11-28.json. Final records-only updates do not require another deployment.
