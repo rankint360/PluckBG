@@ -1,7 +1,7 @@
 {
   "date": "2026-11-28",
   "worker_lifecycle": {
-    "passed": 3,
+    "passed": 4,
     "failed": 0,
     "scope": "Mocked worker lifecycle, not inference"
   },
@@ -17,7 +17,6 @@
     "dist/studio/app.js"
   ],
   "unverified": [
-    "Complete revised AI inference",
     "All widgets and responsive layouts",
     "Cloudflare deployment/provider inference",
     "Full translated sitemap"
@@ -29,5 +28,38 @@
     "unresolved_local_targets": 99,
     "scope": "Does not execute widgets"
   },
-  "cloudflare_packaging": "Blocked by Windows ancestor-directory access errors"
+  "cloudflare_packaging": "Blocked by Windows ancestor-directory access errors",
+  "public_smoke": {
+    "passed": 31,
+    "failed": 0,
+    "scope": "Anonymous HTTP, not widget execution"
+  },
+  "publication": {
+    "version": 4,
+    "state": "succeeded"
+  },
+  "browser_verification": {
+    "scope": "Local in-app browser; one opaque sample, not exhaustive",
+    "sample": "https://static.remove.bg/uploader-examples/person/4.jpg",
+    "v4_export_failure": {
+      "width": 612,
+      "height": 409,
+      "nontransparent_pixels": 0
+    },
+    "repaired_preview": {
+      "width": 500,
+      "height": 500,
+      "bytes": 309274,
+      "nontransparent_pixels": 117939
+    },
+    "repaired_hd": {
+      "width": 1440,
+      "height": 1440,
+      "bytes": 1754247,
+      "nontransparent_pixels": 944508
+    },
+    "photo_search_and_composition": "Passed with synthetic transparent red-square fixture and nature search",
+    "native_file_picker": "Automation did not complete; unverified",
+    "quality": "Visible residual leaves on sampled cutout; not proprietary-model parity"
+  }
 }

@@ -23,7 +23,7 @@ def recover(item):
         for e in soup.find_all('navbar'):
             for key in ('login-url','signup-url','account-url'):e[key]='/replica-account'
         for e in soup.find_all('meta'):
-            if e.get('name')=='snowplow':e['content']='{"enabled":false,"custom_events_enabled":false}'
+            if (e.get('name') or e.get('property'))=='snowplow':e['content']='{"enabled":false,"custom_events_enabled":false}'
             if e.get('name') in ('routes','upload-page:t'):
                 try:
                     data=json.loads(e.get('content','{}'))

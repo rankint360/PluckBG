@@ -10,3 +10,4 @@ The user requested a permanent Record Register and `STATUS.md` with all steps an
 6. Keep the distinction between captured presentation, independent functionality, unavailable private services, and actual test evidence. Do not claim 100% parity or full AI validation without evidence.
 7. Do not store tokens, authentication headers, passwords, credential stores, browser caches, or raw private transcripts in source or records.
 8. For documentation-only changes, check documentation, links, manifest consistency, and repository state. Do not invent implementation-mirroring tests or rerun heavy AI inference without a relevant reason.
+9. Run `python tools/version_adapter.py` after browser adapter or capture changes, then refresh the source archive and file inventory. This maintains content-derived cache versions and disables reference analytics metadata. Verify real exported image pixels; enabled export buttons alone are not proof of a valid result.

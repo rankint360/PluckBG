@@ -9586,8 +9586,9 @@
       "Every individual widget on every captured page",
       "Translated page variants"
     ],
-    "worker_lifecycle_tests": "3 passed: serialization, cancellation/recovery, timeout/crash cleanup; mocked workers, not model inference",
-    "cloudflare_api_tests": "6 passed with mocked provider and storage contracts; no live inference"
+    "worker_lifecycle_tests": "4 passed: worker lifecycle and session cleanup; mocked contracts",
+    "cloudflare_api_tests": "6 passed with mocked provider and storage contracts; no live inference",
+    "opaque_image_browser_test": "One opaque JPEG completed local worker inference, editor rendering and valid preview/HD PNG exports; not exhaustive quality validation"
   },
   "recovery_2026_11_28": [
     {

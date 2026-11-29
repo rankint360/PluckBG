@@ -1,4 +1,4 @@
-# PluckBG — Status
+# PluckBG â€” Status
 
 Updated: 2026-11-28, America/Los_Angeles.
 
@@ -8,9 +8,9 @@ Updated: 2026-11-28, America/Los_Angeles.
 - GitHub destination: https://github.com/rankint360/PluckBG
 - Captured page routes reported by `dist/coverage.json`: **1891 source routes, including selected linked localized URLs**.
 - Public access was verified with cookie-free HTTP requests; no ChatGPT sign-in gate was returned.
-- Latest published application source: `d863e1e47e36f0ac0ea94eea14ac1c0ba579b0c8`.
-- Latest successful Sites version: **3**, `appgprj_6b09957ba8c881918c5c20317d10c0b7~appgver_cb9ae96f33a88191817aa4eac4bf3390`.
-- Latest successful deployment: `appgdep_6b09bda365e88191bdd1b5bb39521266`, confirmed 2026-11-27 at 09:28 PST.
+- Latest published application source: `7a48d07c2f2f745303ef4b9d86e5fec1f62c1242`.
+- Latest successful Sites version: **4**, `appgprj_6b09957ba8c881918c5c20317d10c0b7~appgver_7b699e6fee1881918ec1509e7405228b`.
+- Latest successful deployment: `appgdep_6b0ba1623ea8819187a54192d1727606`, succeeded at 2026-11-29T03:52:45Z (November 28 PST).
 - This is an independent replica, **not a verified 100% clone** of remove.bg.
 
 The 1,869 figure is a route-capture count, not a count of individually tested pages or functioning backend tools. The capture pass attempted 1,873 target URLs, retrieved 1,865, and subsequently added four blog pagination routes. The legacy `english_sitemap_pages` field also includes supplemental linked targets; it is not just the original sitemap count.
@@ -83,8 +83,8 @@ No browser-wide or full-site test suite was run. Syntax checks are not evidence 
 
 ## Next work
 
-- Publish and verify the current repair release and refresh its GitHub records.
-- Validate a complete upload → worker inference → edit → download flow without taking the transparent-image shortcut.
+- Resolve the documented locale/source gaps and connect/validate the independent backend after Cloudflare authentication.
+- Validate a complete upload â†’ worker inference â†’ edit â†’ download flow without taking the transparent-image shortcut.
 - Audit actual widgets and media, especially template actions, brushes, photo backgrounds, effects, and navigation across page families.
 - Revisit failed source URLs and translated variants if they remain in scope.
 - Add independent backend services only when their hosting and integration requirements are explicitly chosen; do not present guarded reference widgets as connected services.
@@ -116,8 +116,21 @@ The request to finish every page and tool is **not complete**. This release impr
 - Independent Cloudflare Worker source is in `backend/cloudflare/`. The saved Cloudflare login is expired. Backend deployment and actual provider inference are blocked on account authentication. Inference remains disabled by default; paid removal requires a separate explicit setting and budget review.
 - Full translated coverage, scene-generation frontend integration, hosted background-removal validation, account/billing/email equivalents and native applications remain open.
 
-GitHub synchronization and the Sites publication for this repair release are in progress. Previous deployment receipts above remain historical until a new successful receipt is appended.
+Repair implementation is pushed to GitHub at `1101c8ed42ef61490d74c8da0616f0eb4f36c033` and published as Sites version 4. Final verification records follow in a documentation commit. See `RELEASE_RECEIPT_2026-11-28.json`.
 
 Cloudflare packaging dry runs were blocked by Windows ancestor-directory access errors in the CLI bundler, including with `--no-bundle`. Unit/contract tests passed; the Cloudflare build and live deployment are not verified in this environment.
 
 Latest static audit: **1910 HTML files**, **0 missing titles**, **99 unresolved local targets**. Of those targets, 98 are in incomplete localized page sets and one is the source-failing sample image.
+
+Post-publication anonymous HTTP checks: **31 passed, 0 failed**. Recovered route titles matched and changed scripts, coverage JSON, source archive and integration icon matched local bytes. This does not execute page widgets.
+
+
+## Export and editor follow-up, November 28
+
+Version 4 passed HTTP smoke checks but its actual opaque-sample PNG export was completely transparent. The local follow-up fixes the editor ZIP contract and separates preview and original-resolution layer geometry. One opaque JPEG now completed real worker inference, editor rendering, a 500×500 preview PNG and a 1440×1440 full-resolution PNG with visible pixels and transparency. This supersedes the earlier inference uncertainty for this one sample only; segmentation quality and all-browser coverage remain open.
+
+Photo search now stays in the editor; a nature result was applied visibly behind a transparent synthetic fixture. Suggestions and category groups work locally. The catalog is bounded to 80 collections, not the reference service's advertised live library. Native file-picker automation did not complete and is not marked passed.
+
+Recovered 28 runtime media assets; disabled reference Hotjar/Snowplow initialization while retaining consent presentation. Content-derived cache versions prevent stale editor scripts. Four client contract tests and six backend contract tests passed. Full locale coverage, every widget, hosted generation/API and account/billing/email services remain incomplete. Cloudflare authentication is still required; backend is prepared, disabled and undeployed.
+
+Follow-up publication and GitHub receipts will be appended after confirmed delivery.

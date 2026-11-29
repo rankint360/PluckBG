@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-28",
+  "project_id": "appgprj_6b09957ba8c881918c5c20317d10c0b7",
+  "github_implementation_commit": "1101c8ed42ef61490d74c8da0616f0eb4f36c033",
+  "implementation_tree": "15d8454bfbe13f6405fe8c2768c0f9f339e67dab",
+  "sites_source_commit": "7a48d07c2f2f745303ef4b9d86e5fec1f62c1242",
+  "version": {
+    "id": "appgprj_6b09957ba8c881918c5c20317d10c0b7~appgver_7b699e6fee1881918ec1509e7405228b",
+    "project_id": "appgprj_6b09957ba8c881918c5c20317d10c0b7",
+    "version_number": 4,
+    "source": {
+      "commit_sha": "7a48d07c2f2f745303ef4b9d86e5fec1f62c1242"
+    },
+    "archive_storage": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_00000000b0708211b56aa9fb72a15eaf",
+      "content_hash": "sha256:8603707ce30a3cbac62470251d19e665cca8b1a5a5070facd1813242af3cecf4",
+      "size_bytes": 195287040,
+      "file_count": 2019
+    },
+    "screenshot_url": null,
+    "deployment_id": null
+  },
+  "deployment": {
+    "id": "appgdep_6b0ba1623ea8819187a54192d1727606",
+    "project_id": "appgprj_6b09957ba8c881918c5c20317d10c0b7",
+    "title": "Background Studio — remove.bg replica",
+    "version_id": "appgprj_6b09957ba8c881918c5c20317d10c0b7~appgver_7b699e6fee1881918ec1509e7405228b",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://background-studio-jv.mah-malik-0485.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "release---6b0997dc7c508191bb286d3f3bbd6b57",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-11-29T03:52:45.125970+00:00"
+  },
+  "anonymous_http_checks": {
+    "passed": 31,
+    "failed": 0,
+    "report": "tests/public-smoke.json"
+  },
+  "note": "This receipt references the published implementation. Final records-only commits can follow without changing the deployed static application. Full parity and exhaustive widget/model validation are not established."
+}

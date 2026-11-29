@@ -1,0 +1,209 @@
+{
+  "scope": "Literal asset paths in scripts/styles; dynamic URLs and external assets are not exhaustively tested",
+  "results": [
+    {
+      "path": "/colorTile.png",
+      "source": "https://www.remove.bg/colorTile.png",
+      "state": "unresolved",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "/desert.jpg",
+      "source": "https://www.remove.bg/desert.jpg",
+      "state": "unresolved",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "/erase.gif",
+      "source": "https://www.remove.bg/erase.gif",
+      "state": "unresolved",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "/images/canva-cta/bg_cta_1.jpg",
+      "source": "https://www.remove.bg/images/canva-cta/bg_cta_1.jpg",
+      "bytes": 8507,
+      "state": "recovered"
+    },
+    {
+      "path": "/images/canva-cta/bg_cta_2.jpg",
+      "source": "https://www.remove.bg/images/canva-cta/bg_cta_2.jpg",
+      "bytes": 16031,
+      "state": "recovered"
+    },
+    {
+      "path": "/images/canva-cta/bg_cta_3.jpg",
+      "source": "https://www.remove.bg/images/canva-cta/bg_cta_3.jpg",
+      "bytes": 11137,
+      "state": "recovered"
+    },
+    {
+      "path": "/images/corner.svg",
+      "source": "https://www.remove.bg/images/corner.svg",
+      "bytes": 208,
+      "state": "recovered"
+    },
+    {
+      "path": "/images/loader.gif",
+      "source": "https://www.remove.bg/images/loader.gif",
+      "bytes": 11284,
+      "state": "recovered"
+    },
+    {
+      "path": "/vite/assets/animal-26e868e2.mp4",
+      "source": "https://www.remove.bg/vite/assets/animal-26e868e2.mp4",
+      "bytes": 562757,
+      "state": "recovered"
+    },
+    {
+      "path": "/vite/assets/animal_thumbnail-9a0b488c.png",
+      "source": "https://www.remove.bg/vite/assets/animal_thumbnail-9a0b488c.png",
+      "bytes": 73358,
+      "state": "recovered"
+    },
+    {
+      "path": "/vite/assets/canva_logo-ee0dfa09.svg",
+      "source": "https://www.remove.bg/vite/assets/canva_logo-ee0dfa09.svg",
+      "bytes": 20603,
+      "state": "recovered"
+    },
+    {
+      "path": "/vite/assets/canva_pro_plan-044adb7e.mp4",
+      "source": "https://www.remove.bg/vite/assets/canva_pro_plan-044adb7e.mp4",
+      "bytes": 1737116,
+      "state": "recovered"
+    },
+    {
+      "path": "/vite/assets/car-c96b937f.mp4",
+      "source": "https://www.remove.bg/vite/assets/car-c96b937f.mp4",
+      "bytes": 480478,
+      "state": "recovered"
+    },
+    {
+      "path": "/vite/assets/car_thumbnail-4eea5811.png",
+      "source": "https://www.remove.bg/vite/assets/car_thumbnail-4eea5811.png",
+      "bytes": 87221,
+      "state": "recovered"
+    },
+    {
+      "path": "/vite/assets/erase-ffdba771.mp4",
+      "source": "https://www.remove.bg/vite/assets/erase-ffdba771.mp4",
+      "bytes": 67065,
+      "state": "recovered"
+    },
+    {
+      "path": "/vite/assets/loader-96dcf40b.gif",
+      "source": "https://www.remove.bg/vite/assets/loader-96dcf40b.gif",
+      "bytes": 11284,
+      "state": "recovered"
+    },
+    {
+      "path": "/vite/assets/logo_audi-864ccea5.png",
+      "source": "https://www.remove.bg/vite/assets/logo_audi-864ccea5.png",
+      "bytes": 11052,
+      "state": "recovered"
+    },
+    {
+      "path": "/vite/assets/logo_bosch_new-2d2da6bd.png",
+      "source": "https://www.remove.bg/vite/assets/logo_bosch_new-2d2da6bd.png",
+      "bytes": 6641,
+      "state": "recovered"
+    },
+    {
+      "path": "/vite/assets/logo_douglas-53c44361.png",
+      "source": "https://www.remove.bg/vite/assets/logo_douglas-53c44361.png",
+      "bytes": 7037,
+      "state": "recovered"
+    },
+    {
+      "path": "/vite/assets/logo_ebay-8f239494.png",
+      "source": "https://www.remove.bg/vite/assets/logo_ebay-8f239494.png",
+      "bytes": 7430,
+      "state": "recovered"
+    },
+    {
+      "path": "/vite/assets/person-39d506a0.mp4",
+      "source": "https://www.remove.bg/vite/assets/person-39d506a0.mp4",
+      "bytes": 619420,
+      "state": "recovered"
+    },
+    {
+      "path": "/vite/assets/person_thumbnail-c539afcd.png",
+      "source": "https://www.remove.bg/vite/assets/person_thumbnail-c539afcd.png",
+      "bytes": 79765,
+      "state": "recovered"
+    },
+    {
+      "path": "/vite/assets/product-9327ad15.mp4",
+      "source": "https://www.remove.bg/vite/assets/product-9327ad15.mp4",
+      "bytes": 430195,
+      "state": "recovered"
+    },
+    {
+      "path": "/vite/assets/product_thumbnail-9dd02ae2.png",
+      "source": "https://www.remove.bg/vite/assets/product_thumbnail-9dd02ae2.png",
+      "bytes": 85007,
+      "state": "recovered"
+    },
+    {
+      "path": "/vite/assets/restore-f30f9779.mp4",
+      "source": "https://www.remove.bg/vite/assets/restore-f30f9779.mp4",
+      "bytes": 62417,
+      "state": "recovered"
+    },
+    {
+      "path": "/colorTile.png",
+      "source": "https://www.remove.bg/colorTile.png",
+      "state": "unresolved",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "/deco-brush.svg",
+      "source": "https://www.remove.bg/deco-brush.svg",
+      "bytes": 935,
+      "state": "recovered"
+    },
+    {
+      "path": "/desert.jpg",
+      "source": "https://www.remove.bg/desert.jpg",
+      "state": "unresolved",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "/erase.gif",
+      "source": "https://www.remove.bg/erase.gif",
+      "state": "unresolved",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "/imagedragger-thumb-arrows.svg",
+      "source": "https://www.remove.bg/imagedragger-thumb-arrows.svg",
+      "bytes": 651,
+      "state": "recovered"
+    },
+    {
+      "path": "/pattern-rbg.svg",
+      "source": "https://www.remove.bg/pattern-rbg.svg",
+      "bytes": 209838,
+      "state": "recovered"
+    },
+    {
+      "path": "/seperator-end.svg",
+      "source": "https://www.remove.bg/seperator-end.svg",
+      "bytes": 431,
+      "state": "recovered"
+    },
+    {
+      "path": "/seperator-start-high.svg",
+      "source": "https://www.remove.bg/seperator-start-high.svg",
+      "bytes": 391,
+      "state": "recovered"
+    },
+    {
+      "path": "/seperator-start.svg",
+      "source": "https://www.remove.bg/seperator-start.svg",
+      "bytes": 428,
+      "state": "recovered"
+    }
+  ]
+}

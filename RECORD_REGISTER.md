@@ -1,4 +1,4 @@
-# PluckBG — Record Register
+# PluckBG â€” Record Register
 
 ## Register rules
 
@@ -27,7 +27,7 @@ For each new meaningful step, append an ID, date/time when known, action, result
 | `dist/editor-source.zip` | Downloadable independent editor/adapter source bundle |
 | `.openai/hosting.json` | Existing Sites project identity and hosting configuration |
 
-## Historical implementation events — 2026-11-27
+## Historical implementation events â€” 2026-11-27
 
 | ID | Time (PST) | Step / update | Recorded outcome / evidence |
 | --- | --- | --- | --- |
@@ -87,22 +87,22 @@ For each new meaningful step, append an ID, date/time when known, action, result
 | RR-054 | Not retained | Inspected remaining Cutout controls | A later browser operation timed out; exhaustive brush/widget validation remained open |
 | RR-055 | 09:06 | Committed expanded captured site | Commit `9b21a5e0100c04c836c94922340aae139e1f3ea5` |
 | RR-056 | Not retained | Source upload stalled and returned HTTP 403 | Retained local commits; refreshed the short-lived source credential; reduced repository-local Git packing memory settings |
-| RR-057 | Not retained | Added four blog pagination routes and icons | Captured pages 2–5, routed query navigation correctly, and captured referenced favicons |
+| RR-057 | Not retained | Added four blog pagination routes and icons | Captured pages 2â€“5, routed query navigation correctly, and captured referenced favicons |
 | RR-058 | Not retained | Corrected feedback/privacy handling and added local captured-page search | Unsupported feedback does not claim an image was submitted for training; local search uses captured page metadata |
 | RR-059 | 09:14 | Committed pagination and public-site improvements | Commit `c9c424c43da1ff2c1ef2081d1351a5bb5bf6a1e9`; reported capture count became 1,869 |
 | RR-060 | 09:16 | Redeployed existing saved version through public operation | Public deployment `appgdep_6b09bacb4df0819184491b59dedf4b32` succeeded |
 | RR-061 | Not retained | Made anonymous HTTP request | HTTP 200 and no `Log in to access` gate; public access independently verified |
-| RR-062 | 09:19–09:20 | Saved and remotely built expanded version 2 | Local archive completion was delayed, so supported source-only remote-build fallback was used; deployment `appgdep_6b09bb9780ac81919c05eeecedf87b44` succeeded |
-| RR-063 | Not retained | Local archive eventually completed | Helper verified pushed source and matching archive for `c9c424c…`; archive output stayed outside the checkout |
+| RR-062 | 09:19â€“09:20 | Saved and remotely built expanded version 2 | Local archive completion was delayed, so supported source-only remote-build fallback was used; deployment `appgdep_6b09bb9780ac81919c05eeecedf87b44` succeeded |
+| RR-063 | Not retained | Local archive eventually completed | Helper verified pushed source and matching archive for `c9c424câ€¦`; archive output stayed outside the checkout |
 | RR-064 | Not retained | Found editor-guidance media using unmirrored root paths | Added original-CDN path repair and one-time media fallback; source erase-guidance MP4 returned HTTP 200 |
 | RR-065 | 09:23 | Committed final media fallback | Commit `d863e1e47e36f0ac0ea94eea14ac1c0ba579b0c8` |
 | RR-066 | Not retained | Verified expanded publication anonymously | `coverage.json` reported 1,869 captured routes; `/blog/page/2/` returned HTTP 200 without sign-in |
 | RR-067 | 09:28 | Saved and deployed version 3 | Source-only remote build used while local packaging was delayed; deployment `appgdep_6b09bda365e88191bdd1b5bb39521266` succeeded |
-| RR-068 | Not retained | Final local archive completed | Helper returned matching source `d863e1e…` and `background-studio-full.tar.gz` |
+| RR-068 | Not retained | Final local archive completed | Helper returned matching source `d863e1eâ€¦` and `background-studio-full.tar.gz` |
 | RR-069 | Not retained | Verified final live files | Public `replica.js` contained media repair; public `coverage.json` reported 1,869; preview server stopped and browser handoff requested |
 | RR-070 | Not retained | Reported outcome to user | Explicitly disclosed incomplete parity, eight failed source URLs, missing translated/private services, and worker verification limits |
 
-## Documentation and GitHub task — 2026-11-27
+## Documentation and GitHub task â€” 2026-11-27
 
 | ID | Time (PST) | Step / update | Recorded outcome / evidence |
 | --- | --- | --- | --- |
@@ -125,7 +125,7 @@ All files in the application checkout are included, together with the new record
 
 Future updates must append their actual result here and refresh `STATUS.md` and the file inventory when files change.
 
-## GitHub upload completion — 2026-11-27
+## GitHub upload completion â€” 2026-11-27
 
 | ID | Time (PST) | Step / update | Recorded outcome / evidence |
 | --- | --- | --- | --- |
@@ -148,7 +148,7 @@ Future updates must append their actual result here and refresh `STATUS.md` and 
 | RR-096 | Not retained | Closed documentation task | Status marked complete; inventory refreshed. This final records-only update is subject to the same exact tree comparison and expected-head ref update; its enclosing commit can be identified from GitHub history |
 
 
-## Repair and Cloudflare preparation — 2026-11-28
+## Repair and Cloudflare preparation â€” 2026-11-28
 
 | ID | Time (PST) | Step / update | Recorded outcome / evidence |
 | --- | --- | --- | --- |
@@ -178,3 +178,27 @@ Routine command corrections included a shell builtin mismatch and a UTF-8 read c
 | RR-114 | Not retained | Tried Cloudflare packaging dry runs | Both default bundling and --no-bundle failed on Windows ancestor-directory access while resolving the entry module. Backend packaging/live runtime remain unverified; no deployment or model call occurred |
 | RR-115 | Not retained | Completed final static audit | 1,910 HTML files, zero missing titles, 99 unresolved local targets: 98 localized routes and one source-failing sample image. These are open findings, not a passing all-widget check |
 | RR-116 | In progress | Prepared final repository/source synchronization | Regenerated source archive and coverage; copied project payload to the existing Sites source history. Final publication receipts follow when verified |
+
+
+| ID | Time (PST) | Step / update | Recorded outcome / evidence |
+| --- | --- | --- | --- |
+| RR-117 | Not retained | Pushed repair implementation to GitHub | `1101c8ed42ef61490d74c8da0616f0eb4f36c033`; 122 changed/added files; root tree `15d8454bfbe13f6405fe8c2768c0f9f339e67dab` exactly matched local staged bytes |
+| RR-118 | Not retained | Prepared Sites source with preserved ancestry | Source tree matched GitHub tree. Source commit `7a48d07c2f2f745303ef4b9d86e5fec1f62c1242` retained original Sites history |
+| RR-119 | Not retained | Recovered publication interruption | Executor restart cleared sessions and in-memory helper state. Confirmed Site still version 3 and source commit retained before retrying; restored turn-scoped network access after a source-push connection failure |
+| RR-120 | Not retained | Saved and deployed version 4 | Version `appgprj_6b09957ba8c881918c5c20317d10c0b7~appgver_7b699e6fee1881918ec1509e7405228b`; deployment `appgdep_6b0ba1623ea8819187a54192d1727606` succeeded; original public URL and audience retained |
+| RR-121 | 19:52 server-confirmed publication | Native deployment receipt | Success timestamp `2026-11-29T03:52:45.125970+00:00`; archive content hash `sha256:8603707ce30a3cbac62470251d19e665cca8b1a5a5070facd1813242af3cecf4`; see release receipt |
+| RR-122 | Not retained | Checked public release without cookies/sign-in | 31 HTTP checks passed, zero failed. Recovered route titles matched; changed public assets matched local bytes. See tests/public-smoke.json |
+| RR-123 | In progress | Retested published browser behavior | Homepage rendered; People comparison tab selected and cookie banner dismissed. Opaque sample entered independent worker/model download while browser remained responsive. Model inference outcome is recorded separately below |
+
+
+| ID | Date (PST) | Step / update | Recorded outcome / evidence |
+| --- | --- | --- | --- |
+| RR-124 | 2026-11-28, exact times not retained | Tested actual version 4 export | Downloaded 612×409 PNG had zero nontransparent pixels despite enabled toolbar. HTTP smoke alone did not detect the defect |
+| RR-125 | 2026-11-28 | Isolated worker and layer geometry | Raw opaque-JPEG worker result contained 172180 nontransparent pixels. Fixed ZIP entries and separate preview/HD layer sizing, brush packaging, session listing/deletion and blob cleanup |
+| RR-126 | 2026-11-28 | Verified repaired opaque-image path locally | Actual preview 500×500, 309274 bytes, 117939 nontransparent pixels; HD 1440×1440, 1754247 bytes, 944508 nontransparent pixels. Visible residual leaves; no claim of model-quality parity |
+| RR-127 | 2026-11-28 | Corrected stale browser assets | Cached engine obscured early retests. Added content-hashed script/style/worker URLs; serial regeneration became idempotent. Overlapping generator runs were followed by a serial verification |
+| RR-128 | 2026-11-28 | Repaired photo suggestions and search | Original legacy backgrounds request replaced with catalog contract; generic category fallback added. Initial page-root guard failed for portalled panels. Explicit form marker guard then failed because toolbar ID was queried as class; removed that unrelated condition. Nature search and visible photo composition passed in browser |
+| RR-129 | 2026-11-28 | Investigated file picker | Browser chooser automation expired without verified upload. Attached the adapter input to document and added cleanup; native picker remains unverified. URL fixture used for widget tests; temporary dist fixture removed |
+| RR-130 | 2026-11-28 | Recovered assets and reference tracking guard | 28 unique runtime assets recovered. Three literal candidates returned source404. Removed reference telemetry initializers and disabled metadata; fresh browser had zero Hotjar script elements |
+| RR-131 | 2026-11-28 | Ran follow-up checks and recorded limitations | 10 contract tests passed, zero failed (4 client, 6 backend). Replica and patched application syntax passed. Cloudflare auth expired and Windows packaging failure remain; no hosted inference or billable call performed |
+| RR-132 | 2026-11-28 | Prepared follow-up release | Updated public coverage, source archive and file inventory. Actual GitHub and Sites delivery receipts follow after successful operations |

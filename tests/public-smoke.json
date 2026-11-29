@@ -1,0 +1,288 @@
+{
+  "date": "2026-11-28",
+  "site": "https://background-studio-jv.mah-malik-0485.chatgpt.site",
+  "scope": "Anonymous HTTP smoke checks of recovered routes and changed browser assets. Does not execute widgets or AI inference.",
+  "passed": 31,
+  "failed": 0,
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "final_url": "https://background-studio-jv.mah-malik-0485.chatgpt.site/",
+      "bytes": 47190,
+      "same_public_origin": true,
+      "title_matches": true,
+      "passed": true
+    },
+    {
+      "path": "/a/workflow-rapiwha",
+      "status": 200,
+      "final_url": "https://background-studio-jv.mah-malik-0485.chatgpt.site/a/workflow-rapiwha/",
+      "bytes": 84472,
+      "same_public_origin": true,
+      "title_matches": true,
+      "passed": true
+    },
+    {
+      "path": "/ai-worker.js",
+      "status": 200,
+      "final_url": "https://background-studio-jv.mah-malik-0485.chatgpt.site/ai-worker.js",
+      "bytes": 780,
+      "same_public_origin": true,
+      "matches_local_bytes": true,
+      "passed": true
+    },
+    {
+      "path": "/blog/b/best-background-remover-app-on-android",
+      "status": 200,
+      "final_url": "https://background-studio-jv.mah-malik-0485.chatgpt.site/blog/b/best-background-remover-app-on-android/",
+      "bytes": 72253,
+      "same_public_origin": true,
+      "title_matches": true,
+      "passed": true
+    },
+    {
+      "path": "/blog/b/best-bulk-image-background-remover",
+      "status": 200,
+      "final_url": "https://background-studio-jv.mah-malik-0485.chatgpt.site/blog/b/best-bulk-image-background-remover/",
+      "bytes": 89359,
+      "same_public_origin": true,
+      "title_matches": true,
+      "passed": true
+    },
+    {
+      "path": "/blog/b/how-to-remove-background-from-image-on-iphone",
+      "status": 200,
+      "final_url": "https://background-studio-jv.mah-malik-0485.chatgpt.site/blog/b/how-to-remove-background-from-image-on-iphone/",
+      "bytes": 54613,
+      "same_public_origin": true,
+      "title_matches": true,
+      "passed": true
+    },
+    {
+      "path": "/blog/b/how-to-remove-background-image-in-photoshop",
+      "status": 200,
+      "final_url": "https://background-studio-jv.mah-malik-0485.chatgpt.site/blog/b/how-to-remove-background-image-in-photoshop/",
+      "bytes": 76648,
+      "same_public_origin": true,
+      "title_matches": true,
+      "passed": true
+    },
+    {
+      "path": "/blog/image-editing",
+      "status": 200,
+      "final_url": "https://background-studio-jv.mah-malik-0485.chatgpt.site/blog/image-editing/",
+      "bytes": 42322,
+      "same_public_origin": true,
+      "title_matches": true,
+      "passed": true
+    },
+    {
+      "path": "/blog/resources",
+      "status": 200,
+      "final_url": "https://background-studio-jv.mah-malik-0485.chatgpt.site/blog/resources/",
+      "bytes": 35622,
+      "same_public_origin": true,
+      "title_matches": true,
+      "passed": true
+    },
+    {
+      "path": "/blog/tips-ideas",
+      "status": 200,
+      "final_url": "https://background-studio-jv.mah-malik-0485.chatgpt.site/blog/tips-ideas/",
+      "bytes": 42232,
+      "same_public_origin": true,
+      "title_matches": true,
+      "passed": true
+    },
+    {
+      "path": "/coverage.json",
+      "status": 200,
+      "final_url": "https://background-studio-jv.mah-malik-0485.chatgpt.site/coverage.json",
+      "bytes": 342512,
+      "same_public_origin": true,
+      "matches_local_bytes": true,
+      "passed": true
+    },
+    {
+      "path": "/de/b/ecommerce-photo-editing-with-remove-bg-and-canva",
+      "status": 200,
+      "final_url": "https://background-studio-jv.mah-malik-0485.chatgpt.site/de/b/ecommerce-photo-editing-with-remove-bg-and-canva/",
+      "bytes": 60963,
+      "same_public_origin": true,
+      "title_matches": true,
+      "passed": true
+    },
+    {
+      "path": "/de/b/how-to-create-a-podcast-cover-with-designify-and-canva",
+      "status": 200,
+      "final_url": "https://background-studio-jv.mah-malik-0485.chatgpt.site/de/b/how-to-create-a-podcast-cover-with-designify-and-canva/",
+      "bytes": 63790,
+      "same_public_origin": true,
+      "title_matches": true,
+      "passed": true
+    },
+    {
+      "path": "/de/b/how-to-create-custom-app-icons-for-desktop-mobile",
+      "status": 200,
+      "final_url": "https://background-studio-jv.mah-malik-0485.chatgpt.site/de/b/how-to-create-custom-app-icons-for-desktop-mobile/",
+      "bytes": 74373,
+      "same_public_origin": true,
+      "title_matches": true,
+      "passed": true
+    },
+    {
+      "path": "/de/b/how-to-make-youtube-thumbnails",
+      "status": 200,
+      "final_url": "https://background-studio-jv.mah-malik-0485.chatgpt.site/de/b/how-to-make-youtube-thumbnails/",
+      "bytes": 69819,
+      "same_public_origin": true,
+      "title_matches": true,
+      "passed": true
+    },
+    {
+      "path": "/de/b/how-to-nail-your-christmas-and-fairy-light-photography",
+      "status": 200,
+      "final_url": "https://background-studio-jv.mah-malik-0485.chatgpt.site/de/b/how-to-nail-your-christmas-and-fairy-light-photography/",
+      "bytes": 49365,
+      "same_public_origin": true,
+      "title_matches": true,
+      "passed": true
+    },
+    {
+      "path": "/de/b/how-to-remove-background-image-in-photoshop",
+      "status": 200,
+      "final_url": "https://background-studio-jv.mah-malik-0485.chatgpt.site/de/b/how-to-remove-background-image-in-photoshop/",
+      "bytes": 78742,
+      "same_public_origin": true,
+      "title_matches": true,
+      "passed": true
+    },
+    {
+      "path": "/de/b/how-to-shoot-and-edit-product-photos",
+      "status": 200,
+      "final_url": "https://background-studio-jv.mah-malik-0485.chatgpt.site/de/b/how-to-shoot-and-edit-product-photos/",
+      "bytes": 78999,
+      "same_public_origin": true,
+      "title_matches": true,
+      "passed": true
+    },
+    {
+      "path": "/de/b/what-is-color-correction",
+      "status": 200,
+      "final_url": "https://background-studio-jv.mah-malik-0485.chatgpt.site/de/b/what-is-color-correction/",
+      "bytes": 54462,
+      "same_public_origin": true,
+      "title_matches": true,
+      "passed": true
+    },
+    {
+      "path": "/dpa",
+      "status": 200,
+      "final_url": "https://background-studio-jv.mah-malik-0485.chatgpt.site/dpa/",
+      "bytes": 69722,
+      "same_public_origin": true,
+      "title_matches": true,
+      "passed": true
+    },
+    {
+      "path": "/editor-source.zip",
+      "status": 200,
+      "final_url": "https://background-studio-jv.mah-malik-0485.chatgpt.site/editor-source.zip",
+      "bytes": 19096,
+      "same_public_origin": true,
+      "matches_local_bytes": true,
+      "passed": true
+    },
+    {
+      "path": "/engine.js",
+      "status": 200,
+      "final_url": "https://background-studio-jv.mah-malik-0485.chatgpt.site/engine.js",
+      "bytes": 8809,
+      "same_public_origin": true,
+      "matches_local_bytes": true,
+      "passed": true
+    },
+    {
+      "path": "/es/b/how-to-use-remove-bg-s-desktop-app",
+      "status": 200,
+      "final_url": "https://background-studio-jv.mah-malik-0485.chatgpt.site/es/b/how-to-use-remove-bg-s-desktop-app/",
+      "bytes": 63669,
+      "same_public_origin": true,
+      "title_matches": true,
+      "passed": true
+    },
+    {
+      "path": "/es/b/realistic-images-with-the-new-ai-shadow-feature",
+      "status": 200,
+      "final_url": "https://background-studio-jv.mah-malik-0485.chatgpt.site/es/b/realistic-images-with-the-new-ai-shadow-feature/",
+      "bytes": 67960,
+      "same_public_origin": true,
+      "title_matches": true,
+      "passed": true
+    },
+    {
+      "path": "/images/tools/generic_integration_icon.svg",
+      "status": 200,
+      "final_url": "https://background-studio-jv.mah-malik-0485.chatgpt.site/images/tools/generic_integration_icon.svg",
+      "bytes": 1032,
+      "same_public_origin": true,
+      "matches_local_bytes": true,
+      "passed": true
+    },
+    {
+      "path": "/ipc",
+      "status": 200,
+      "final_url": "https://background-studio-jv.mah-malik-0485.chatgpt.site/ipc/",
+      "bytes": 46497,
+      "same_public_origin": true,
+      "title_matches": true,
+      "passed": true
+    },
+    {
+      "path": "/replica.js",
+      "status": 200,
+      "final_url": "https://background-studio-jv.mah-malik-0485.chatgpt.site/replica.js",
+      "bytes": 8991,
+      "same_public_origin": true,
+      "matches_local_bytes": true,
+      "passed": true
+    },
+    {
+      "path": "/sl/s/aston-barclay",
+      "status": 200,
+      "final_url": "https://background-studio-jv.mah-malik-0485.chatgpt.site/sl/s/aston-barclay/",
+      "bytes": 53230,
+      "same_public_origin": true,
+      "title_matches": true,
+      "passed": true
+    },
+    {
+      "path": "/studio/app.js",
+      "status": 200,
+      "final_url": "https://background-studio-jv.mah-malik-0485.chatgpt.site/studio/app.js",
+      "bytes": 11090,
+      "same_public_origin": true,
+      "matches_local_bytes": true,
+      "passed": true
+    },
+    {
+      "path": "/subprocessors",
+      "status": 200,
+      "final_url": "https://background-studio-jv.mah-malik-0485.chatgpt.site/subprocessors/",
+      "bytes": 44856,
+      "same_public_origin": true,
+      "title_matches": true,
+      "passed": true
+    },
+    {
+      "path": "/upload",
+      "status": 200,
+      "final_url": "https://background-studio-jv.mah-malik-0485.chatgpt.site/upload/",
+      "bytes": 19860,
+      "same_public_origin": true,
+      "title_matches": true,
+      "passed": true
+    }
+  ]
+}

@@ -26,7 +26,7 @@ canvas.onpointerdown=e=>{if(!mode||!current?.result||processing)return;history.p
 $('#download').onclick=()=>{if(!current?.result)return;const prev=original;original=false;render();canvas.toBlob(blob=>{if(!blob)return;const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=current.file.name.replace(/\.[^.]+$/,'')+'-background-removed.png';a.click();setTimeout(()=>URL.revokeObjectURL(url),5000)},'image/png');original=prev;render()};
 
 function removeInWorker(file){return new Promise((resolve,reject)=>{
- const worker=new Worker('/ai-worker.js',{type:'module'});
+ const worker=new Worker('/ai-worker.js?v=b67002c790e4',{type:'module'});
  const timer=setTimeout(()=>finish(Error('The AI job exceeded three minutes. Try a smaller image.')),180000);
  const cancel=document.createElement('button');cancel.textContent='Cancel';cancel.className='text';
  cancel.onclick=()=>finish(Error('Background removal cancelled.'));$('#busy').append(cancel);
