@@ -134,3 +134,13 @@ Photo search now stays in the editor; a nature result was applied visibly behind
 Recovered 28 runtime media assets; disabled reference Hotjar/Snowplow initialization while retaining consent presentation. Content-derived cache versions prevent stale editor scripts. Four client contract tests and six backend contract tests passed. Full locale coverage, every widget, hosted generation/API and account/billing/email services remain incomplete. Cloudflare authentication is still required; backend is prepared, disabled and undeployed.
 
 Version 5 is published successfully. GitHub implementation commit: `cd4f4e40aa55f573c754ba09b9e339528526364e`. Sites and GitHub implementation trees both equal `ecd9d83629338d9ad38144816f3ff656d4001f6a`. All 31 anonymous HTTP checks passed again. Public editor loaded the content-versioned scripts (`33707ee622b4`). See RELEASE_RECEIPT_V5_2026-11-28.json. Final records-only updates do not require another deployment.
+
+
+## Cloudflare connection — December 2, 2026
+
+Owner deployed https://pluckbg.pages.dev/ and https://pluckbg-api.rankintelligence.workers.dev/. Worker health independently returned generation=true, removal=false. The existing Worker initially rejected the Pages origin with JSON403, while the original Sites origin passed. Committed both allowed origins and the owner's enabled generation setting to Wrangler so Git redeployment preserves them.
+
+The Magic background template action now sends only its scene description to the independent Worker, retains the local foreground, and supplies generated preview/full-size backdrops to the existing editor. No uploaded photo is sent. Account/credit gating is removed only from this independent generation action. Paid removal remains disabled. Thirteen contract tests passed. Live generation and post-deployment browser results follow in the Record Register.
+
+Current primary website is Cloudflare Pages. The earlier Sites version is historical and is not automatically updated by Cloudflare Git deployment.
+Live Cloudflare inference passed one prompt-only HTTP test: HTTP200 image/jpeg, 1024x1024, 1055657 bytes. Browser-control startup failed twice; interactive generation/export regression is not claimed. See tests/cloudflare-live.json.

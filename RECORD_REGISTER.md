@@ -211,3 +211,12 @@ Routine command corrections included a shell builtin mismatch and a UTF-8 read c
 | RR-135 | 21:39 server-confirmed | Published version 5 | Deployment appgdep_6b0bba5c9da08191a9f56d88baba6c2d succeeded at 2026-11-29T05:39:28.734605+00:00. Public URL retained. Archive content hash sha256:49b6baf7698a18d223b8a2549d9e4a350b20b5c277a3952bdf00bcbe9ed401f1 |
 | RR-136 | 2026-11-28 | Rechecked public release | 31 anonymous HTTP checks passed, zero failed. Public editor rendered and loaded content-versioned adapter/application scripts 33707ee622b4. Targeted browser inference/export was already verified locally against identical runtime bytes |
 | RR-137 | 2026-11-28 | Repeated static audit and aligned local history | 1910 HTML files, zero missing titles, 99 unresolved targets unchanged. Fetched GitHub main and soft-aligned local checkout while retaining sites-history. Final records and inventory refreshed for documentation-only sync |
+
+
+| ID | Date (PST) | Step / update | Recorded outcome / evidence |
+| --- | --- | --- | --- |
+| RR-138 | 2026-12-02 | Owner deployed Cloudflare Pages and Worker | Pages HTTP200 verified; initial Worker served static site and health404. Owner corrected root to backend/cloudflare; health now generation=true, removal=false |
+| RR-139 | 2026-12-02 | Checked active CORS before connection | Pages origin returned JSON403 Origin is not allowed; original Sites origin passed. Saved both origins and enabled generation to repository Wrangler configuration to survive Git deployments |
+| RR-140 | 2026-12-02 | Connected independent scene generation | Template scene prompt only is POSTed to Worker; photos remain local. Added timeout, in-flight guard, generation result state, preview/full-resolution backgrounds and resource cleanup. Removed reference account/credits gate only from independent Magic generation |
+| RR-141 | 2026-12-02 | Verified client/backend contracts | 13 tests passed: 4 worker/session, 6 backend, 3 generation HTTP contract cases. Patched application and engine syntax passed. Live model and browser checks pending deployment |
+| RR-142 | 2026-12-02 | Tested live provider and recovered packaging failures | One prompt-only HTTP request returned a 1024x1024 JPEG, 1055657 bytes. No uploaded photo sent. Browser control failed twice at startup, so interactive regression remains unverified. Version regeneration hit transient MemoryError then completed on retry; network sandbox identity changed Git ownership, fixed with exact-checkout safe.directory only |

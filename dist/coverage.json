@@ -9754,7 +9754,10 @@
   ],
   "backend": {
     "provider": "Cloudflare Workers + Workers AI",
-    "state": "Prepared, not deployed; saved Cloudflare login expired",
-    "inference_enabled": false
+    "url": "https://pluckbg-api.rankintelligence.workers.dev",
+    "state": "Deployed by owner; generation health enabled. Frontend connection validation recorded in STATUS.md",
+    "inference_enabled": true,
+    "paid_removal_enabled": false,
+    "privacy": "Only template scene descriptions are sent; uploaded images remain on device"
   }
 }

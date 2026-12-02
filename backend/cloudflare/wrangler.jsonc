@@ -4,12 +4,28 @@
   "main": "src/index.mjs",
   "compatibility_date": "2026-11-28",
   "workers_dev": true,
-  "ai": { "binding": "AI" },
-  "durable_objects": { "bindings": [{ "name": "BUDGET", "class_name": "DailyBudget" }] },
-  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["DailyBudget"] }],
+  "ai": {
+    "binding": "AI"
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "BUDGET",
+        "class_name": "DailyBudget"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "DailyBudget"
+      ]
+    }
+  ],
   "vars": {
-    "ALLOWED_ORIGINS": "https://background-studio-jv.mah-malik-0485.chatgpt.site",
-    "ENABLE_HOSTED_INFERENCE": "false",
+    "ALLOWED_ORIGINS": "https://pluckbg.pages.dev,https://background-studio-jv.mah-malik-0485.chatgpt.site",
+    "ENABLE_HOSTED_INFERENCE": "true",
     "ENABLE_PAID_REMOVAL": "false",
     "DAILY_GENERATION_LIMIT": "20",
     "PER_IP_MINUTE_LIMIT": "3"

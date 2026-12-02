@@ -12,7 +12,7 @@ DESTINATION = ROOT / "FILE_REGISTER.json"
 
 def main() -> None:
     result = subprocess.run(
-        ["git", "ls-files", "--cached", "--others", "--exclude-standard", "-z"],
+        ["git", "-c", "safe.directory="+str(ROOT), "ls-files", "--cached", "--others", "--exclude-standard", "-z"],
         cwd=ROOT, check=True, stdout=subprocess.PIPE,
     )
     paths = sorted(set(filter(None, result.stdout.decode("utf-8").split("\0"))))

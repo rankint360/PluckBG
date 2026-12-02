@@ -7,7 +7,7 @@ for name in ('engine.js','studio/app.js'):
     path=ROOT/'dist'/name;source=path.read_text('utf8')
     updated=re.sub(r'''(["'])/ai-worker\.js(?:\?[^"']*)?(["'])''',lambda m:m[1]+'/ai-worker.js?v='+worker_hash+m[2],source)
     if updated!=source:path.write_text(updated,encoding='utf8')
-VERSION=hashlib.sha256(b''.join((ROOT/'dist'/name).read_bytes() for name in ('engine.js','replica.js','replica.css','ai-worker.js','studio/app.js','_reference/vite/assets/application-796ee0a1.js'))).hexdigest()[:12]
+VERSION=hashlib.sha256(b''.join((ROOT/'dist'/name).read_bytes() for name in ('engine.js','replica.js','replica.css','ai-worker.js','cloudflare-generation.js','studio/app.js','_reference/vite/assets/application-796ee0a1.js'))).hexdigest()[:12]
 changed=0
 for path in [*list((ROOT/'dist').rglob('*.html')),ROOT/'tests/engine-harness.html']:
     source=path.read_bytes().decode('utf8')

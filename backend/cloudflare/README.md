@@ -23,3 +23,8 @@ Provider contracts checked November 28, 2026:
 - [Cloudflare Bria background removal](https://developers.cloudflare.com/ai/models/bria/remove-background/)
 
 Cloudflare packaging dry runs were blocked by Windows ancestor-directory access errors in the CLI bundler, including with `--no-bundle`. Unit/contract tests passed; the Cloudflare build and live deployment are not verified in this environment.
+
+
+## Owner deployment, December 2
+
+The owner deployed the Worker at https://pluckbg-api.rankintelligence.workers.dev and enabled scene generation. Committed vars now preserve generation=true and both Pages/Sites origins; paid hosted removal stays false. This supersedes the initial disabled deployment instructions above. Frontend Magic scene templates use this endpoint and send only scene descriptions. Cloudflare Git deployments run from backend/cloudflare. Review usage settings in wrangler.jsonc before changing the shared quota.

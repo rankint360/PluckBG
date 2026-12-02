@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-02",
+  "worker": "https://pluckbg-api.rankintelligence.workers.dev",
+  "health": {"generation": true, "removal": false},
+  "live_generation": {"status": 200, "content_type": "image/jpeg", "bytes": 1055657, "width": 1024, "height": 1024, "sha256": "edcb9ecf72b06e0b8288735e6c5be399cbd08fe6d3116dddb8ecfc4ad71f18c0", "calls": 1},
+  "scope": "One prompt-only HTTP inference. Interactive editor regression unavailable because browser control failed to start.",
+  "pages_origin_before_repository_fix": 403,
+  "post_deployment_cors": "pending"
+}
