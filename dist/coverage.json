@@ -7489,9 +7489,10 @@
       "source": "https://www.remove.bg/b/black-friday-sale"
     },
     {
-      "path": "/b/blog%2Fb",
+      "path": "/b/blog/b",
       "title": "remove.bg",
-      "source": "https://www.remove.bg/b/blog%2Fb"
+      "source": "https://www.remove.bg/b/blog%2Fb",
+      "source_path": "/b/blog%2Fb"
     },
     {
       "path": "/b/boost-sales-with-ai-optimized-images",
@@ -8682,24 +8683,28 @@
       "source": "https://www.remove.bg/g/giveaways"
     },
     {
-      "path": "/g/giveaways%2FBerlinExpo25",
+      "path": "/g/giveaways/BerlinExpo25",
       "title": "remove.bg",
-      "source": "https://www.remove.bg/g/giveaways%2FBerlinExpo25"
+      "source": "https://www.remove.bg/g/giveaways%2FBerlinExpo25",
+      "source_path": "/g/giveaways%2FBerlinExpo25"
     },
     {
-      "path": "/g/giveaways%2FEGN25",
+      "path": "/g/giveaways/EGN25",
       "title": "remove.bg",
-      "source": "https://www.remove.bg/g/giveaways%2FEGN25"
+      "source": "https://www.remove.bg/g/giveaways%2FEGN25",
+      "source_path": "/g/giveaways%2FEGN25"
     },
     {
-      "path": "/g/giveaways%2FSPOA24",
+      "path": "/g/giveaways/SPOA24",
       "title": "remove.bg",
-      "source": "https://www.remove.bg/g/giveaways%2FSPOA24"
+      "source": "https://www.remove.bg/g/giveaways%2FSPOA24",
+      "source_path": "/g/giveaways%2FSPOA24"
     },
     {
-      "path": "/g/giveaways%2Fsocial-media-giveaway-2024",
+      "path": "/g/giveaways/social-media-giveaway-2024",
       "title": "remove.bg",
-      "source": "https://www.remove.bg/g/giveaways%2Fsocial-media-giveaway-2024"
+      "source": "https://www.remove.bg/g/giveaways%2Fsocial-media-giveaway-2024",
+      "source_path": "/g/giveaways%2Fsocial-media-giveaway-2024"
     },
     {
       "path": "/g/high-volume-solutions",
@@ -9586,7 +9591,7 @@
       "Every individual widget on every captured page",
       "Translated page variants"
     ],
-    "worker_lifecycle_tests": "4 passed: worker lifecycle and session cleanup; mocked contracts",
+    "worker_lifecycle_tests": "7 passed: worker/session lifecycle, lazy HD, generated scene IDs and pending brush layers; mocked contracts",
     "cloudflare_api_tests": "6 passed with mocked provider and storage contracts; no live inference",
     "opaque_image_browser_test": "One opaque JPEG completed local worker inference, editor rendering and valid preview/HD PNG exports; not exhaustive quality validation"
   },
@@ -9759,5 +9764,15 @@
     "inference_enabled": true,
     "paid_removal_enabled": false,
     "privacy": "Only template scene descriptions are sent; uploaded images remain on device"
+  },
+  "route_normalization_2026_12_02": {
+    "/b/blog%2Fb": "/b/blog/b",
+    "/g/giveaways%2FBerlinExpo25": "/g/giveaways/BerlinExpo25",
+    "/g/giveaways%2FEGN25": "/g/giveaways/EGN25",
+    "/g/giveaways%2Fsocial-media-giveaway-2024": "/g/giveaways/social-media-giveaway-2024",
+    "/g/giveaways%2FSPOA24": "/g/giveaways/SPOA24",
+    "/help/help%2Fc": "/help/help/c",
+    "/help/a/help%2Fa": "/help/a/help/a",
+    "/t/change-background%20-%20general%20template": "/t/change-background - general template"
   }
 }

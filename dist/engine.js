@@ -21,7 +21,7 @@ function removeLocal(file){
  const next=aiSerial.then(run,run);aiSerial=next.catch(()=>{});return next;
 }
 const makeCanvas=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c};
-async function alreadyCutOut(file){const im=await bitmap(file),c=makeCanvas(48,48),cx=c.getContext('2d');cx.drawImage(im,0,0,48,48);im.close();const d=cx.getImageData(0,0,48,48).data;let clear=0,border=0,n=0;for(let i=0;i<48*48;i++){if(d[i*4+3]<10)clear++;const x=i%48,y=Math.floor(i/48);if(x===0||y===0||x===47||y===47){n++;if(d[i*4+3]<10)border++}}return clear>48*48*.2&&border/n>.7}
+async function alreadyCutOut(file){if(file.type==='image/jpeg')return false;const im=await bitmap(file),c=makeCanvas(48,48),cx=c.getContext('2d');cx.drawImage(im,0,0,48,48);im.close();const d=cx.getImageData(0,0,48,48).data;let clear=0,border=0,n=0;for(let i=0;i<48*48;i++){if(d[i*4+3]<10)clear++;const x=i%48,y=Math.floor(i/48);if(x===0||y===0||x===47||y===47){n++;if(d[i*4+3]<10)border++}}return clear>48*48*.2&&border/n>.7}
 const blob=c=>new Promise(r=>c.toBlob(r,'image/png'));
 const bitmap=async src=>createImageBitmap(src instanceof Blob?src:await(await fetch(src)).blob());
 function progress(text){let e=document.getElementById('replica-ai-progress');if(!text){e?.remove();return}if(!e){e=document.createElement('div');e.id='replica-ai-progress';e.setAttribute('role','status');e.style.cssText='position:fixed;top:80px;left:50%;transform:translateX(-50%);z-index:200000;background:#fff;padding:12px 22px;border:1px solid #ddd;border-radius:24px;box-shadow:0 3px 20px #0002;font:14px Arial';const label=document.createElement('span');label.className='message';const cancel=document.createElement('button');cancel.type='button';cancel.textContent='Cancel';cancel.style.cssText='margin-left:16px;border:0;background:transparent;color:#0875e9;cursor:pointer';cancel.onclick=()=>window.dispatchEvent(new Event('replica-cancel-ai'));e.append(label,cancel);document.body.append(e)}e.querySelector('.message').textContent=text}
@@ -36,7 +36,15 @@ if(typeof JSZip==='function'){
  zipUrl=URL.createObjectURL(await zip.generateAsync({type:'blob',mimeType:'application/zip'}));
 }
 im.close();return{url:zipUrl||URL.createObjectURL(result),zipUrl,layers:{foreground:{blob:result,colorBytes,alphaBlob:alpha,alphaBytes},shadow:{blob:shadowBlob,colorBytes:null,alphaBlob:null,alphaBytes:null},semiTransparency:{blob:null,colorBytes:null,alphaBlob:null,alphaBytes:null}}}}
-window.replicaExtractLayers=async(p,key)=>{if(key==='magicBackgroundPreviewResult'||key==='magicBackgroundHdResult'){p[key]=key==='magicBackgroundHdResult'?p.hdResult:p.previewResult;return p;}if(p[key]?.layers)return p;const r=records.get(p.meta.id);if(r?.image?.[key]?.layers){p[key]=r.image[key];return p}return null};
+window.replicaExtractLayers=async(p,key)=>{
+ if(key==='magicBackgroundPreviewResult'||key==='magicBackgroundHdResult'){p[key]=key==='magicBackgroundHdResult'?p.hdResult:p.previewResult;return p}
+ if(p[key]?.layers)return p;
+ const record=records.get(p.meta.id);
+ if(String(key).startsWith('magicBrush')&&record?.brushPromise){const next=await record.brushPromise;p[key]=next[key];return p}
+ if(record?.image?.[key]?.layers){p[key]=record.image[key];return p}
+ if(String(key).startsWith('magicBrush')&&p[key]?.state==='ready'){p[key]={...p.previewResult};return p}
+ return null;
+};
 async function resizedBlob(source,width,height){
  const image=await bitmap(source);
  if(image.width===width&&image.height===height){image.close();return source}
@@ -46,7 +54,11 @@ async function processImage(g,JSZip){
  try{
   progress('Loading independent AI…');let file=g.original.file;
   if(!file){const response=await fetch(g.original.url);if(!response.ok)throw Error('Image source returned HTTP '+response.status);file=await response.blob()}
-  const image=await bitmap(file),width=image.width,height=image.height;image.close();
+  if(!/^image\/(png|jpeg|webp)$/i.test(file.type))throw Error('Choose a PNG, JPEG or WebP image.');
+  if(file.size>22*1024*1024)throw Error('Choose an image under 22 MB.');
+  const image=await bitmap(file);let width=image.width,height=image.height;
+  const limited=window.matchMedia?.('(max-width: 768px)')?.matches||(globalThis.navigator?.deviceMemory&&navigator.deviceMemory<=4),maxPixels=(limited?4:8)*1000000;
+  if(width*height>maxPixels){const scale=Math.sqrt(maxPixels/(width*height));width=Math.max(1,Math.round(width*scale));height=Math.max(1,Math.round(height*scale));const resized=makeCanvas(width,height);resized.getContext('2d').drawImage(image,0,0,width,height);file=await blob(resized);window.replicaImageNotice?.('For reliable editing on this device, this large image was resized to '+width+' × '+height+' pixels.');}image.close();
   const scale=Math.min(1,Math.sqrt(250000/(width*height)));
   const previewWidth=Math.max(1,Math.min(width,Math.round(Number(g.meta.previewWidth)||width*scale)));
   const previewHeight=Math.max(1,Math.min(height,Math.round(Number(g.meta.previewHeight)||height*scale)));
@@ -56,21 +68,21 @@ async function processImage(g,JSZip){
   const previewOriginal=URL.createObjectURL(await resizedBlob(file,previewWidth,previewHeight));
   const previewCutout=await resizedBlob(cutout,previewWidth,previewHeight);
   const preview=await packageLayers(previewCutout,previewOriginal,JSZip);
-  const full=previewWidth===width&&previewHeight===height?preview:await packageLayers(cutout,original,JSZip);
+  // Full-resolution layers are prepared only when requested for download.
   const shared={state:'finished',name:(g.original.fileName||'image').replace(/\.[^.]+$/,''),orderedAt:new Date(),rated:false,contributed:false,nextFetchIn:0};
   const id=crypto.randomUUID();
   const next={...g,meta:{...g.meta,id,self:'/',preview:previewOriginal,livePreview:previewOriginal,foregroundType:'other',modelsVersion:'IMG.LY-isnet-quint8',previewWidth,previewHeight,hdWidth:width,hdHeight:height,fullWidth:width,fullHeight:height,fullAvailable:true,orientation:width>height?'landscape':'portrait',has_no_foreground:false,ai_brush_iterations:{},ai_brush_processing_full_count:0},
    original:{state:'finished',url:original},
    previewResult:{...shared,url:preview.zipUrl||preview.url,layers:preview.layers},
-   hdResult:{...shared,url:full.zipUrl||full.url,layers:full.layers},
+   hdResult:{...shared,state:'ready'},
    magicBrushPreviewResult:{state:'ready'},magicBrushHdResult:{state:'ready'},magicBackgroundResults:new Map()};
-  records.set(id,{image:next,cutout,original,previewOriginal,previewWidth,previewHeight,urls:new Set([original,previewOriginal,preview.url,preview.zipUrl,full.url,full.zipUrl].filter(Boolean))});return next;
+  records.set(id,{image:next,cutout,original,previewOriginal,previewWidth,previewHeight,urls:new Set([original,previewOriginal,preview.url,preview.zipUrl].filter(Boolean)),JSZip,shared});return next;
  }catch(error){console.error(error);return{...g,original:{state:'error',code:'upload_error.processing',message:'Independent AI could not finish. Check your connection and try again. '+error.message}}}
  finally{progress('')}
 }
 async function brush(g,mask,color,alpha,alphaUrl,action,iteration,enabled,JSZip){const rec=records.get(g.meta.id);if(!rec)throw Error('Image not found');const base=await bitmap(rec.cutout),src=await bitmap(rec.original),m=await bitmap(mask);const c=makeCanvas(base.width,base.height),cx=c.getContext('2d');cx.drawImage(base,0,0);const mc=makeCanvas(c.width,c.height),mx=mc.getContext('2d');mx.drawImage(m,0,0,c.width,c.height);const md=mx.getImageData(0,0,c.width,c.height).data;const oc=makeCanvas(c.width,c.height),ox=oc.getContext('2d');ox.drawImage(src,0,0,c.width,c.height);const orig=ox.getImageData(0,0,c.width,c.height).data;const d=cx.getImageData(0,0,c.width,c.height);for(let i=0;i<d.data.length;i+=4){const amount=md[i+3]/255;if(!amount)continue;if(action==='erase')d.data[i+3]=Math.round(d.data[i+3]*(1-amount));else{d.data[i]=orig[i];d.data[i+1]=orig[i+1];d.data[i+2]=orig[i+2];d.data[i+3]=Math.round(d.data[i+3]+(255-d.data[i+3])*amount)}}cx.putImageData(d,0,0);rec.cutout=await blob(c);const packed=await packageLayers(await resizedBlob(rec.cutout,rec.previewWidth,rec.previewHeight),rec.previewOriginal,JSZip),full=await packageLayers(rec.cutout,rec.original,JSZip);const url=packed.zipUrl||packed.url,hdUrl=full.zipUrl||full.url;for(const value of [packed.url,packed.zipUrl,full.url,full.zipUrl])if(value)rec.urls.add(value);const iid=iteration||crypto.randomUUID();const result={state:'finished',url,layers:packed.layers,iterationId:iid,nextFetchIn:0};const next={...g,meta:{...g.meta,ai_brush_iterations:{...g.meta.ai_brush_iterations,[iid]:{preview:url,hd:hdUrl}},ai_brush_last_iteration:iid},magicBrushPreviewResult:result,magicBrushHdResult:{...result,url:hdUrl,layers:full.layers}};rec.image=next;return next}
 let catalogPromise,magicPromise;const catalog=()=>catalogPromise ||= fetch('/background-catalog.json').then(r=>r.json());
-window.installReplicaEngine=({Client,JSZip})=>{Client.uploadImage=g=>processImage(g,JSZip);Client.allImages=async()=>[...records.values()].map(record=>record.image);Client.getImage=async id=>records.get(id)?.image;Client.deleteImage=async g=>{const record=records.get(g.meta.id);record?.urls?.forEach(url=>URL.revokeObjectURL(url));records.delete(g.meta.id)};Client.processHd=async g=>g;Client.rateImage=async()=>{window.replicaServiceDialog?.('No image is sent for training or feedback. This independent replica processes your image on this device.');return false};Client.enqueueMagicBrush=(...args)=>brush(...args,JSZip);Client.enqueueMagicBrushHd=async g=>records.get(g.meta.id)?.image||g;Client.fetchBackgroundCollections=async()=>(await catalog()).collections;Client.fetchBackgrounds=async({searchTerm='',page=1}={})=>{const c=await catalog(),term=searchTerm.toLowerCase();const ids=c.collections.filter(x=>x.title.toLowerCase().includes(term)).map(x=>x.id);const all=ids.length?ids.flatMap(id=>c.photos[id]||[]):Object.values(c.photos).flat().filter(p=>p.url.toLowerCase().includes(term));const unique=[...new Map(all.map(p=>[p.src.original,p])).values()];return unique.slice((page-1)*30,page*30)};Client.fetchBackgroundsByCollection=async({collection,page=1})=>page>1?[]:(await catalog()).photos[collection]||[];Client.fetchMagicBackgroundsTemplates=async()=>magicPromise ||= fetch('/magic-templates.json').then(r=>r.json());Client.enqueueMagicBackground=(g,templateId,iterationId)=>generateBackground(g,templateId,iterationId);Client.enqueueMagicBackgroundHd=async g=>records.get(g.meta.id)?.image||g;Client.enqueueMagicBackgroundForegroundHd=async id=>records.get(id)?.image;window.ReplicaOriginal={Client};};
+window.installReplicaEngine=({Client,JSZip})=>{Client.uploadImage=g=>processImage(g,JSZip);Client.allImages=async()=>[...records.values()].map(record=>record.image);Client.getImage=async id=>records.get(id)?.image;Client.deleteImage=async g=>{const record=records.get(g.meta.id);record?.urls?.forEach(url=>URL.revokeObjectURL(url));records.delete(g.meta.id)};Client.processHd=async g=>ensureHd(recordForImage(g));Client.rateImage=async()=>{window.replicaServiceDialog?.('No image is sent for training or feedback. This independent replica processes your image on this device.');return false};Client.enqueueMagicBrush=(...args)=>{const record=recordForImage(args[0]);if(record.brushPromise)return record.brushPromise;const pending=brush(...args,JSZip).catch(error=>{const image={...record.image,magicBrushPreviewResult:{state:'error',code:'other',message:'Brush processing failed. Please retry. '+error.message,layers:record.image.previewResult.layers}};record.image=image;return image});record.brushPromise=pending;return pending.finally(()=>{record.brushPromise=null})};Client.enqueueMagicBrushHd=async g=>records.get(g.meta.id)?.image||g;Client.fetchBackgroundCollections=async()=>(await catalog()).collections;Client.fetchBackgrounds=async({searchTerm='',page=1}={})=>{const c=await catalog(),term=searchTerm.toLowerCase();const ids=c.collections.filter(x=>x.title.toLowerCase().includes(term)).map(x=>x.id);const all=ids.length?ids.flatMap(id=>c.photos[id]||[]):Object.values(c.photos).flat().filter(p=>p.url.toLowerCase().includes(term));const unique=[...new Map(all.map(p=>[p.src.original,p])).values()];return unique.slice((page-1)*30,page*30)};Client.fetchBackgroundsByCollection=async({collection,page=1})=>page>1?[]:(await catalog()).photos[collection]||[];Client.fetchMagicBackgroundsTemplates=async()=>magicPromise ||= fetch('/magic-templates.json').then(r=>r.json());Client.enqueueMagicBackground=(g,templateId,iterationId)=>generateBackground(g,templateId,iterationId);Client.enqueueMagicBackgroundHd=async(g,id)=>{const rec=recordForImage(g),image=await ensureHd(rec);const result=image.magicBackgroundResults.get(id);if(!result)throw Error('Generated scene is no longer available.');result.foregroundHdResult=image.hdResult;return image};Client.enqueueMagicBackgroundForegroundHd=async id=>ensureHd(recordForImage(id));window.ReplicaOriginal={Client};};
 
 async function generateBackground(g,templateId,iterationId){
  const record=records.get(g.meta.id);if(!record)throw Error('Upload an image before generating a background.');
@@ -97,3 +109,24 @@ async function generateBackground(g,templateId,iterationId){
  }catch(error){if(error.name==='AbortError')throw Error('Background generation timed out. Please try again.');throw error}
  finally{clearTimeout(timer);record.generating=false}
 }
+
+function recordForImage(image){
+ const id=typeof image==='string'?image:image?.meta?.id;
+ const direct=records.get(id);if(direct)return direct;
+ for(const record of records.values())if(record.image.magicBackgroundResults?.has(id))return record;
+ throw Error('This image is no longer available. Upload it again.');
+}
+async function ensureHd(record){
+ if(record.image.hdResult?.state==='finished')return record.image;
+ if(record.hdPromise)return record.hdPromise;
+ record.hdPromise=(async()=>{const full=await packageLayers(record.cutout,record.original,record.JSZip);for(const url of [full.url,full.zipUrl])if(url)record.urls.add(url);record.image={...record.image,hdResult:{...record.shared,state:'finished',url:full.zipUrl||full.url,layers:full.layers}};return record.image;})();
+ try{return await record.hdPromise}finally{record.hdPromise=null}
+}
+
+// Export only brush strokes; a full rendered stage also contains opaque background pixels.
+window.replicaCreateBrushMask=async(image,lines,settings,magic)=>{
+ const canvas=makeCanvas(image.meta.previewWidth,image.meta.previewHeight),context=canvas.getContext('2d');
+ context.strokeStyle='#fff';context.fillStyle='#fff';context.lineCap='round';context.lineJoin='round';context.lineWidth=Number(magic?settings.magicBrushSize:settings.brushSize)||10;
+ for(const line of lines){const points=(line.points||[]).filter(p=>Number.isFinite(p.x)&&Number.isFinite(p.y));if(!points.length)continue;context.beginPath();context.moveTo(points[0].x,points[0].y);if(points.length===1){context.arc(points[0].x,points[0].y,context.lineWidth/2,0,Math.PI*2);context.fill()}else{for(const point of points.slice(1))context.lineTo(point.x,point.y);context.stroke()}}
+ return blob(canvas);
+};

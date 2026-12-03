@@ -78,5 +78,19 @@
     "browser_generation_and_subject": "passed with synthetic fixture",
     "generated_png_export": "unverified: browser download automation expired",
     "report": "tests/cloudflare-live.json"
+  },
+  "quality_audit_2026_12_02": {
+    "contracts": {
+      "passed": 16,
+      "failed": 0
+    },
+    "reports": [
+      "quality-audit.json",
+      "static-audit.json",
+      "public-routes.json",
+      "zip-dependency.json"
+    ],
+    "browser": "Desktop and 390px PNG decoded previews; full editor erase/restore; isolated ZIP/brush pixel roundtrip. No physical device or OS download persistence claim.",
+    "publication": "Pending postdeployment verification"
   }
 }

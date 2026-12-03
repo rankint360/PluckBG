@@ -1,0 +1,11 @@
+# PluckBG quality audit — 2026-12-02
+
+Scope: all static HTML files and local links; automated editor/backend contracts; representative desktop and 390px browser editor/page checks. Publication results are recorded in STATUS.md and tests/public-routes.json.
+
+Repaired: persistent PNG save preview/link; Safari fallback; generated-scene HD lookup; failed-HD retry loop; deferred HD allocation; 4MP mobile/8MP desktop processing budgets; explicit brush masks and pending-layer handling; official JSZip3.10.2; phone toolbar notice overlap; stale shutdown banner; broken localized/encoded paths; descriptions, canonical/social metadata; image lazy loading/decoding; video preload; cache headers; sitemap/robots; independent API and service-status documentation.
+
+Evidence: 16 contract tests; synthetic browser ZIP/brush test (10000 -> 8804 -> 10000 visible pixels); full editor erase/restore; desktop Max PNG200x200/1659bytes and mobile background Max PNG200x200/1671bytes with decoded preview and Save PNG link. Real OS download persistence was not observed. Earlier release separately verified opaque AI removal and live generated composition; these are not exhaustive image quality tests.
+
+Baseline:1910 HTML,1574 missing descriptions,1910 invalid/missing canonicals,1889 relative/foreign Open Graph URLs,99 missing local targets.1911 public HEAD requests:1901 HTTP200,10 HTTP404. Eight encoded paths repaired; two new documentation routes await publication. Baseline median0.563s/p950.86s measures HTTP HEAD only, not page rendering or Core Web Vitals.
+
+Limits: reference account/billing/email/native integrations and private API are not connected. Hosted removal remains disabled; device AI downloads external models. Generation has provider/daily quota limits. Captured reference legal/pricing content is archived and noindex. Seven source-unavailable pages and incomplete localization remain explicit. Representative viewport tests do not establish every physical device/browser or every widget. No Lighthouse/Core Web Vitals certification is claimed.

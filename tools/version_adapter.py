@@ -19,5 +19,6 @@ for path in [*list((ROOT/'dist').rglob('*.html')),ROOT/'tests/engine-harness.htm
         updated=re.sub(r'(<script\b[^>]*src=[\"\'])(?:/studio/)?app\.js(?:\?[^\"\']*)?([\"\'])',lambda m:m[1]+'app.js?v='+VERSION+m[2],updated)
     updated=re.sub(r'''<meta\b[^>]*\bproperty=["']snowplow["'][^>]*>''','<meta property="snowplow" content=\'{"enabled":false,"custom_events_enabled":false}\'>',updated,flags=re.I)
     updated=re.sub(r'("hotjarEnabled"\s*:\s*)true',r'\1false',updated)
-    if updated!=source:path.write_bytes(updated.encode('utf8'));changed+=1
+    if updated!=source:
+        pending=path.with_suffix('.html.pending');pending.write_bytes(updated.encode('utf8'));pending.replace(path);changed+=1
 print(f'Versioned adapter references in {changed} HTML files')

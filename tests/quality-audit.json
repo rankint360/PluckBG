@@ -1,0 +1,62 @@
+{
+  "scope": "All static HTML metadata/media; not an exhaustive interactive widget/browser audit",
+  "html_pages": 1912,
+  "issues": {},
+  "examples": {},
+  "totals": {
+    "images": 5972,
+    "lazy_images": 2150,
+    "html_bytes": 148896833
+  },
+  "duplicate_title_groups": 36,
+  "largest_assets": [
+    {
+      "path": "_reference/assets/api-docs/example-tiger-9e6b2856e0b8c62af1e4c1a2b7b7d759f4653c7ba1f8f8e9b9fcc92edd25338a.png",
+      "bytes": 6731926
+    },
+    {
+      "path": "_reference/assets/enterprise/enterprise_compressed-0b6d0d193206d84df5327fbfcf467e8981f8c890f59b692e463adfd4bacf6f78.mp4",
+      "bytes": 6552539
+    },
+    {
+      "path": "_reference/assets/api-docs/example-tiger-512675bb89935ab63898cfc224e9373656be38f19fa59509cc3a580c3850db4b.webp",
+      "bytes": 5885026
+    },
+    {
+      "path": "_reference/vite/assets/application-796ee0a1.js",
+      "bytes": 3145121
+    },
+    {
+      "path": "_reference/assets/api-docs/example-tiger-ea002b3b176b23e988a97e33dffa25960a19529bb0adcb5c75a96dbab189e7b3.zip",
+      "bytes": 2489246
+    },
+    {
+      "path": "vite/assets/canva_pro_plan-044adb7e.mp4",
+      "bytes": 1737116
+    },
+    {
+      "path": "_reference/assets/api-docs/example-tiger-color-ed5f90da1ab8a94dbba5986580d7e76cde84b2b1ce6d44de2d86d186658e7332.jpg",
+      "bytes": 1449343
+    },
+    {
+      "path": "background-catalog.json",
+      "bytes": 1168715
+    },
+    {
+      "path": "_reference/assets/enterprise/comparison/APPs-enterprise-stunning-quality-461809ebdf95681e3cda6334eb16e4c57ceae4646dd4c8416159200103d79ffc.png",
+      "bytes": 1110540
+    },
+    {
+      "path": "_reference/assets/about/group-19aeb8430e437b96559e3a1e99624601e80eb22e5e3384b221a82638b0e327be.jpg",
+      "bytes": 1074185
+    },
+    {
+      "path": "_reference/assets/enterprise/comparison/CARS-enterprise-stunning-quality-2b08f20ea0ad229d79b3fc6aadab9a62760e3b7c7dfef1c6491ac33f2947193b.png",
+      "bytes": 1061794
+    },
+    {
+      "path": "_reference/assets/api-docs/example-tiger-d82d433bc9f0867381c7dd43d3042a3d86de34fd58b9fb4ed082bbcd5ccf10c3.jpg",
+      "bytes": 1043133
+    }
+  ]
+}

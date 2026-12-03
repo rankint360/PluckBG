@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Independent AI Background API | PluckBG</title><link rel="stylesheet" href="/replica.css?v=aa586dfeb573">
+<meta name="description" content="Independent AI Background API. Explore this page on PluckBG, an independent browser image editor.">
+<meta name="robots" content="index,follow">
+<meta name="author" content="PluckBG">
+<meta name="application-name" content="PluckBG">
+<meta property="og:title" content="Independent AI Background API | PluckBG">
+<meta property="og:description" content="Independent AI Background API. Explore this page on PluckBG, an independent browser image editor.">
+<meta property="og:url" content="https://pluckbg.pages.dev/api-independent/">
+<meta property="og:site_name" content="PluckBG">
+<meta name="twitter:title" content="Independent AI Background API | PluckBG">
+<meta name="twitter:description" content="Independent AI Background API. Explore this page on PluckBG, an independent browser image editor.">
+<meta name="twitter:url" content="https://pluckbg.pages.dev/api-independent/">
+<link rel="canonical" href="https://pluckbg.pages.dev/api-independent/">
+</head><body><main class="replica-directory"><a href="/">PluckBG</a> · <a href="/upload/">Image editor</a> · <a href="/service-status/">Service status</a><h1>Independent background API</h1><p>Generate a background from a scene description with the PluckBG Cloudflare API. No account or API key is required. A shared daily quota and per-IP rate limit apply. This is a separate service from remove.bg.</p><h2>Generate a scene</h2><pre><code>curl https://pluckbg-api.rankintelligence.workers.dev/v1/background \
+  -H "Content-Type: application/json" \
+  --data '{"prompt":"An empty forest in soft daylight, no people"}' \
+  --output background.jpg</code></pre><p>The response is a JPEG. Send a JSON prompt containing 1–2048 characters. The API receives the scene description, not your uploaded photo.</p><h2>Responses</h2><table><thead><tr><th>Status</th><th>Meaning</th></tr></thead><tbody><tr><td>200</td><td>Generated image</td></tr><tr><td>400</td><td>Invalid prompt</td></tr><tr><td>403</td><td>Browser origin is not allowed</td></tr><tr><td>429</td><td>Shared or per-IP usage limit reached</td></tr><tr><td>502/503</td><td>Provider unavailable or feature disabled</td></tr></tbody></table><h2>Remove an image background</h2><p>Use the <a href="/upload/">browser editor</a> to remove backgrounds on your device. Paid server-side removal is currently disabled. The reference API examples elsewhere in this archive describe the original provider and do not apply to this endpoint.</p><p><a href="/replica-coverage/">Coverage and limitations</a></p></main></body></html>

@@ -33,3 +33,24 @@ test('session image listing and deletion preserve the client contract',async()=>
  const images=await Client.allImages();assert.equal(images.length,1);assert.equal(images[0].meta.id,'fixture');
  await Client.deleteImage(images[0]);assert.equal((await Client.allImages()).length,0);assert.deepEqual(s.revoked,['blob:fixture']);
 });
+test('full-resolution preparation is shared by concurrent export requests',async()=>{
+ const s=setup();class Client{};s.window.installReplicaEngine({Client,JSZip:{}});
+ vm.runInContext("var hdCalls=0; packageLayers=async()=>{hdCalls++;await Promise.resolve();return {url:'blob:hd',layers:{foreground:{blob:'pixels'}}}};records.set('photo',{image:{meta:{id:'photo'},hdResult:{state:'ready'},magicBackgroundResults:new Map()},urls:new Set(),shared:{name:'photo'}})",s.context);
+ const image=await Client.getImage('photo');assert.equal(vm.runInContext('hdCalls',s.context),0);
+ const [a,b]=await Promise.all([Client.processHd(image),Client.processHd(image)]);
+ assert.equal(a.hdResult.state,'finished');assert.equal(a.hdResult.url,'blob:hd');assert.equal(b,a);assert.equal(vm.runInContext('hdCalls',s.context),1);
+});
+test('generation ids resolve to their source image for HD export',async()=>{
+ const s=setup();class Client{};s.window.installReplicaEngine({Client,JSZip:{}});
+ vm.runInContext("records.set('photo',{image:{meta:{id:'photo'},hdResult:{state:'finished',name:'photo',layers:{}},magicBackgroundResults:new Map([['scene',{magicBackgroundHdResult:{state:'finished'}}]])},urls:new Set()})",s.context);
+ const image=await Client.enqueueMagicBackgroundForegroundHd('scene');assert.equal(image.meta.id,'photo');
+ const result=await Client.enqueueMagicBackgroundHd(image,'scene');assert.equal(result.magicBackgroundResults.get('scene').foregroundHdResult.state,'finished');
+ await assert.rejects(Client.enqueueMagicBackgroundForegroundHd('missing'),/no longer available/);
+});
+test('rendering a pending brush waits for local layers instead of requesting a private ZIP',async()=>{
+ const s=setup();
+ vm.runInContext("var finishBrush;var waiting=new Promise(r=>finishBrush=r);var source={meta:{id:'photo'},previewResult:{state:'finished',layers:{foreground:{blob:'original'}}},magicBrushPreviewResult:{state:'processing'}};records.set('photo',{image:source,brushPromise:waiting})",s.context);
+ const result=vm.runInContext("window.replicaExtractLayers(source,'magicBrushPreviewResult')",s.context);let settled=false;result.then(()=>settled=true);await tick();assert.equal(settled,false);
+ vm.runInContext("finishBrush({magicBrushPreviewResult:{state:'finished',layers:{foreground:{blob:'edited'}}}})",s.context);
+ const image=await result;assert.equal(image.magicBrushPreviewResult.layers.foreground.blob,'edited');
+});
