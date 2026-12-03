@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-03",
+  "commit": "6ef100ff30a6e49e9d9618f67ba3265e3d6e36dc",
+  "run_id": 47144393077,
+  "passed": 55,
+  "failed": 4,
+  "skipped": 7,
+  "browsers": [
+    {
+      "project": "chromium-desktop",
+      "engine": "chromium",
+      "version": "159.0.8154.6",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      }
+    },
+    {
+      "project": "chromium-phone",
+      "engine": "chromium",
+      "version": "159.0.8154.6",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "project": "firefox-desktop",
+      "engine": "firefox",
+      "version": "159.0",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      }
+    },
+    {
+      "project": "firefox-desktop",
+      "engine": "firefox",
+      "version": "159.0",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      }
+    },
+    {
+      "project": "firefox-phone",
+      "engine": "firefox",
+      "version": "159.0",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "project": "firefox-phone",
+      "engine": "firefox",
+      "version": "159.0",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "project": "webkit-desktop",
+      "engine": "webkit",
+      "version": "27.2",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      }
+    },
+    {
+      "project": "webkit-phone",
+      "engine": "webkit",
+      "version": "27.2",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "project": "webkit-phone",
+      "engine": "webkit",
+      "version": "27.2",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    }
+  ],
+  "opaque_inference": [
+    {
+      "project": "chromium-desktop",
+      "width": 512,
+      "height": 512,
+      "bytes": 298635,
+      "visible": 118574,
+      "transparent": 143570,
+      "colored": 116377,
+      "scope": "Actual client worker/IMG.LY inference on one bounded opaque JPEG, not comprehensive segmentation quality"
+    },
+    {
+      "project": "webkit-desktop",
+      "width": 512,
+      "height": 512,
+      "bytes": 265710,
+      "visible": 118574,
+      "transparent": 143570,
+      "colored": 116125,
+      "scope": "Actual client worker/IMG.LY inference on one bounded opaque JPEG, not comprehensive segmentation quality"
+    }
+  ],
+  "interaction_samples": [
+    {
+      "project": "chromium-desktop",
+      "supported": true,
+      "events": [
+        {
+          "name": "pointerdown",
+          "duration": 56,
+          "interactionId": 9726
+        },
+        {
+          "name": "pointerup",
+          "duration": 56,
+          "interactionId": 9726
+        },
+        {
+          "name": "click",
+          "duration": 56,
+          "interactionId": 9726
+        },
+        {
+          "name": "pointerdown",
+          "duration": 80,
+          "interactionId": 9733
+        },
+        {
+          "name": "pointerup",
+          "duration": 80,
+          "interactionId": 9733
+        },
+        {
+          "name": "click",
+          "duration": 80,
+          "interactionId": 9733
+        }
+      ],
+      "max_observed_ms": 80,
+      "scope": "Small scripted studio interaction sample with16ms threshold, not field INP or complete session responsiveness"
+    },
+    {
+      "project": "chromium-phone",
+      "supported": true,
+      "events": [
+        {
+          "name": "pointerdown",
+          "duration": 48,
+          "interactionId": 5006
+        },
+        {
+          "name": "pointerup",
+          "duration": 48,
+          "interactionId": 5006
+        },
+        {
+          "name": "click",
+          "duration": 48,
+          "interactionId": 5006
+        },
+        {
+          "name": "pointerdown",
+          "duration": 48,
+          "interactionId": 5013
+        },
+        {
+          "name": "pointerup",
+          "duration": 48,
+          "interactionId": 5013
+        },
+        {
+          "name": "click",
+          "duration": 48,
+          "interactionId": 5013
+        }
+      ],
+      "max_observed_ms": 48,
+      "scope": "Small scripted studio interaction sample with16ms threshold, not field INP or complete session responsiveness"
+    }
+  ],
+  "failure": "Deferred uploader startup race; Firefox desktop/phone and WebKit phone had empty editor. Firefox opaque test could not reach inference.",
+  "scope": "Lighthouse budgets passed separately; this browser run is not a full pass. Fix waits on jQuery ready and isolates Vue-owned DOM before import."
+}

@@ -7,8 +7,14 @@ window.replicaEnsureEditor=()=>pending ||= (async()=>{
   await Promise.all([...document.querySelectorAll('link[data-editor-style]')].map(link=>new Promise((resolve,reject)=>{
    link.onload=resolve;link.onerror=()=>reject(Error('Editor styles could not load. Please retry.'));link.rel='stylesheet';link.href=link.dataset.editorStyle;
   })));
+  // The wrapper is owned by a second Vue app. Its initial children must not
+  // become VNodes owned by the outer app before initUploader mounts into it.
+  document.querySelector('.upload-page-wrapper')?.replaceChildren();
   await import(entry);
-  await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
+  // jQuery's queued ready callback initializes the uploader. Frame timing is
+  // not an ordering guarantee across engines and can otherwise double-mount it.
+  await new Promise(resolve=>window.jQuery(()=>resolve()));
+  await new Promise(resolve=>requestAnimationFrame(resolve));
   document.documentElement.removeAttribute('data-pluckbg-boot');
  }catch(error){pending=null;throw error}
  finally{status.remove()}

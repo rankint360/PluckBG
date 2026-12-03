@@ -4,8 +4,8 @@
   "scope": "All tracked and non-ignored new project files, excluding FILE_REGISTER.json itself",
   "self_exclusion_reason": "Avoid a self-referential content hash",
   "byte_preservation": ".gitattributes disables line-ending conversion",
-  "file_count": 2145,
-  "total_bytes": 200081085,
+  "file_count": 2151,
+  "total_bytes": 200128487,
   "files": [
     {
       "path": ".gitattributes",
@@ -56,6 +56,14 @@
       "category": "project-support"
     },
     {
+      "path": "CACHE_VERSIONS.json",
+      "size_bytes": 1393,
+      "sha256": "64dec20b1c9e0ba743d13aaa381b94d106f71b8071b1bc340340b60992b86fc1",
+      "git_blob_sha1": "30b41c458a602771a5bca95495390caa1be0578e",
+      "encoding": "utf-8",
+      "category": "project-support"
+    },
+    {
       "path": "GITHUB_SYNC_RECEIPT.json",
       "size_bytes": 17169,
       "sha256": "d136d38cfa5082de952b84f2d014c7ec08c7784f9116c4cf94f3de35556ad944",
@@ -73,9 +81,9 @@
     },
     {
       "path": "RECORD_REGISTER.md",
-      "size_bytes": 44599,
-      "sha256": "34a456bf7a411c51c4b3be6a1cef92b894e69cb54dc2a1a779399e954b42fabc",
-      "git_blob_sha1": "e66646b87dc09f5316eb1e3676534a81a66e1be6",
+      "size_bytes": 45884,
+      "sha256": "9601d6d3e41d25d88096cad0f244469fcff32a740ba619f4347886ce894d894e",
+      "git_blob_sha1": "92b6af64d3f6683e2d1b93d504f47eefc43c0a07",
       "encoding": "utf-8",
       "category": "project-support"
     },
@@ -97,9 +105,9 @@
     },
     {
       "path": "STATUS.md",
-      "size_bytes": 21204,
-      "sha256": "c827c77e3f56a0903cbf8bd48c3f2626d5c319cdf7e931e35434cffde856fc5a",
-      "git_blob_sha1": "3e3512d36015dd953bea1f538a71003f9e8ae6f5",
+      "size_bytes": 21928,
+      "sha256": "f7c13eeb5795be184803626334dbc079776a9aeb7efc172a2a069fbb2b78a159",
+      "git_blob_sha1": "8b14728ad1422f5fabf4d3077c280fc0b9abc10c",
       "encoding": "utf-8",
       "category": "project-support"
     },
@@ -14265,17 +14273,17 @@
     },
     {
       "path": "dist/editor-bootstrap.js",
-      "size_bytes": 1260,
-      "sha256": "0926bcc24ac1303c89b9bf38e8b551272ba09d4e0e1555e27ab229611f88c276",
-      "git_blob_sha1": "a356ce1b514fbd0ffa6133ccaf5e8730fae59961",
+      "size_bytes": 1676,
+      "sha256": "36538f6fb6f4f7bbed97e29e79d31a177e6f3505ec8aedcff3a9683e3eb27646",
+      "git_blob_sha1": "8a116698181be5733a5b5ad3d54efebf58f77746",
       "encoding": "utf-8",
       "category": "website"
     },
     {
       "path": "dist/editor-source.zip",
-      "size_bytes": 70219,
-      "sha256": "67b7f1e26c8ef3df3aa7cba3ec783e84fe5d9753fa08ad41a28fa8937a77e8fa",
-      "git_blob_sha1": "e3228ffd1145828ad0961042548d3b799c11e968",
+      "size_bytes": 70435,
+      "sha256": "d73ed6f6823b48892aa630ad1c5e6fc716582733f53e353c3c22359d7afb9fb5",
+      "git_blob_sha1": "a637fab18497d6f12d03c5addf5c0dd0d16ebc1c",
       "encoding": "binary",
       "category": "website"
     },
@@ -15730,8 +15738,8 @@
     {
       "path": "dist/index.html",
       "size_bytes": 47140,
-      "sha256": "132b4e60f622c8d3a9e1e0e50221635c91124567cd1d3b932064e66d5a19d575",
-      "git_blob_sha1": "9433eca11603b7d0f10a987208ccc49d3c8f3705",
+      "sha256": "e089ed7717003f71556c38685dd0847a35964c963b2915f81e5abac741ade0ba",
+      "git_blob_sha1": "55e40418e2da5c803101dd884cc8dc32ed5f215c",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -16538,8 +16546,8 @@
     {
       "path": "dist/upload/index.html",
       "size_bytes": 20210,
-      "sha256": "26f9a4bae82086b71df0d3c9a82962862d0dd3728185709585a0134fbfd884c8",
-      "git_blob_sha1": "8627420a788e155d12cfc6e8495fe49e418bb841",
+      "sha256": "ef4e1a62a68e0e6a17c4cb7268bd4f37c1d466989980dec48bbb24a4706e4161",
+      "git_blob_sha1": "547166ae6f8af08811beeb118650e7afc06ffef6",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -16840,6 +16848,14 @@
       "category": "project-support"
     },
     {
+      "path": "tests/browser-optimized-attempt.json",
+      "size_bytes": 4564,
+      "sha256": "e13296a2f992082a7bdecc99afd4a8171f5b2078aec2df395c7b083ca9d7156e",
+      "git_blob_sha1": "8b3eb2ecc16128f71e93bbc6166830451123a31f",
+      "encoding": "utf-8",
+      "category": "project-support"
+    },
+    {
       "path": "tests/cloudflare-api.test.mjs",
       "size_bytes": 3562,
       "sha256": "43a5563a0345991ceb9c50f581cbf43d8515c88143a219aa87642c5af09ddf97",
@@ -16865,9 +16881,9 @@
     },
     {
       "path": "tests/deployment-quality.json",
-      "size_bytes": 3549,
-      "sha256": "df85ee389ee677221925696d6f9c4211f414b6af000723024538149d1304b84d",
-      "git_blob_sha1": "8cf91b3a3f70cc8d06f50a091f95575be06059c9",
+      "size_bytes": 5403,
+      "sha256": "721032b1c755b47cecb0e0248e2b649e80dbe21d46863435affca6e00db660d5",
+      "git_blob_sha1": "649e036d1bdb0c4644c02c4f82cbdb791e8f0bbb",
       "encoding": "utf-8",
       "category": "project-support"
     },
@@ -16896,6 +16912,14 @@
       "category": "project-support"
     },
     {
+      "path": "tests/field-core-web-vitals.json",
+      "size_bytes": 710,
+      "sha256": "f1fe326758b97dca43c414de24d279de30f4905ed76fe346935877d41431b55c",
+      "git_blob_sha1": "dbde3561a8b2f908a6a30f3e1894c46bf380d2ba",
+      "encoding": "utf-8",
+      "category": "project-support"
+    },
+    {
       "path": "tests/font-optimization.json",
       "size_bytes": 300,
       "sha256": "8aea414d3edb6c6272cfcd5afec895cc968c44ba10617819bd726c74e87c4ea8",
@@ -16908,6 +16932,14 @@
       "size_bytes": 57922,
       "sha256": "ac65f45aaa4ea04b5ff99aa9c8de46e590ecef3963e15099936704efd135a9ed",
       "git_blob_sha1": "6db75027bf20bb2ad6f28ceb21f32205e54e1eab",
+      "encoding": "utf-8",
+      "category": "project-support"
+    },
+    {
+      "path": "tests/lighthouse-optimized.json",
+      "size_bytes": 29528,
+      "sha256": "c4524db3a0714d7761110bcee94445225bdd5a28687008552aa652f7ffe9ee0d",
+      "git_blob_sha1": "8458f779b74058d896f80d069afad7700de939f0",
       "encoding": "utf-8",
       "category": "project-support"
     },
@@ -16953,9 +16985,9 @@
     },
     {
       "path": "tests/public-routes.json",
-      "size_bytes": 343433,
-      "sha256": "7613d81204adb9cdf289c828b80ba466078479ae62def63ed5150f7078668741",
-      "git_blob_sha1": "f610d4c20612da3b1ea8896745070f3891d7f020",
+      "size_bytes": 348134,
+      "sha256": "4d318c2a5a8ccdd86fc3bd98c50a5f205208f607811aa252a0a148f7114b2cbe",
+      "git_blob_sha1": "3f15cb14c81d942494abb5f96c7d2d2f89fb2383",
       "encoding": "utf-8",
       "category": "project-support"
     },
@@ -17136,6 +17168,14 @@
       "category": "project-support"
     },
     {
+      "path": "tools/retry_public_routes.py",
+      "size_bytes": 1691,
+      "sha256": "5dc3733c0b373156dc6729dcb171a79d7259fe116f9cb604401f6678bec7b02a",
+      "git_blob_sha1": "d775fa691661162fb8369b833c69d6e335fa246c",
+      "encoding": "utf-8",
+      "category": "project-support"
+    },
+    {
       "path": "tools/sanitize_cookie_capture.py",
       "size_bytes": 1423,
       "sha256": "f585461ce61cfb283a0d2c7433c72d5edafd5a8915c5a622043a887289998d4c",
@@ -17161,9 +17201,17 @@
     },
     {
       "path": "tools/version_adapter.py",
-      "size_bytes": 2896,
-      "sha256": "7de69e6bf3a05f85170223f24755fa10954d0d4560170f54d61fb9e815991d18",
-      "git_blob_sha1": "3b9870b25544d9713e9bb6f0c85ace42ddf81eaf",
+      "size_bytes": 187,
+      "sha256": "d24d93c8d65baffa3dc3bd3719752979899b66c88016a42c2d7c26be6b662708",
+      "git_blob_sha1": "ddfe0d945e1e52d1e3fafdfe1867746f9d703fae",
+      "encoding": "utf-8",
+      "category": "project-support"
+    },
+    {
+      "path": "tools/version_assets.py",
+      "size_bytes": 3029,
+      "sha256": "b336bab68e319945a4faffa0af14c10ba391171f791f8c7996e0a5be755f3b4e",
+      "git_blob_sha1": "48da034059778d71876e835dddf8ab6f75a1b2d2",
       "encoding": "utf-8",
       "category": "project-support"
     }

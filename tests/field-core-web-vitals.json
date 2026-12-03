@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-03",
+  "origin": "https://pluckbg.pages.dev",
+  "source": "Google PageSpeed Insights real-user section",
+  "report_url": "https://pagespeed.web.dev/analysis/https-pluckbg-pages-dev/2f3pcidyv3ugionqr9c1kp",
+  "report_displayed_at": "Dec 3, 2026, 8:00:46 AM America/Los_Angeles",
+  "mobile": "No Data",
+  "desktop": "No Data",
+  "field_pass_certified": false,
+  "scope": "Both PageSpeed tabs were inspected through their visible real-user section. No field LCP, INP, CLS or percentile pass is inferred. Lab audits and scripted timings are reported separately.",
+  "api_attempt": "Unauthenticated PageSpeed API returned429; browser report successfully established field-data availability."
+}
