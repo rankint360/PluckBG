@@ -1,8 +1,8 @@
 {
   "date": "2026-12-02",
   "origin": "https://pluckbg.pages.dev",
-  "implementation_commit": "b4e1850f698ee545dd855159e2f19350b682c7e4",
-  "implementation_tree": "c86c8551c5dfd4f4f1c37d3cbcad2f5645c7818f",
+  "implementation_commit": "8baa7813f9d84a8d21aa41a19e3265cd23ada83d",
+  "implementation_tree": "09a90af708884dbc042c15366a50027f56850455",
   "builds": [
     {
       "name": "Cloudflare Pages",
@@ -35,5 +35,31 @@
     "Accounts, billing, email and native/private integrations remain unavailable",
     "No Core Web Vitals or physical-device certification",
     "Prepared PNG pixels verified; OS download persistence not verified"
-  ]
+  ],
+  "audit_implementation_commit": "b4e1850f698ee545dd855159e2f19350b682c7e4",
+  "verified_again_on": "2026-12-03",
+  "public_desktop_removal_export": {
+    "width": 1152,
+    "height": 1440,
+    "bytes": 699697,
+    "mime": "image/png",
+    "subject_retained": true,
+    "console_errors": 0,
+    "scope": "Public opaque sample; decoded export preview and persistent Save PNG link; OS file persistence not verified"
+  },
+  "public_phone_removal_export": {
+    "date": "2026-12-03",
+    "viewport_width": 390,
+    "scroll_width": 390,
+    "notice_display": "none",
+    "download_menu_opened_without_dismissal": true,
+    "width": 960,
+    "height": 1440,
+    "bytes": 1688108,
+    "mime": "image/png",
+    "subject_retained": true,
+    "console_errors": 0,
+    "scope": "Browser viewport test; decoded PNG preview; not physical-device certification or OS file persistence"
+  },
+  "public_route_scope": "1911 routes checked on b4e1850; follow-up changes only stylesheet selector and cache query versions, no route paths changed"
 }

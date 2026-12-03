@@ -91,6 +91,6 @@
       "zip-dependency.json"
     ],
     "browser": "Desktop and 390px PNG decoded previews; full editor erase/restore; isolated ZIP/brush pixel roundtrip. No physical device or OS download persistence claim.",
-    "publication": "Published implementation b4e1850; both Cloudflare builds successful;1911/1911 anonymous routes passed;8 public files byte-identical; browser API widget passed"
+    "publication": "Cloudflare implementation 8baa7813f9d84a8d21aa41a19e3265cd23ada83d; both builds successful.1911/1911 routes passed during audit; follow-up changed CSS selector/cache versions only. Public phone removal, unobstructed Download and960x1440 PNG preview passed2026-12-03."
   }
 }

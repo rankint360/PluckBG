@@ -2,7 +2,7 @@
 from pathlib import Path
 from urllib.request import Request,urlopen
 from concurrent.futures import ThreadPoolExecutor
-import json,gzip,hashlib
+import json,gzip,hashlib,sys
 ROOT=Path(__file__).resolve().parents[1]
 BASE='https://pluckbg.pages.dev'
 PATHS=['/engine.js','/replica.js','/replica.css','/cloudflare-generation.js','/_reference/vite/assets/application-796ee0a1.js','/vendor/jszip-3.10.2.mjs','/api-independent/','/service-status/']
@@ -20,6 +20,6 @@ with urlopen(Request(api+'/health',headers={'Origin':BASE,'User-Agent':'Mozilla/
     health={'status':response.status,'body':json.loads(response.read()),'allow_origin':response.headers.get('Access-Control-Allow-Origin')}
 with urlopen(Request(api+'/v1/background',method='OPTIONS',headers={'Origin':BASE,'User-Agent':'Mozilla/5.0 PluckBG-owner-release-check','Access-Control-Request-Method':'POST','Access-Control-Request-Headers':'content-type'}),timeout=20) as response:
     preflight={'status':response.status,'allow_origin':response.headers.get('Access-Control-Allow-Origin')}
-report={'date':'2026-12-02','origin':BASE,'scope':'Public bytes/cache/compression and nonbillable API health/CORS only; does not run provider inference or measure Core Web Vitals','files':results,'health':health,'preflight':preflight,'passed':all(r['matches_local'] and r['status']==200 for r in results) and health['body'].get('generation') is True and health['allow_origin']==BASE and preflight['status']==204}
+report={'date':sys.argv[1] if len(sys.argv)>1 else '2026-12-02','origin':BASE,'scope':'Public bytes/cache/compression and nonbillable API health/CORS only; does not run provider inference or measure Core Web Vitals','files':results,'health':health,'preflight':preflight,'passed':all(r['matches_local'] and r['status']==200 for r in results) and health['body'].get('generation') is True and health['allow_origin']==BASE and preflight['status']==204}
 (ROOT/'tests/deployment-quality.json').write_text(json.dumps(report,indent=2)+'\n',encoding='utf8')
 print(json.dumps(report,indent=2))

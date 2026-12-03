@@ -173,3 +173,13 @@ Live: https://pluckbg.pages.dev/ . Implementation b4e1850f698ee545dd855159e2f193
 Evidence: AUDIT_REPORT.md and tests/quality-release.json, deployment-quality.json, quality-audit.json, static-audit.json, public-routes.json. Earlier pending publication entries above are historical and superseded by these results.
 
 This does not certify every widget/browser, Core Web Vitals, physical devices or OS download persistence. Reference account/billing/email/native/private services remain unavailable, seven source-unavailable pages remain explicit, localization is incomplete and captured archive content is noindex. Current operational destination is Cloudflare; the older Sites URL was not republished in this audit.
+
+## Current verified state — 2026-12-03
+
+Public Cloudflare site: https://pluckbg.pages.dev/ . Current implementation8baa7813f9d84a8d21aa41a19e3265cd23ada83d, tree09a90af708884dbc042c15366a50027f56850455. Pages and Worker builds succeeded; eight public release files match local bytes. Gzip, cache headers, API health and Pages-origin CORS/preflight passed again.
+
+Final phone fix verified on a fresh390px viewport: notice automatically hidden, Download menu opens without dismissing anything, scrollWidth390. Opaque sample completed local AI; Max PNG decoded960x1440/1688108bytes with subject retained and no console errors/warnings. Public desktop AI/Max PNG1152x1440/699697bytes also passed. Persistent Save PNG links were present; OS file persistence remains unverified. Temporary viewport was reset.
+
+Audit totals remain1912 static HTML with0 audited metadata issues/missing local targets/titles,1911/1911 anonymous public routes returning200, and16 contracts passing. The final follow-up changed only the phone CSS selector and cache query versions; route paths and core JS stayed unchanged, so the full route/contract suites were not unnecessarily repeated. Fresh public byte/API and phone workflow checks were repeated.
+
+Known limits remain: first use downloads the external AI model; no Core Web Vitals or physical-device/browser-matrix certification; reference accounts/billing/email/native/private integrations unavailable; paid hosted removal disabled; source-unavailable pages/localization gaps remain explicit. Older Sites hosting was not updated in this Cloudflare audit. Earlier in-progress sections are historical. Final audit records are synchronized to GitHub after this verified implementation.

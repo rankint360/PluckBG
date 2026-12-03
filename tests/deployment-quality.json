@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "origin": "https://pluckbg.pages.dev",
   "scope": "Public bytes/cache/compression and nonbillable API health/CORS only; does not run provider inference or measure Core Web Vitals",
   "files": [
@@ -29,11 +29,11 @@
       "path": "/replica.css",
       "status": 200,
       "matches_local": true,
-      "sha256": "062f7ba3fcf08064d367b86e55002016d4d9830e916c69193775eaa2955dedfe",
+      "sha256": "78800af8f3ba996a2d17f8fe3f7d286ba5d76dd4a06f4821546c437ed7696b54",
       "cache_control": "public, max-age=0, must-revalidate",
       "content_encoding": "gzip",
       "wire_bytes": 1476,
-      "decoded_bytes": 4501,
+      "decoded_bytes": 4503,
       "nosniff": "nosniff"
     },
     {
@@ -54,7 +54,7 @@
       "sha256": "c7f282ee6643880134b90979ad441869183527c315d4232b0437af2a4fa957e2",
       "cache_control": "public, max-age=31536000, immutable",
       "content_encoding": "gzip",
-      "wire_bytes": 944576,
+      "wire_bytes": 944720,
       "decoded_bytes": 3145121,
       "nosniff": "nosniff"
     },
@@ -73,7 +73,7 @@
       "path": "/api-independent/",
       "status": 200,
       "matches_local": true,
-      "sha256": "9f9f534a6e2e035d6827b88f9ac8b05d3143d176cb893019d0c2ab697042467f",
+      "sha256": "344848ca49ca99396f998407247179ce0bebfc7592474213f0ec7e0a43d66af7",
       "cache_control": "public, max-age=0, must-revalidate",
       "content_encoding": "gzip",
       "wire_bytes": 1135,
@@ -84,10 +84,10 @@
       "path": "/service-status/",
       "status": 200,
       "matches_local": true,
-      "sha256": "397b72dfb646612e6ad8f13307eabe2d0f3776e5f64e4cc8386e4c6a8c96a223",
+      "sha256": "2d109053dea87a9c44f7ddbb9a03ee1319c0803c5d7898c1c57f2c787818d35f",
       "cache_control": "public, max-age=0, must-revalidate",
       "content_encoding": "gzip",
-      "wire_bytes": 718,
+      "wire_bytes": 719,
       "decoded_bytes": 1768,
       "nosniff": "nosniff"
     }
