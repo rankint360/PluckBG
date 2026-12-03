@@ -1,0 +1,59 @@
+name: Browser and performance quality
+on:
+  push:
+    branches: [main]
+    paths: ['dist/**', 'qa/**', 'tests/**', '.github/workflows/quality.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pluckbg-quality-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  browsers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: qa
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: qa/package-lock.json
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium firefox webkit
+      - run: npm test
+      - uses: actions/upload-artifact@v5
+        if: always()
+        with:
+          name: browser-quality
+          path: qa/results/
+          retention-days: 14
+  performance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    defaults:
+      run:
+        working-directory: qa
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: qa/package-lock.json
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run performance
+        env:
+          QA_BASE_URL: https://pluckbg.pages.dev
+          PERF_RUNS: '3'
+      - uses: actions/upload-artifact@v5
+        if: always()
+        with:
+          name: performance-quality
+          path: qa/results/
+          retention-days: 14

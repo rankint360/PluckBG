@@ -2,7 +2,7 @@
 import JSZip from "/vendor/jszip-3.10.2.mjs";
 function pixels(blob){return createImageBitmap(blob).then(image=>{const c=document.createElement('canvas');c.width=image.width;c.height=image.height;c.getContext('2d').drawImage(image,0,0);image.close();const p=c.getContext('2d').getImageData(0,0,c.width,c.height).data;let visible=0;for(let i=3;i<p.length;i+=4)if(p[i])visible++;return visible})}
 document.getElementById('run').onclick=async()=>{const status=document.getElementById('status');try{
- const Client={};window.installReplicaEngine({Client,JSZip});const file=await(await fetch('https://raw.githubusercontent.com/rankint360/PluckBG/main/tests/widget-fixture.png')).blob();
+ const Client={};window.installReplicaEngine({Client,JSZip});const file=await(await fetch('/__tests__/fixture.png')).blob();
  let image=await Client.uploadImage({meta:{previewWidth:200,previewHeight:200},original:{file,fileName:'fixture.png'}});const before=await pixels(image.previewResult.layers.foreground.blob);const bytes=await(await fetch(image.previewResult.url)).arrayBuffer();const zip=await JSZip.loadAsync(bytes);status.textContent='ZIP valid: '+Object.keys(zip.files).join(',');
  const mask=await window.replicaCreateBrushMask(image,[{points:[{x:76,y:96},{x:120,y:96}]}],{magicBrushSize:21,brushSize:21},true);
  image=await Client.enqueueMagicBrush(image,mask,null,null,null,'erase','erase',true);const erased=await pixels(image.magicBrushPreviewResult.layers.foreground.blob);

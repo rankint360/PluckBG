@@ -3,6 +3,7 @@
 .env.*
 !.env.example
 node_modules/
+qa/results/
 .venv/
 venv/
 __pycache__/

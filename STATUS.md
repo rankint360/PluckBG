@@ -183,3 +183,7 @@ Final phone fix verified on a fresh390px viewport: notice automatically hidden, 
 Audit totals remain1912 static HTML with0 audited metadata issues/missing local targets/titles,1911/1911 anonymous public routes returning200, and16 contracts passing. The final follow-up changed only the phone CSS selector and cache query versions; route paths and core JS stayed unchanged, so the full route/contract suites were not unnecessarily repeated. Fresh public byte/API and phone workflow checks were repeated.
 
 Known limits remain: first use downloads the external AI model; no Core Web Vitals or physical-device/browser-matrix certification; reference accounts/billing/email/native/private integrations unavailable; paid hosted removal disabled; source-unavailable pages/localization gaps remain explicit. Older Sites hosting was not updated in this Cloudflare audit. Earlier in-progress sections are historical. Final audit records are synchronized to GitHub after this verified implementation.
+
+## Cross-browser and performance phase in progress — 2026-12-03
+
+Owner confirmed free/account-free operation. QA now prepares six browser/viewport projects, PNG file/pixel checks, brush roundtrips, core-page checks and public Lighthouse audits. Results are pending execution. Real-user Core Web Vitals is separate from lab testing; no field pass is claimed. Remaining service links will be clarified within this free-site scope.
