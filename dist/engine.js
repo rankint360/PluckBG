@@ -82,7 +82,11 @@ async function generateBackground(g,templateId,iterationId){
  record.generating=true;const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),110000);
  try{
   if(!window.PluckBGGeneration)await import('/cloudflare-generation.js?v=1');
-  const generated=await window.PluckBGGeneration.request(prompt,{signal:controller.signal});
+  const scene=await window.PluckBGGeneration.request(prompt,{signal:controller.signal});
+  // The captured Magic renderer expects a flattened scene including the subject.
+  const sceneImage=await bitmap(scene),subject=await bitmap(record.cutout),composite=makeCanvas(subject.width,subject.height),compositeContext=composite.getContext('2d');
+  compositeContext.drawImage(sceneImage,0,0,composite.width,composite.height);compositeContext.drawImage(subject,0,0);sceneImage.close();subject.close();
+  const generated=await blob(composite);
   if(records.get(g.meta.id)!==record)throw Error('This image was removed while generation was running.');
   const full=await bitmap(record.cutout),width=full.width,height=full.height;full.close();
   const preview=URL.createObjectURL(await resizedBlob(generated,record.previewWidth,record.previewHeight));

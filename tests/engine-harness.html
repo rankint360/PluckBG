@@ -2,7 +2,7 @@
 <style>body{font:16px system-ui;max-width:900px;margin:30px auto;padding:20px}button{font:inherit;padding:12px;margin:5px}img{max-width:600px;background:repeating-conic-gradient(#ddd 0 25%,white 0 50%) 0/20px 20px}pre{white-space:pre-wrap}</style>
 <h1>Independent engine verification</h1><p>Runs the actual local adapter and worker against an opaque public sample. This test page is served locally and is not included in the public static payload.</p>
 <button id="run">Run opaque sample</button><a id="download" hidden download="raw-ai-result.png">Download raw AI result</a><pre id="result" role="status">Ready</pre><img id="output" alt="Raw AI cutout">
-<script src="/engine.js?v=78e303500b4c"></script><script>
+<script src="/engine.js?v=9d1d34e8b2ed"></script><script>
 class Client{};window.installReplicaEngine({Client,JSZip:{}});
 document.getElementById('run').onclick=async()=>{
  const status=document.getElementById('result');status.textContent='Fetching opaque JPEG sample…';
