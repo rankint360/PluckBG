@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-02",
+  "origin": "https://pluckbg.pages.dev",
+  "implementation_commit": "b4e1850f698ee545dd855159e2f19350b682c7e4",
+  "implementation_tree": "c86c8551c5dfd4f4f1c37d3cbcad2f5645c7818f",
+  "builds": [
+    {
+      "name": "Cloudflare Pages",
+      "conclusion": "success"
+    },
+    {
+      "name": "Workers Builds: pluckbg-api",
+      "conclusion": "success"
+    }
+  ],
+  "public_routes": {
+    "checked": 1911,
+    "passed": 1911,
+    "failed": 0
+  },
+  "static_html": {
+    "checked": 1912,
+    "missing_local_targets": 0,
+    "missing_titles": 0,
+    "audited_metadata_issues": 0
+  },
+  "contracts": {
+    "passed": 16,
+    "failed": 0
+  },
+  "public_file_comparisons": 8,
+  "browser_status_widget": "API reachable; generation enabled; hosted removal disabled",
+  "scope_limits": [
+    "Not every widget or browser was exercised",
+    "Accounts, billing, email and native/private integrations remain unavailable",
+    "No Core Web Vitals or physical-device certification",
+    "Prepared PNG pixels verified; OS download persistence not verified"
+  ]
+}

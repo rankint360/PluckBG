@@ -157,3 +157,19 @@ Quality audit in progress on December 2: shared metadata/media/responsive/export
 ## Quality repair release — 2026-12-02
 
 Local repairs cover export fallback, lazy HD, scene IDs, erase/restore, mobile toolbar overlap, image memory budgets, metadata, route normalization and caching. Official JSZip3.10.2 passes ZIP roundtrip; browser erase/restore and desktop/mobile prepared PNG previews passed. 16 contract tests passed. Full1912-page static audit and live route checks are repeated during publication. Publication not yet verified. This is not every-widget/browser parity: accounts, billing, email, native plugins and hosted removal remain unavailable; archive pages are noindex. Network HEAD timings are not Core Web Vitals. OS download persistence and physical-device coverage are not claimed.
+
+Implementation pushed: b4e1850f698ee545dd855159e2f19350b682c7e4. Final static checks:1912 HTML,0 missing local targets/titles,0 audited metadata issues;16 contracts passed. Cloudflare build and anonymous route verification pending.
+
+## Latest verified public release — 2026-12-02
+
+Live: https://pluckbg.pages.dev/ . Implementation b4e1850f698ee545dd855159e2f19350b682c7e4; Cloudflare Pages and Worker builds succeeded.
+
+- All1911 anonymous public page routes returned HTTP200;0 failures.
+- All1912 HTML files passed the static local-target/title audit and audited metadata checks.
+-16 automated contracts passed;0 failed. Browser erase/restore and desktop/mobile prepared PNG previews passed.
+- Eight public files exactly matched release bytes; gzip and long-lived asset caching verified. Main application transfers944576 gzip bytes versus3145121 decoded bytes; first-load model downloads remain substantial.
+- Public service-status button confirmed API reachable, generation enabled and hosted removal disabled. No billable inference was invoked by that widget.
+
+Evidence: AUDIT_REPORT.md and tests/quality-release.json, deployment-quality.json, quality-audit.json, static-audit.json, public-routes.json. Earlier pending publication entries above are historical and superseded by these results.
+
+This does not certify every widget/browser, Core Web Vitals, physical devices or OS download persistence. Reference account/billing/email/native/private services remain unavailable, seven source-unavailable pages remain explicit, localization is incomplete and captured archive content is noindex. Current operational destination is Cloudflare; the older Sites URL was not republished in this audit.

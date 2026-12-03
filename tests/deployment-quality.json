@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-02",
+  "origin": "https://pluckbg.pages.dev",
+  "scope": "Public bytes/cache/compression and nonbillable API health/CORS only; does not run provider inference or measure Core Web Vitals",
+  "files": [
+    {
+      "path": "/engine.js",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "bf3d84a01d0a0ed11652ee42c03eacc158d1288ecd935398930a8e52e76360b8",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "content_encoding": "gzip",
+      "wire_bytes": 6023,
+      "decoded_bytes": 17589,
+      "nosniff": "nosniff"
+    },
+    {
+      "path": "/replica.js",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "c83ee83e71a3b4f234cd387378cea08621840c0c3a73b3b03bb28ec2d89795a8",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "content_encoding": "gzip",
+      "wire_bytes": 3956,
+      "decoded_bytes": 10259,
+      "nosniff": "nosniff"
+    },
+    {
+      "path": "/replica.css",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "062f7ba3fcf08064d367b86e55002016d4d9830e916c69193775eaa2955dedfe",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "content_encoding": "gzip",
+      "wire_bytes": 1476,
+      "decoded_bytes": 4501,
+      "nosniff": "nosniff"
+    },
+    {
+      "path": "/cloudflare-generation.js",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "694e51b4afc3b78f11bf43d9b657dac13e28788556d79e7268dded39dcb7906b",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "content_encoding": "gzip",
+      "wire_bytes": 507,
+      "decoded_bytes": 868,
+      "nosniff": "nosniff"
+    },
+    {
+      "path": "/_reference/vite/assets/application-796ee0a1.js",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "c7f282ee6643880134b90979ad441869183527c315d4232b0437af2a4fa957e2",
+      "cache_control": "public, max-age=31536000, immutable",
+      "content_encoding": "gzip",
+      "wire_bytes": 944576,
+      "decoded_bytes": 3145121,
+      "nosniff": "nosniff"
+    },
+    {
+      "path": "/vendor/jszip-3.10.2.mjs",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "0429080b1c6c28b7d3e11408f7e60f04159f67fcab21c762c34c8e3b58b8b882",
+      "cache_control": "public, max-age=31536000, immutable",
+      "content_encoding": "gzip",
+      "wire_bytes": 28458,
+      "decoded_bytes": 97815,
+      "nosniff": "nosniff"
+    },
+    {
+      "path": "/api-independent/",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "9f9f534a6e2e035d6827b88f9ac8b05d3143d176cb893019d0c2ab697042467f",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "content_encoding": "gzip",
+      "wire_bytes": 1135,
+      "decoded_bytes": 2796,
+      "nosniff": "nosniff"
+    },
+    {
+      "path": "/service-status/",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "397b72dfb646612e6ad8f13307eabe2d0f3776e5f64e4cc8386e4c6a8c96a223",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "content_encoding": "gzip",
+      "wire_bytes": 718,
+      "decoded_bytes": 1768,
+      "nosniff": "nosniff"
+    }
+  ],
+  "health": {
+    "status": 200,
+    "body": {
+      "service": "PluckBG independent API",
+      "generation": true,
+      "removal": false
+    },
+    "allow_origin": "https://pluckbg.pages.dev"
+  },
+  "preflight": {
+    "status": 204,
+    "allow_origin": "https://pluckbg.pages.dev"
+  },
+  "passed": true
+}

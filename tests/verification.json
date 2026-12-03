@@ -91,6 +91,6 @@
       "zip-dependency.json"
     ],
     "browser": "Desktop and 390px PNG decoded previews; full editor erase/restore; isolated ZIP/brush pixel roundtrip. No physical device or OS download persistence claim.",
-    "publication": "Pending postdeployment verification"
+    "publication": "Published implementation b4e1850; both Cloudflare builds successful;1911/1911 anonymous routes passed;8 public files byte-identical; browser API widget passed"
   }
 }
