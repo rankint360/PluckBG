@@ -195,3 +195,7 @@ Baseline CI found three phone download failures caused by the cookie overlay, an
 ### Optimized measurements and startup follow-up — 2026-12-03
 
 Implementation6ef100f is live with successful Pages/Worker builds.18 Lighthouse lab audits passed LCP/CLS/TBT budgets; all6 route/profile median performance scores100. Mobile median LCP:home1.686s,upload0.923s,studio1.301s.13 public files match;1911 routes returned200 after retrying12 network errors. PSI real-user sections:No Data on mobile/desktop, so no field-CWV pass. Browser run55 passed,4 failed,7 intentional scope skips. Trace artifacts identified a deferred startup race affecting Firefox and WebKit phone; loader ordering/DOM-isolation fix prepared and awaits rerun. Actual opaque inference/export already passed Chromium and WebKit desktop.
+
+### Browser matrix passed; accessibility follow-up pending — 2026-12-03
+
+Cloudflare implementation1099c942 is live. CI47149478815 browser job passed59 tests,0 failures,7 intentional skips across Chromium/Firefox/WebKit desktop and390px viewports. All three engines completed actual opaque JPEG inference and saved decoded transparent PNG files.13 public runtime files match; API health/CORS and public sample/free-service widgets passed. Full optimized Lighthouse reports identified logo contrast/name and studio availability contrast findings; exact fixes prepared for a final follow-up. Field real-user data remains unavailable, with no field-CWV certification.

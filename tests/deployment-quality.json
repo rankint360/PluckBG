@@ -95,11 +95,11 @@
       "path": "/editor-bootstrap.js",
       "status": 200,
       "matches_local": true,
-      "sha256": "0926bcc24ac1303c89b9bf38e8b551272ba09d4e0e1555e27ab229611f88c276",
+      "sha256": "36538f6fb6f4f7bbed97e29e79d31a177e6f3505ec8aedcff3a9683e3eb27646",
       "cache_control": "public, max-age=0, must-revalidate",
       "content_encoding": "gzip",
-      "wire_bytes": 666,
-      "decoded_bytes": 1260,
+      "wire_bytes": 882,
+      "decoded_bytes": 1676,
       "nosniff": "nosniff"
     },
     {

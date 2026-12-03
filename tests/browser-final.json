@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-03",
+  "implementation_commit": "1099c942187456de5292e47935fb1827f9ecb816",
+  "run_id": 47149478815,
+  "run_url": "https://github.com/rankint360/PluckBG/actions/runs/47149478815",
+  "passed": 59,
+  "failed": 0,
+  "skipped": 7,
+  "skip_reasons": [
+    "Three duplicate phone AI inference tests; one real opaque inference runs per engine",
+    "Four Firefox/WebKit Event Timing observations unsupported; functional tests still run"
+  ],
+  "versions": [
+    {
+      "project": "chromium-desktop",
+      "engine": "chromium",
+      "version": "159.0.8154.6",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      }
+    },
+    {
+      "project": "chromium-phone",
+      "engine": "chromium",
+      "version": "159.0.8154.6",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "project": "firefox-desktop",
+      "engine": "firefox",
+      "version": "159.0",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      }
+    },
+    {
+      "project": "firefox-phone",
+      "engine": "firefox",
+      "version": "159.0",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "project": "webkit-desktop",
+      "engine": "webkit",
+      "version": "27.2",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      }
+    },
+    {
+      "project": "webkit-phone",
+      "engine": "webkit",
+      "version": "27.2",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    }
+  ],
+  "opaque_inference": [
+    {
+      "project": "chromium-desktop",
+      "width": 512,
+      "height": 512,
+      "bytes": 298635,
+      "visible": 118574,
+      "transparent": 143570,
+      "colored": 116377,
+      "scope": "Actual client worker/IMG.LY inference on one bounded opaque JPEG, not comprehensive segmentation quality"
+    },
+    {
+      "project": "firefox-desktop",
+      "width": 512,
+      "height": 512,
+      "bytes": 294318,
+      "visible": 118574,
+      "transparent": 143570,
+      "colored": 118574,
+      "scope": "Actual client worker/IMG.LY inference on one bounded opaque JPEG, not comprehensive segmentation quality"
+    },
+    {
+      "project": "webkit-desktop",
+      "width": 512,
+      "height": 512,
+      "bytes": 265710,
+      "visible": 118574,
+      "transparent": 143570,
+      "colored": 116125,
+      "scope": "Actual client worker/IMG.LY inference on one bounded opaque JPEG, not comprehensive segmentation quality"
+    }
+  ],
+  "interaction_samples": [
+    {
+      "project": "chromium-desktop",
+      "supported": true,
+      "events": [
+        {
+          "name": "pointerdown",
+          "duration": 80,
+          "interactionId": 8978
+        },
+        {
+          "name": "pointerup",
+          "duration": 80,
+          "interactionId": 8978
+        },
+        {
+          "name": "click",
+          "duration": 80,
+          "interactionId": 8978
+        },
+        {
+          "name": "pointerdown",
+          "duration": 72,
+          "interactionId": 8985
+        },
+        {
+          "name": "pointerup",
+          "duration": 72,
+          "interactionId": 8985
+        },
+        {
+          "name": "click",
+          "duration": 72,
+          "interactionId": 8985
+        }
+      ],
+      "max_observed_ms": 80,
+      "scope": "Small scripted studio interaction sample with16ms threshold, not field INP or complete session responsiveness"
+    },
+    {
+      "project": "chromium-phone",
+      "supported": true,
+      "events": [
+        {
+          "name": "pointerdown",
+          "duration": 24,
+          "interactionId": 5451
+        },
+        {
+          "name": "pointerup",
+          "duration": 24,
+          "interactionId": 5451
+        },
+        {
+          "name": "click",
+          "duration": 24,
+          "interactionId": 5451
+        },
+        {
+          "name": "pointerdown",
+          "duration": 16,
+          "interactionId": 5458
+        },
+        {
+          "name": "pointerup",
+          "duration": 16,
+          "interactionId": 5458
+        },
+        {
+          "name": "click",
+          "duration": 16,
+          "interactionId": 5458
+        }
+      ],
+      "max_observed_ms": 24,
+      "scope": "Small scripted studio interaction sample with16ms threshold, not field INP or complete session responsiveness"
+    }
+  ],
+  "scope": "Five core pages, actual main/studio PNG files and decoded pixels, brush/ZIP roundtrip, studio cleanup, invalid input, actual opaque inference. Six engine/viewport projects; not every widget or physical-device/Safari certification."
+}

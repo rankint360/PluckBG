@@ -1,0 +1,1067 @@
+{
+  "date": "2026-12-03",
+  "commit": "1099c942187456de5292e47935fb1827f9ecb816",
+  "run_id": 47149478815,
+  "budgets_passed": true,
+  "scope": "18 public Lighthouse lab audits; three cold runs per route/profile. TBT is not INP; field CWV unavailable.",
+  "medians": [
+    {
+      "profile": "mobile",
+      "route": "/",
+      "lcp_ms": 1657.624,
+      "cls": 0.002358996510665888,
+      "tbt_ms": 0,
+      "performance": 1
+    },
+    {
+      "profile": "mobile",
+      "route": "/upload/",
+      "lcp_ms": 921.0855,
+      "cls": 0.001212110246448188,
+      "tbt_ms": 0,
+      "performance": 1
+    },
+    {
+      "profile": "mobile",
+      "route": "/studio/",
+      "lcp_ms": 1276.4274,
+      "cls": 0.004841862640729283,
+      "tbt_ms": 0,
+      "performance": 1
+    },
+    {
+      "profile": "desktop",
+      "route": "/",
+      "lcp_ms": 421.06624999999997,
+      "cls": 0.001111893810718911,
+      "tbt_ms": 0,
+      "performance": 1
+    },
+    {
+      "profile": "desktop",
+      "route": "/upload/",
+      "lcp_ms": 261.2769,
+      "cls": 0.0004838601406765315,
+      "tbt_ms": 0,
+      "performance": 1
+    },
+    {
+      "profile": "desktop",
+      "route": "/studio/",
+      "lcp_ms": 377.6120000000001,
+      "cls": 0.005337049104588664,
+      "tbt_ms": 0,
+      "performance": 1
+    }
+  ],
+  "results": [
+    {
+      "key": "home-mobile-1",
+      "route": "/",
+      "profile": "mobile",
+      "run": 1,
+      "fetchTime": "2026-12-03T16:27:01.394Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 0.96,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 1657.624,
+      "cls": 0.002358996510665888,
+      "tbt_ms": 0,
+      "fcp_ms": 1016.432,
+      "findings": [
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "score": 0.99,
+          "displayValue": "1.7 s"
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "score": 0
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "score": 0
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0.5,
+          "displayValue": "Est savings of 47 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "displayValue": "Est savings of 96 KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0,
+          "displayValue": "Est savings of 140 ms"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "home-mobile-2",
+      "route": "/",
+      "profile": "mobile",
+      "run": 2,
+      "fetchTime": "2026-12-03T16:27:08.176Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 0.96,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 1681.9013,
+      "cls": 0,
+      "tbt_ms": 0,
+      "fcp_ms": 931.9013,
+      "findings": [
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "score": 0.99,
+          "displayValue": "1.7 s"
+        },
+        {
+          "id": "mainthread-work-breakdown",
+          "title": "Minimize main-thread work",
+          "score": 0.5,
+          "displayValue": "4.5 s"
+        },
+        {
+          "id": "bootup-time",
+          "title": "Reduce JavaScript execution time",
+          "score": 0.5,
+          "displayValue": "3.8 s"
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "score": 0
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "score": 0
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0.5,
+          "displayValue": "Est savings of 46 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "displayValue": "Est savings of 121 KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0,
+          "displayValue": "Est savings of 130 ms"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "home-mobile-3",
+      "route": "/",
+      "profile": "mobile",
+      "run": 3,
+      "fetchTime": "2026-12-03T16:27:14.633Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 0.96,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 1597.2133,
+      "cls": 0.002358996510665888,
+      "tbt_ms": 0,
+      "fcp_ms": 922.2133,
+      "findings": [
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "score": 0.99,
+          "displayValue": "1.6 s"
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "score": 0
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "score": 0
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0.5,
+          "displayValue": "Est savings of 46 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "displayValue": "Est savings of 96 KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0,
+          "displayValue": "Est savings of 140 ms"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "upload-mobile-1",
+      "route": "/upload/",
+      "profile": "mobile",
+      "run": 1,
+      "fetchTime": "2026-12-03T16:27:20.697Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 0.95,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 921.0855,
+      "cls": 0.001212110246448188,
+      "tbt_ms": 0,
+      "fcp_ms": 921.0855,
+      "findings": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "score": 0
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "score": 0
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0.5,
+          "displayValue": "Est savings of 37 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0.5,
+          "displayValue": "Est savings of 51 KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0,
+          "displayValue": "Est savings of 140 ms"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "upload-mobile-2",
+      "route": "/upload/",
+      "profile": "mobile",
+      "run": 2,
+      "fetchTime": "2026-12-03T16:27:26.670Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 0.95,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 923.22735,
+      "cls": 0.001212110246448188,
+      "tbt_ms": 0,
+      "fcp_ms": 923.22735,
+      "findings": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "score": 0
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "score": 0
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0.5,
+          "displayValue": "Est savings of 37 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0.5,
+          "displayValue": "Est savings of 51 KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0,
+          "displayValue": "Est savings of 140 ms"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "upload-mobile-3",
+      "route": "/upload/",
+      "profile": "mobile",
+      "run": 3,
+      "fetchTime": "2026-12-03T16:27:32.541Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 0.95,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 919.9277499999998,
+      "cls": 0.001212110246448188,
+      "tbt_ms": 0,
+      "fcp_ms": 919.9277499999998,
+      "findings": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "score": 0
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "score": 0
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0.5,
+          "displayValue": "Est savings of 37 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0.5,
+          "displayValue": "Est savings of 51 KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0,
+          "displayValue": "Est savings of 140 ms"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "studio-mobile-1",
+      "route": "/studio/",
+      "profile": "mobile",
+      "run": 1,
+      "fetchTime": "2026-12-03T16:27:38.459Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 1276.4274,
+      "cls": 0.004841862640729283,
+      "tbt_ms": 0,
+      "fcp_ms": 976.4274,
+      "findings": [
+        {
+          "id": "unsized-images",
+          "title": "Image elements do not have explicit `width` and `height`",
+          "score": 0.5
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0.5,
+          "displayValue": "Est savings of 64 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "displayValue": "Est savings of 183 KiB"
+        },
+        {
+          "id": "lcp-discovery-insight",
+          "title": "LCP request discovery",
+          "score": 0
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0,
+          "displayValue": "Est savings of 140 ms"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "studio-mobile-2",
+      "route": "/studio/",
+      "profile": "mobile",
+      "run": 2,
+      "fetchTime": "2026-12-03T16:27:45.081Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 1219.3308,
+      "cls": 0.004841862640729283,
+      "tbt_ms": 0,
+      "fcp_ms": 919.3308,
+      "findings": [
+        {
+          "id": "unsized-images",
+          "title": "Image elements do not have explicit `width` and `height`",
+          "score": 0.5
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0.5,
+          "displayValue": "Est savings of 63 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "displayValue": "Est savings of 183 KiB"
+        },
+        {
+          "id": "lcp-discovery-insight",
+          "title": "LCP request discovery",
+          "score": 0
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0,
+          "displayValue": "Est savings of 140 ms"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "studio-mobile-3",
+      "route": "/studio/",
+      "profile": "mobile",
+      "run": 3,
+      "fetchTime": "2026-12-03T16:27:51.553Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 1518.3913499999999,
+      "cls": 0.004841862640729283,
+      "tbt_ms": 0,
+      "fcp_ms": 918.39135,
+      "findings": [
+        {
+          "id": "unsized-images",
+          "title": "Image elements do not have explicit `width` and `height`",
+          "score": 0.5
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0.5,
+          "displayValue": "Est savings of 63 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "displayValue": "Est savings of 183 KiB"
+        },
+        {
+          "id": "lcp-discovery-insight",
+          "title": "LCP request discovery",
+          "score": 0
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0,
+          "displayValue": "Est savings of 140 ms"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "home-desktop-1",
+      "route": "/",
+      "profile": "desktop",
+      "run": 1,
+      "fetchTime": "2026-12-03T16:27:57.898Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 0.96,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 381.8373,
+      "cls": 0.001111893810718911,
+      "tbt_ms": 0,
+      "fcp_ms": 267.8373,
+      "findings": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "score": 0
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "score": 0
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0,
+          "displayValue": "Est savings of 46 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "displayValue": "Est savings of 113 KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0.5
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "home-desktop-2",
+      "route": "/",
+      "profile": "desktop",
+      "run": 2,
+      "fetchTime": "2026-12-03T16:28:04.067Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 0.96,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 421.93309999999997,
+      "cls": 0.001111893810718911,
+      "tbt_ms": 0,
+      "fcp_ms": 267.93309999999997,
+      "findings": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "score": 0
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "score": 0
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0,
+          "displayValue": "Est savings of 46 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "displayValue": "Est savings of 113 KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0.5
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "home-desktop-3",
+      "route": "/",
+      "profile": "desktop",
+      "run": 3,
+      "fetchTime": "2026-12-03T16:28:10.148Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 0.96,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 421.06624999999997,
+      "cls": 0.001111893810718911,
+      "tbt_ms": 0,
+      "fcp_ms": 261.06624999999997,
+      "findings": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "score": 0
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "score": 0
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0,
+          "displayValue": "Est savings of 46 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "displayValue": "Est savings of 113 KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0.5
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "upload-desktop-1",
+      "route": "/upload/",
+      "profile": "desktop",
+      "run": 1,
+      "fetchTime": "2026-12-03T16:28:16.206Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 0.95,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 261.10839999999996,
+      "cls": 0.0004838601406765315,
+      "tbt_ms": 0,
+      "fcp_ms": 261.10839999999996,
+      "findings": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "score": 0
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "score": 0
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0.5,
+          "displayValue": "Est savings of 37 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0.5,
+          "displayValue": "Est savings of 53 KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0.5
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "upload-desktop-2",
+      "route": "/upload/",
+      "profile": "desktop",
+      "run": 2,
+      "fetchTime": "2026-12-03T16:28:22.044Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 0.95,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 261.38300000000004,
+      "cls": 0.0004838601406765315,
+      "tbt_ms": 0,
+      "fcp_ms": 261.38300000000004,
+      "findings": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "score": 0
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "score": 0
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0.5,
+          "displayValue": "Est savings of 37 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0.5,
+          "displayValue": "Est savings of 53 KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0.5
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "upload-desktop-3",
+      "route": "/upload/",
+      "profile": "desktop",
+      "run": 3,
+      "fetchTime": "2026-12-03T16:28:28.068Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 0.95,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 261.2769,
+      "cls": 0.0004838601406765315,
+      "tbt_ms": 0,
+      "fcp_ms": 261.2769,
+      "findings": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "score": 0
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "score": 0
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0.5,
+          "displayValue": "Est savings of 37 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0.5,
+          "displayValue": "Est savings of 53 KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0.5
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "studio-desktop-1",
+      "route": "/studio/",
+      "profile": "desktop",
+      "run": 1,
+      "fetchTime": "2026-12-03T16:28:33.934Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 0.96,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 337.8911,
+      "cls": 0.005337049104588664,
+      "tbt_ms": 0,
+      "fcp_ms": 257.8911,
+      "findings": [
+        {
+          "id": "unsized-images",
+          "title": "Image elements do not have explicit `width` and `height`",
+          "score": 0.5
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "score": 0
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0,
+          "displayValue": "Est savings of 63 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "displayValue": "Est savings of 180 KiB"
+        },
+        {
+          "id": "lcp-discovery-insight",
+          "title": "LCP request discovery",
+          "score": 0
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0.5
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "studio-desktop-2",
+      "route": "/studio/",
+      "profile": "desktop",
+      "run": 2,
+      "fetchTime": "2026-12-03T16:28:40.482Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 0.96,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 378.1267,
+      "cls": 0.005337049104588664,
+      "tbt_ms": 0,
+      "fcp_ms": 258.0853,
+      "findings": [
+        {
+          "id": "unsized-images",
+          "title": "Image elements do not have explicit `width` and `height`",
+          "score": 0.5
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "score": 0
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0,
+          "displayValue": "Est savings of 63 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "displayValue": "Est savings of 180 KiB"
+        },
+        {
+          "id": "lcp-discovery-insight",
+          "title": "LCP request discovery",
+          "score": 0
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0.5
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "studio-desktop-3",
+      "route": "/studio/",
+      "profile": "desktop",
+      "run": 3,
+      "fetchTime": "2026-12-03T16:28:47.019Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 0.96,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 377.6120000000001,
+      "cls": 0.005337049104588664,
+      "tbt_ms": 0,
+      "fcp_ms": 257.5796000000001,
+      "findings": [
+        {
+          "id": "unsized-images",
+          "title": "Image elements do not have explicit `width` and `height`",
+          "score": 0.5
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "score": 0
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0,
+          "displayValue": "Est savings of 63 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "displayValue": "Est savings of 180 KiB"
+        },
+        {
+          "id": "lcp-discovery-insight",
+          "title": "LCP request discovery",
+          "score": 0
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0.5
+        }
+      ],
+      "warnings": []
+    }
+  ]
+}

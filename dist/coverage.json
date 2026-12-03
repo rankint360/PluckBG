@@ -9569,11 +9569,11 @@
   "translated_versions": "Selected linked localized URLs captured; complete language sitemap not mirrored",
   "engine": "Independent IMG.LY browser model; not remove.bg proprietary AI",
   "private_services": [
-    "Accounts and credits",
-    "Payment processing",
-    "Hosted API",
-    "AI background generation",
-    "Newsletter and support delivery",
+    "Reference-service accounts and credits",
+    "Payment processing (not needed for free operation)",
+    "Reference proprietary hosted removal API",
+    "Reference proprietary AI generator (independent Cloudflare scene generation is connected)",
+    "Newsletter and support email delivery",
     "External native apps and integrations"
   ],
   "editor": "Original client interface connected to independent IMG.LY model; see unsupported services.",
@@ -9587,9 +9587,10 @@
       "Full-resolution PNG export"
     ],
     "not_fully_verified": [
-      "Full AI inference through the revised worker in the in-app browser",
       "Every individual widget on every captured page",
-      "Translated page variants"
+      "Translated page variants",
+      "Physical devices and OS-specific browsers",
+      "Field Core Web Vitals: PSI has no real-user data"
     ],
     "worker_lifecycle_tests": "7 passed: worker/session lifecycle, lazy HD, generated scene IDs and pending brush layers; mocked contracts",
     "cloudflare_api_tests": "6 passed with mocked provider and storage contracts; no live inference",
@@ -9599,9 +9600,34 @@
       "passed": 41,
       "failed": 3,
       "skipped": 4,
-      "cause": "Captured cookie banner blocked phone Max downloads; local fix applied, final CI pending"
+      "cause": "Historical cookie-banner failure; repaired. See browser_matrix_verified for subsequent passing run."
     },
-    "performance_baseline": "18 public Lighthouse navigation audits; poor mobile LCP. Optimizations and final lab budgets awaiting deployment. Lab TBT is not INP and field CWV is not certified."
+    "performance_baseline": "Historical18 lab audits with poor mobile LCP; subsequent optimized run passed all three-run LCP/CLS/TBT budgets.",
+    "browser_matrix_verified": {
+      "date": "2026-12-03",
+      "run_id": 47149478815,
+      "commit": "1099c942187456de5292e47935fb1827f9ecb816",
+      "passed": 59,
+      "failed": 0,
+      "skipped": 7,
+      "engines": [
+        "Chromium159.0.8154.6",
+        "Firefox159.0",
+        "WebKit27.2"
+      ],
+      "scope": "Six desktop/390px engine projects, actual saved PNG pixel checks, brush/ZIP, studio lifecycle, core metadata/width; actual opaque JPEG inference/export once per engine. Not exhaustive widgets or physical-device certification."
+    },
+    "performance_optimized": {
+      "run_id": 47144393077,
+      "audits": 18,
+      "budgets_passed": true,
+      "mobile_lcp_median_seconds": {
+        "home": 1.686,
+        "upload": 0.923,
+        "studio": 1.301
+      },
+      "scope": "Three cold lab runs per route/profile; all six median performance scores100. TBT is not INP; no field-CWV pass."
+    }
   },
   "recovery_2026_11_28": [
     {
@@ -9782,5 +9808,13 @@
     "/help/help%2Fc": "/help/help/c",
     "/help/a/help%2Fa": "/help/a/help/a",
     "/t/change-background%20-%20general%20template": "/t/change-background - general template"
+  },
+  "operation": {
+    "mode": "Free and account-free",
+    "host": "Cloudflare Pages and Workers",
+    "accounts": false,
+    "payments": false,
+    "email_delivery": false,
+    "scene_generation": "Shared daily allowance; backend availability is not a guarantee of remaining provider quota"
   }
 }

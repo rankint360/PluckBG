@@ -2,3 +2,5 @@
 .embedded header,.embedded footer,.embedded .quality,.embedded .feature,.embedded .uses,.embedded .faq,.embedded .bottom-cta{display:none}.embedded .hero{margin:35px auto 45px}.embedded:has(#editor:not([hidden])) .hero{display:none}.embedded #editor{margin:25px auto 45px}.embedded #editor .workspace{background:#f7f8f9}
 
 .save-png{display:inline-block;margin-top:12px;padding:12px;color:#075daf;font-weight:600}.save-png[hidden]{display:none}button:disabled{cursor:default;opacity:.5}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.spinner{animation:none}}
+
+.independent{color:#4c5862}

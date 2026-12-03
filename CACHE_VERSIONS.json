@@ -19,8 +19,8 @@
       "version": "1c735678cba0"
     },
     "studio/style.css": {
-      "sha256": "5f8c5bc5c424a2c53316c4964d3b5d32360e928b044993f98abacd20fa904335",
-      "version": null
+      "sha256": "93a815cdb2e125ad474d780506dcdefb83beba65dff113a9f979e8fa202e957f",
+      "version": "93a815cdb2e1"
     },
     "_reference/vite/assets/application-796ee0a1.js": {
       "sha256": "65e6a16dca31271717e3441d2d8022454f485fcf66c35878f79d43700f3d9c59",
@@ -31,8 +31,8 @@
       "version": "36538f6fb6f4"
     },
     "boot.css": {
-      "sha256": "24b73cb268e6b6faca5f418555ac915dc03d5a4d4659e9ca654481d5b349e50a",
-      "version": "1c735678cba0"
+      "sha256": "cb6360018d3d08fa56494c52f64231dd81bd86a17aa9b68f0b038813ef11ea94",
+      "version": "cb6360018d3d"
     }
   }
 }
