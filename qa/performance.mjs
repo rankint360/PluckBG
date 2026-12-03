@@ -33,3 +33,12 @@ try{
     console.log('LIGHTHOUSE_RESULT '+JSON.stringify({...row,findings:row.findings.map(({id,title,score,displayValue})=>({id,title,score,displayValue}))}));
   }
 }finally{await chrome.kill();}
+const median=values=>[...values].sort((a,b)=>a-b)[Math.floor(values.length/2)];
+const budgets=[];
+for(const profile of ['mobile','desktop'])for(const route of ['/','/upload/','/studio/']){
+  const group=results.filter(x=>x.profile===profile&&x.route===route);
+  budgets.push({profile,route,lcp_ms:median(group.map(x=>x.lcp_ms)),cls:median(group.map(x=>x.cls)),tbt_ms:median(group.map(x=>x.tbt_ms)),performance:median(group.map(x=>x.categories.performance))});
+}
+await fs.writeFile('results/performance/budgets.json',JSON.stringify({scope:'Three-run lab medians, not production field CWV',budgets},null,2));
+console.log('PERFORMANCE_MEDIANS '+JSON.stringify(budgets));
+if(budgets.some(x=>x.lcp_ms>2500||x.cls>0.1||x.tbt_ms>200))throw Error('Lab budget missed: LCP<=2500ms, CLS<=0.1, TBT<=200ms. TBT is not INP.');

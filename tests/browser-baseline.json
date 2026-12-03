@@ -1,0 +1,14 @@
+{
+  "passed": 41,
+  "failed": 3,
+  "skipped": 4,
+  "failures": [
+    "chromium-phone PNG",
+    "firefox-phone PNG",
+    "webkit-phone PNG"
+  ],
+  "cause": "Captured cookie banner intercepted Max download clicks in all three phone projects",
+  "run_id": 47136694933,
+  "commit": "40f00d31cbb154621b461b320cc241d3853b9888",
+  "scope": "CI browser-engine/viewport coverage, not physical Safari/Android certification"
+}

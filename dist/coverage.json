@@ -9593,7 +9593,15 @@
     ],
     "worker_lifecycle_tests": "7 passed: worker/session lifecycle, lazy HD, generated scene IDs and pending brush layers; mocked contracts",
     "cloudflare_api_tests": "6 passed with mocked provider and storage contracts; no live inference",
-    "opaque_image_browser_test": "One opaque JPEG completed local worker inference, editor rendering and valid preview/HD PNG exports; not exhaustive quality validation"
+    "opaque_image_browser_test": "One opaque JPEG completed local worker inference, editor rendering and valid preview/HD PNG exports; not exhaustive quality validation",
+    "browser_matrix_baseline": {
+      "run_id": 47136694933,
+      "passed": 41,
+      "failed": 3,
+      "skipped": 4,
+      "cause": "Captured cookie banner blocked phone Max downloads; local fix applied, final CI pending"
+    },
+    "performance_baseline": "18 public Lighthouse navigation audits; poor mobile LCP. Optimizations and final lab budgets awaiting deployment. Lab TBT is not INP and field CWV is not certified."
   },
   "recovery_2026_11_28": [
     {

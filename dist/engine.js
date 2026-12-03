@@ -24,6 +24,17 @@ const makeCanvas=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.he
 async function alreadyCutOut(file){if(file.type==='image/jpeg')return false;const im=await bitmap(file),c=makeCanvas(48,48),cx=c.getContext('2d');cx.drawImage(im,0,0,48,48);im.close();const d=cx.getImageData(0,0,48,48).data;let clear=0,border=0,n=0;for(let i=0;i<48*48;i++){if(d[i*4+3]<10)clear++;const x=i%48,y=Math.floor(i/48);if(x===0||y===0||x===47||y===47){n++;if(d[i*4+3]<10)border++}}return clear>48*48*.2&&border/n>.7}
 const blob=c=>new Promise(r=>c.toBlob(r,'image/png'));
 const bitmap=async src=>createImageBitmap(src instanceof Blob?src:await(await fetch(src)).blob());
+window.replicaPrepareImage=async(file,onResize=window.replicaImageNotice)=>{
+ if(!/^image\/(png|jpeg|webp)$/i.test(file.type))throw Error('Choose a PNG, JPEG or WebP image.');
+ if(file.size>22*1024*1024)throw Error('Choose an image under 22 MB.');
+ const image=await bitmap(file);let width=image.width,height=image.height;
+ try{
+  const limited=window.matchMedia?.('(max-width: 768px)')?.matches||(globalThis.navigator?.deviceMemory&&navigator.deviceMemory<=4),maxPixels=(limited?4:8)*1000000;
+  if(width*height>maxPixels){const scale=Math.sqrt(maxPixels/(width*height));width=Math.max(1,Math.floor(width*scale));height=Math.max(1,Math.floor(height*scale));const resized=makeCanvas(width,height);resized.getContext('2d').drawImage(image,0,0,width,height);file=await blob(resized);if(!file)throw Error('This image could not be resized. Try a smaller image.');onResize?.('For reliable editing on this device, this large image was resized to '+width+' × '+height+' pixels.');}
+  return {file,width,height};
+ }finally{image.close()}
+};
+window.replicaAlreadyCutOut=alreadyCutOut;
 function progress(text){let e=document.getElementById('replica-ai-progress');if(!text){e?.remove();return}if(!e){e=document.createElement('div');e.id='replica-ai-progress';e.setAttribute('role','status');e.style.cssText='position:fixed;top:80px;left:50%;transform:translateX(-50%);z-index:200000;background:#fff;padding:12px 22px;border:1px solid #ddd;border-radius:24px;box-shadow:0 3px 20px #0002;font:14px Arial';const label=document.createElement('span');label.className='message';const cancel=document.createElement('button');cancel.type='button';cancel.textContent='Cancel';cancel.style.cssText='margin-left:16px;border:0;background:transparent;color:#0875e9;cursor:pointer';cancel.onclick=()=>window.dispatchEvent(new Event('replica-cancel-ai'));e.append(label,cancel);document.body.append(e)}e.querySelector('.message').textContent=text}
 async function packageLayers(result,original,JSZip){const im=await bitmap(result),c=makeCanvas(im.width,im.height),ctx=c.getContext('2d');ctx.drawImage(im,0,0);const d=ctx.getImageData(0,0,c.width,c.height);for(let i=0;i<d.data.length;i+=4){const a=d.data[i+3];d.data[i]=d.data[i+1]=d.data[i+2]=a;d.data[i+3]=255}ctx.putImageData(d,0,0);const alpha=await blob(c),color=await(await fetch(original)).blob(),colorBytes=new Uint8Array(await color.arrayBuffer()),alphaBytes=new Uint8Array(await alpha.arrayBuffer());const shadow=makeCanvas(c.width,c.height),sc=shadow.getContext('2d');sc.filter='blur(16px)';sc.drawImage(im,12,16);sc.filter='none';const sd=sc.getImageData(0,0,c.width,c.height);for(let i=0;i<sd.data.length;i+=4){sd.data[i]=sd.data[i+1]=sd.data[i+2]=0;sd.data[i+3]=Math.round(sd.data[i+3]*.55)}sc.putImageData(sd,0,0);const shadowBlob=await blob(shadow);
 let zipUrl;
@@ -54,11 +65,7 @@ async function processImage(g,JSZip){
  try{
   progress('Loading independent AI…');let file=g.original.file;
   if(!file){const response=await fetch(g.original.url);if(!response.ok)throw Error('Image source returned HTTP '+response.status);file=await response.blob()}
-  if(!/^image\/(png|jpeg|webp)$/i.test(file.type))throw Error('Choose a PNG, JPEG or WebP image.');
-  if(file.size>22*1024*1024)throw Error('Choose an image under 22 MB.');
-  const image=await bitmap(file);let width=image.width,height=image.height;
-  const limited=window.matchMedia?.('(max-width: 768px)')?.matches||(globalThis.navigator?.deviceMemory&&navigator.deviceMemory<=4),maxPixels=(limited?4:8)*1000000;
-  if(width*height>maxPixels){const scale=Math.sqrt(maxPixels/(width*height));width=Math.max(1,Math.round(width*scale));height=Math.max(1,Math.round(height*scale));const resized=makeCanvas(width,height);resized.getContext('2d').drawImage(image,0,0,width,height);file=await blob(resized);window.replicaImageNotice?.('For reliable editing on this device, this large image was resized to '+width+' × '+height+' pixels.');}image.close();
+  const prepared=await window.replicaPrepareImage(file);file=prepared.file;const {width,height}=prepared;
   const scale=Math.min(1,Math.sqrt(250000/(width*height)));
   const previewWidth=Math.max(1,Math.min(width,Math.round(Number(g.meta.previewWidth)||width*scale)));
   const previewHeight=Math.max(1,Math.min(height,Math.round(Number(g.meta.previewHeight)||height*scale)));

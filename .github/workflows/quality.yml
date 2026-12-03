@@ -2,7 +2,7 @@ name: Browser and performance quality
 on:
   push:
     branches: [main]
-    paths: ['dist/**', 'qa/**', 'tests/**', '.github/workflows/quality.yml']
+    paths: ['dist/**', 'qa/**', 'tests/*.test.*', 'tests/*harness.html', 'tests/*fixture*', 'tests/serve_local.py', '.github/workflows/quality.yml']
   workflow_dispatch:
 permissions:
   contents: read

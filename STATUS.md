@@ -187,3 +187,7 @@ Known limits remain: first use downloads the external AI model; no Core Web Vita
 ## Cross-browser and performance phase in progress — 2026-12-03
 
 Owner confirmed free/account-free operation. QA now prepares six browser/viewport projects, PNG file/pixel checks, brush roundtrips, core-page checks and public Lighthouse audits. Results are pending execution. Real-user Core Web Vitals is separate from lab testing; no field pass is claimed. Remaining service links will be clarified within this free-site scope.
+
+### Optimized release awaiting verification — 2026-12-03
+
+Baseline CI found three phone download failures caused by the cookie overlay, and poor mobile Lighthouse LCP (home15.43s/upload8.78s/studio11.30s medians). These are recorded failures, not passed performance checks. Repairs now include on-intent editor loading, optimized local media/font, cookie positioning/privacy metadata, accessibility fixes, lightweight-editor input/memory/lifecycle/save controls and clear free/account-free service availability. Local handoff/phone export,16 contracts and1912-page static metadata/link checks passed. The next CI run tests six engine/viewport projects plus one actual opaque inference per engine and repeats18 public Lighthouse audits with explicit budgets. No production field-CWV pass is claimed; PSI API was quota-limited.

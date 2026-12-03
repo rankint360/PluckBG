@@ -2,6 +2,7 @@ import {test,expect} from '@playwright/test';
 import {PNG} from 'pngjs';
 import fs from 'node:fs/promises';
 import path from 'node:path';
+test.beforeAll(async({browser,browserName},info)=>console.log('BROWSER_VERSION '+JSON.stringify({project:info.project.name,engine:browserName,version:browser.version(),viewport:info.project.use.viewport})));
 
 for(const route of ['/','/upload/','/studio/','/api-independent/','/service-status/']){
   test('page loads, metadata and width: '+route,async({page})=>{
@@ -46,4 +47,25 @@ test('ZIP roundtrip and erase/restore pixels',async({page},info)=>{
   const result=JSON.parse(await page.locator('#status').textContent());
   expect(result.before).toBe(10000);expect(result.erased).toBeLessThan(result.before);expect(result.restored).toBe(result.before);
   await info.attach('Brush pixel evidence',{body:JSON.stringify(result),contentType:'application/json'});
+});
+
+test('lightweight editor downloads PNG and releases selected image',async({page},info)=>{
+  await page.goto('/studio/');
+  await page.locator('#file').setInputFiles(path.resolve('../tests/widget-fixture.png'));
+  await expect(page.locator('#download')).toBeEnabled({timeout:30000});
+  const event=page.waitForEvent('download');await page.locator('#download').click();
+  const file=await event,dest=info.outputPath('studio.png');await file.saveAs(dest);
+  const png=PNG.sync.read(await fs.readFile(dest));expect(png.width).toBe(200);expect(png.height).toBe(200);
+  expect(png.data.some((value,index)=>index%4===3&&value===0)).toBe(true);
+  expect(png.data.some((value,index)=>index%4===3&&value>0)).toBe(true);
+  await expect(page.locator('#save-png')).toBeVisible();
+  await page.getByRole('button',{name:'Remove selected'}).click();
+  await expect(page.locator('#queue button')).toHaveCount(0);await expect(page.locator('#editor')).toBeHidden();
+});
+
+test('unsupported studio input is rejected before inference',async({page})=>{
+  await page.goto('/studio/');let workers=0;
+  await page.route('**/ai-worker.js*',route=>{workers++;return route.abort()});
+  await page.locator('#file').setInputFiles({name:'unsupported.svg',mimeType:'image/svg+xml',buffer:Buffer.from('<svg xmlns="http://www.w3.org/2000/svg"/>')});
+  await expect(page.locator('#error')).toContainText('PNG, JPEG or WebP');expect(workers).toBe(0);
 });

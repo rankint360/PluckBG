@@ -24,7 +24,7 @@ def main():
     text=text.replace('COUNT',str(report['captured_pages'])).replace('FAILURES',html.escape(json.dumps(report['failed_pages'],indent=2))).replace('ITEMS',items)
     (D/'replica-coverage/index.html').write_text(text,encoding='utf8')
     with zipfile.ZipFile(D/'editor-source.zip','w',zipfile.ZIP_DEFLATED) as z:
-        for f in [D/'engine.js',D/'ai-worker.js',D/'replica.js',D/'replica.css',D/'cloudflare-generation.js',D/'vendor/jszip-3.10.2.mjs',D/'vendor/JSZip-LICENSE.markdown',*list((D/'studio').glob('*'))]:
+        for f in [D/'engine.js',D/'ai-worker.js',D/'replica.js',D/'replica.css',D/'cloudflare-generation.js',D/'editor-bootstrap.js',D/'boot.css',D/'media/asset-map.js',D/'fonts/OFL.txt',D/'vendor/jszip-3.10.2.mjs',D/'vendor/JSZip-LICENSE.markdown',*list((D/'studio').glob('*'))]:
             if f.is_file():z.write(f,f.relative_to(D))
         z.writestr('README.txt','Independent browser adapter and fallback editor. IMG.LY background-removal 1.7.0 is AGPL-3.0; see https://github.com/imgly/background-removal-js. Reference assets retain their owners notices. Full project, backend source and verification records: https://github.com/rankint360/PluckBG')
     print('Updated coverage for',report['captured_pages'],'source routes')
