@@ -1,9 +1,39 @@
 {
   "date": "2026-12-02",
   "worker": "https://pluckbg-api.rankintelligence.workers.dev",
-  "health": {"generation": true, "removal": false},
-  "live_generation": {"status": 200, "content_type": "image/jpeg", "bytes": 1055657, "width": 1024, "height": 1024, "sha256": "edcb9ecf72b06e0b8288735e6c5be399cbd08fe6d3116dddb8ecfc4ad71f18c0", "calls": 1},
-  "scope": "One prompt-only HTTP inference. Interactive editor regression unavailable because browser control failed to start.",
+  "health": {
+    "generation": true,
+    "removal": false
+  },
+  "live_generation": {
+    "status": 200,
+    "content_type": "image/jpeg",
+    "bytes": 1055657,
+    "width": 1024,
+    "height": 1024,
+    "sha256": "edcb9ecf72b06e0b8288735e6c5be399cbd08fe6d3116dddb8ecfc4ad71f18c0",
+    "calls": 1
+  },
+  "scope": "One direct prompt-only HTTP inference plus two browser template generations. First browser run exposed missing foreground; corrected browser run visibly retained the synthetic foreground. PNG export automation expired without a verified download.",
   "pages_origin_before_repository_fix": 403,
-  "post_deployment_cors": "pending"
+  "post_deployment_cors": {
+    "health_status": 200,
+    "preflight_status": 204,
+    "allow_origin": "https://pluckbg.pages.dev"
+  },
+  "browser": {
+    "fixture": "tests/widget-fixture.png",
+    "generation": "passed on public Pages without sign-in",
+    "foreground_composition": "passed visually after correction",
+    "reference_credit_badge": "removed",
+    "console_errors": [],
+    "png_export": "unverified: browser automation continuation expired; no new download was found"
+  },
+  "publication": {
+    "commit": "97d2d99af47f99db574e413ea0f9d597beb86cec",
+    "tree": "f59a6a8a9f5d30343c22219091bc71935f0a78d3",
+    "pages_build": "success",
+    "worker_build": "success",
+    "live_scripts_match_local": true
+  }
 }

@@ -5,7 +5,7 @@
   "self_exclusion_reason": "Avoid a self-referential content hash",
   "byte_preservation": ".gitattributes disables line-ending conversion",
   "file_count": 2082,
-  "total_bytes": 198573025,
+  "total_bytes": 198576822,
   "files": [
     {
       "path": ".gitattributes",
@@ -57,9 +57,9 @@
     },
     {
       "path": "RECORD_REGISTER.md",
-      "size_bytes": 33983,
-      "sha256": "eefbd6eeb29d6ebc0f08224fc2eefaba6099b626ef17199324fc54c4c2e511b3",
-      "git_blob_sha1": "152a4802b7be4eb0175c13918ba8bacadda7247e",
+      "size_bytes": 35276,
+      "sha256": "4e9d46833b02016f722028d83b929cf0df116563d12af0f25debf279c1739a8b",
+      "git_blob_sha1": "438dcc3671429f4f9eceb88f8d78b5a295e91356",
       "encoding": "utf-8",
       "category": "project-support"
     },
@@ -81,9 +81,9 @@
     },
     {
       "path": "STATUS.md",
-      "size_bytes": 14346,
-      "sha256": "1978a9920f0b77b67c8ca5959e41bb096f660e689c06584c7357e987b22b5980",
-      "git_blob_sha1": "9f40d2500b849bdcbc637a90b70c152228fb8d84",
+      "size_bytes": 15503,
+      "sha256": "1d47903b4a439876b943575744d196f614d2d18cd21183ef3633dc83caaa5470",
+      "git_blob_sha1": "511200571267c911e9f67aa4985cdf2a294bf091",
       "encoding": "utf-8",
       "category": "project-support"
     },
@@ -16521,9 +16521,9 @@
     },
     {
       "path": "tests/cloudflare-live.json",
-      "size_bytes": 561,
-      "sha256": "52070efe30e3c6efabdb9a46c784fbd88d67adbda45a564383396b795a4e57d9",
-      "git_blob_sha1": "560011a7d50551f91c764e58b28d7888986605cd",
+      "size_bytes": 1466,
+      "sha256": "26f155fd42747d824f82d80230627560fa782823812c11d7d3c10701f09b0f1a",
+      "git_blob_sha1": "66b6a5a84de70f1fe5b40c7eec9dda19be7660e6",
       "encoding": "utf-8",
       "category": "project-support"
     },
@@ -16585,9 +16585,9 @@
     },
     {
       "path": "tests/verification.json",
-      "size_bytes": 2186,
-      "sha256": "af139c7b4617176bdc133f3a298b09a78ac0028b82af40767c7d8226429c8530",
-      "git_blob_sha1": "caad59a75a5c034ac37e8a4e2bf288bec59f532d",
+      "size_bytes": 2628,
+      "sha256": "b6efaa91ea455d7ff0dd295aa06f52033d9f446d869ebab0a887dc7e641f4a68",
+      "git_blob_sha1": "01ef5864e5e14eff011f9bab6093a0c03a8cb180",
       "encoding": "utf-8",
       "category": "project-support"
     },

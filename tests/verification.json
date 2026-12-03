@@ -18,7 +18,6 @@
   ],
   "unverified": [
     "All widgets and responsive layouts",
-    "Cloudflare deployment/provider inference",
     "Full translated sitemap"
   ],
   "source_routes": 1891,
@@ -67,5 +66,17 @@
     "editor_page": "Rendered anonymous upload interface",
     "adapter_version": "33707ee622b4",
     "scope": "No duplicate heavy inference; deployed script bytes matched locally verified implementation"
+  },
+  "cloudflare_connection": {
+    "date": "2026-12-02",
+    "frontend_contract_tests_passed": 3,
+    "total_contract_tests_passed": 13,
+    "pages_and_worker_builds": "success",
+    "health_generation": true,
+    "health_removal": false,
+    "cors": "Pages health200/preflight204",
+    "browser_generation_and_subject": "passed with synthetic fixture",
+    "generated_png_export": "unverified: browser download automation expired",
+    "report": "tests/cloudflare-live.json"
   }
 }

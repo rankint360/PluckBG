@@ -4,7 +4,8 @@ Updated: 2026-11-28, America/Los_Angeles.
 
 ## Current result
 
-- Public site: https://background-studio-jv.mah-malik-0485.chatgpt.site/
+- Public site: https://pluckbg.pages.dev/
+- Historical Sites deployment: https://background-studio-jv.mah-malik-0485.chatgpt.site/
 - GitHub destination: https://github.com/rankint360/PluckBG
 - Captured page routes reported by `dist/coverage.json`: **1891 source routes, including selected linked localized URLs**.
 - Public access was verified with cookie-free HTTP requests; no ChatGPT sign-in gate was returned.
@@ -144,3 +145,10 @@ The Magic background template action now sends only its scene description to the
 
 Current primary website is Cloudflare Pages. The earlier Sites version is historical and is not automatically updated by Cloudflare Git deployment.
 Live Cloudflare inference passed one prompt-only HTTP test: HTTP200 image/jpeg, 1024x1024, 1055657 bytes. Browser-control startup failed twice; interactive generation/export regression is not claimed. See tests/cloudflare-live.json.
+
+
+### Cloudflare connection delivered
+
+Implementation commit 97d2d99af47f99db574e413ea0f9d597beb86cec is deployed successfully to both Cloudflare Pages and the Worker. Live engine, application and generation-helper bytes matched local source. Pages-origin health200 and preflight204 passed; generation=true, removal=false. The public Magic template flow completed without sign-in. After detecting and correcting the reference renderer's flattened-scene requirement, the synthetic red-square foreground remained visible over the generated scene. Misleading reference credit badges were removed for this independent action.
+
+13 contract tests passed after the correction. One direct HTTP generation returned a valid 1024x1024 JPEG; two browser generation actions completed. Export automation expired while awaiting a download; no new verified PNG file was found. Generated-scene PNG export therefore remains unverified, and this does not establish all-browser or full-site parity. See tests/cloudflare-live.json. Primary website is now Cloudflare Pages; the older Sites version is historical.
