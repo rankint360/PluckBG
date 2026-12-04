@@ -1,0 +1,1375 @@
+{
+  "date": "2026-12-03",
+  "implementation_commit": "6dead0f8cf59dd50bcbbfb23ba97ed4c3272085f",
+  "validation_commit": "6dead0f8cf59dd50bcbbfb23ba97ed4c3272085f",
+  "core": {
+    "run_id": 47289681709,
+    "passed": 59,
+    "failed": 0,
+    "skipped": 7,
+    "opaque": [
+      {
+        "project": "chromium-desktop",
+        "width": 512,
+        "height": 512,
+        "bytes": 298635,
+        "visible": 118574,
+        "transparent": 143570,
+        "colored": 116377,
+        "scope": "Actual client worker/IMG.LY inference on one bounded opaque JPEG, not comprehensive segmentation quality"
+      },
+      {
+        "project": "firefox-desktop",
+        "width": 512,
+        "height": 512,
+        "bytes": 294318,
+        "visible": 118574,
+        "transparent": 143570,
+        "colored": 118574,
+        "scope": "Actual client worker/IMG.LY inference on one bounded opaque JPEG, not comprehensive segmentation quality"
+      },
+      {
+        "project": "webkit-desktop",
+        "width": 512,
+        "height": 512,
+        "bytes": 265710,
+        "visible": 118574,
+        "transparent": 143570,
+        "colored": 116125,
+        "scope": "Actual client worker/IMG.LY inference on one bounded opaque JPEG, not comprehensive segmentation quality"
+      }
+    ],
+    "scope": "Exact CI release source served locally; Chromium/Firefox/WebKit actual opaque inference and PNG pixels; physical OS browsers not certified"
+  },
+  "widgets": {
+    "run_id": 47289681656,
+    "passed": 258,
+    "failed": 0,
+    "skipped": 0,
+    "scope": "Representative controls from62 inventoried families across Chromium320/390/768/1280 and Firefox/WebKit390; actual template/preset/brush saved pixels, explicitly mocked scene provider",
+    "shards": [
+      {
+        "job_id": 144894808304,
+        "passed": 65,
+        "failed": 0,
+        "skipped": 0,
+        "cases": [
+          {
+            "project": "chromium-320",
+            "name": "tool search filters locally and clears unmatched results",
+            "duration": "1.8s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "help search filters results and handles long unmatched input",
+            "duration": "1.9s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "language picker handles an unavailable translation without a404",
+            "duration": "3.2s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "pricing billing toggle and FAQ disclosure are usable",
+            "duration": "1.6s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "mobile menu, status routing and account-free dialog",
+            "duration": "3.1s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "API sample languages and image URL tab remain independent of uploader",
+            "duration": "3.6s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "support attachment can be selected and removed without opening editor",
+            "duration": "1.4s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "feedback is explicit and does not request captcha: /help/a/are-my-images-safe/",
+            "duration": "1.5s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "feedback is explicit and does not request captcha: /api/",
+            "duration": "2.2s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "featured tool carousel supports keyboard navigation",
+            "duration": "1.6s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "homepage category tabs, inspiration and URL dialog",
+            "duration": "2.2s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "studio color, original/result, reset and FAQ controls change pixels",
+            "duration": "2.1s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "magic background widget composes mocked scene without sending the image",
+            "duration": "4.0s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "gallery thumbnails and before-after comparisons work",
+            "duration": "8.3s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "full editor erase/restore, effects and external adjustment actions",
+            "duration": "9.5s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "legacy FAQ disclosures: /a/api-docs/",
+            "duration": "9.0s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "legacy FAQ disclosures: /a/background-remover-windows-mac-linux/",
+            "duration": "12.4s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "legacy FAQ disclosures: /tools-api/api-commandline/",
+            "duration": "6.8s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "legacy FAQ disclosures: /a/remove-background-from-image-photoshop-plugin/",
+            "duration": "19.8s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "upload CTA opens actual file chooser: /f/add-clouds-to-photo/",
+            "duration": "980ms"
+          },
+          {
+            "project": "chromium-320",
+            "name": "upload CTA opens actual file chooser: /f/ai-product-background-generator/",
+            "duration": "1.2s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "archived form explains availability without submitting: /enterprise/contact/",
+            "duration": "936ms"
+          },
+          {
+            "project": "chromium-320",
+            "name": "legacy FAQ disclosures: /photoshop/",
+            "duration": "19.3s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "archived form explains availability without submitting: /support/contact/",
+            "duration": "1.1s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "archived form explains availability without submitting: /refunds/new/",
+            "duration": "380ms"
+          },
+          {
+            "project": "chromium-320",
+            "name": "archived form explains availability without submitting: /b/4k-ultra-hd-support/",
+            "duration": "1.2s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "native video decodes and exposes playback controls",
+            "duration": "680ms"
+          },
+          {
+            "project": "chromium-320",
+            "name": "blog pagination reaches additional captured articles",
+            "duration": "2.2s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "tool image gallery keyboard and template card navigation",
+            "duration": "3.8s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "legacy FAQ disclosures: /windows-mac-linux/",
+            "duration": "13.8s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "template local render and actual full export: /t/birthday-card-maker/",
+            "duration": "3.6s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "template local render and actual full export: /t/bmw-mini-edit-car-photo/",
+            "duration": "3.5s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "template local render and actual full export: /t/car-photo-optimizer/",
+            "duration": "3.6s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "template local render and actual full export: /t/change-background/",
+            "duration": "2.9s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "template local render and actual full export: /t/christmas-card-maker/",
+            "duration": "3.4s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "template local render and actual full export: /t/easter-greeting-card/",
+            "duration": "3.6s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "template local render and actual full export: /t/fashion-photo-creator/",
+            "duration": "3.1s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "template local render and actual full export: /t/party-pic-maker/",
+            "duration": "3.2s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "template local render and actual full export: /t/product-photo-optimizer/",
+            "duration": "2.7s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "template local render and actual full export: /t/real-estate-sky-replacer/",
+            "duration": "3.0s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "template local render and actual full export: /t/recipe-photo-designer/",
+            "duration": "3.7s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "enterprise demo CTA explains free service availability",
+            "duration": "1.9s"
+          },
+          {
+            "project": "chromium-320",
+            "name": "template local preset persists background settings without an account",
+            "duration": "4.3s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "tool search filters locally and clears unmatched results",
+            "duration": "1.8s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "help search filters results and handles long unmatched input",
+            "duration": "1.8s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "language picker handles an unavailable translation without a404",
+            "duration": "3.0s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "mobile menu, status routing and account-free dialog",
+            "duration": "3.2s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "API sample languages and image URL tab remain independent of uploader",
+            "duration": "3.7s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "pricing billing toggle and FAQ disclosure are usable",
+            "duration": "1.7s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "support attachment can be selected and removed without opening editor",
+            "duration": "1.5s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "feedback is explicit and does not request captcha: /api/",
+            "duration": "2.2s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "feedback is explicit and does not request captcha: /help/a/are-my-images-safe/",
+            "duration": "1.5s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "featured tool carousel supports keyboard navigation",
+            "duration": "1.7s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "homepage category tabs, inspiration and URL dialog",
+            "duration": "2.4s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "studio color, original/result, reset and FAQ controls change pixels",
+            "duration": "2.0s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "magic background widget composes mocked scene without sending the image",
+            "duration": "3.9s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "gallery thumbnails and before-after comparisons work",
+            "duration": "7.8s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "full editor erase/restore, effects and external adjustment actions",
+            "duration": "7.1s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "legacy FAQ disclosures: /a/api-docs/",
+            "duration": "9.0s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "legacy FAQ disclosures: /a/background-remover-windows-mac-linux/",
+            "duration": "14.9s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "legacy FAQ disclosures: /tools-api/api-commandline/",
+            "duration": "6.3s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "legacy FAQ disclosures: /a/remove-background-from-image-photoshop-plugin/",
+            "duration": "20.0s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "upload CTA opens actual file chooser: /f/add-clouds-to-photo/",
+            "duration": "1.6s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "legacy FAQ disclosures: /photoshop/",
+            "duration": "19.6s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "legacy FAQ disclosures: /windows-mac-linux/",
+            "duration": "13.9s"
+          }
+        ]
+      },
+      {
+        "job_id": 144894808189,
+        "passed": 65,
+        "failed": 0,
+        "skipped": 0,
+        "cases": [
+          {
+            "project": "chromium-390",
+            "name": "archived form explains availability without submitting: /support/contact/",
+            "duration": "2.8s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "archived form explains availability without submitting: /enterprise/contact/",
+            "duration": "2.9s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "upload CTA opens actual file chooser: /f/ai-product-background-generator/",
+            "duration": "3.1s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "archived form explains availability without submitting: /refunds/new/",
+            "duration": "988ms"
+          },
+          {
+            "project": "chromium-390",
+            "name": "native video decodes and exposes playback controls",
+            "duration": "975ms"
+          },
+          {
+            "project": "chromium-390",
+            "name": "archived form explains availability without submitting: /b/4k-ultra-hd-support/",
+            "duration": "2.6s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "blog pagination reaches additional captured articles",
+            "duration": "4.4s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "tool image gallery keyboard and template card navigation",
+            "duration": "7.1s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "template local render and actual full export: /t/birthday-card-maker/",
+            "duration": "5.8s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "template local render and actual full export: /t/change-background/",
+            "duration": "3.9s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "template local render and actual full export: /t/bmw-mini-edit-car-photo/",
+            "duration": "6.1s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "template local render and actual full export: /t/car-photo-optimizer/",
+            "duration": "5.4s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "template local render and actual full export: /t/easter-greeting-card/",
+            "duration": "4.4s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "template local render and actual full export: /t/fashion-photo-creator/",
+            "duration": "4.8s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "template local render and actual full export: /t/christmas-card-maker/",
+            "duration": "5.4s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "template local render and actual full export: /t/product-photo-optimizer/",
+            "duration": "3.7s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "template local render and actual full export: /t/party-pic-maker/",
+            "duration": "4.7s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "template local render and actual full export: /t/real-estate-sky-replacer/",
+            "duration": "4.6s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "enterprise demo CTA explains free service availability",
+            "duration": "3.3s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "template local render and actual full export: /t/recipe-photo-designer/",
+            "duration": "5.2s"
+          },
+          {
+            "project": "chromium-390",
+            "name": "template local preset persists background settings without an account",
+            "duration": "6.1s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "help search filters results and handles long unmatched input",
+            "duration": "2.7s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "tool search filters locally and clears unmatched results",
+            "duration": "2.8s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "mobile menu, status routing and account-free dialog",
+            "duration": "3.9s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "language picker handles an unavailable translation without a404",
+            "duration": "5.7s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "API sample languages and image URL tab remain independent of uploader",
+            "duration": "6.4s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "support attachment can be selected and removed without opening editor",
+            "duration": "2.6s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "pricing billing toggle and FAQ disclosure are usable",
+            "duration": "3.1s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "feedback is explicit and does not request captcha: /api/",
+            "duration": "3.6s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "feedback is explicit and does not request captcha: /help/a/are-my-images-safe/",
+            "duration": "2.8s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "featured tool carousel supports keyboard navigation",
+            "duration": "2.7s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "studio color, original/result, reset and FAQ controls change pixels",
+            "duration": "2.1s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "homepage category tabs, inspiration and URL dialog",
+            "duration": "4.5s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "magic background widget composes mocked scene without sending the image",
+            "duration": "6.6s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "gallery thumbnails and before-after comparisons work",
+            "duration": "15.6s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "full editor erase/restore, effects and external adjustment actions",
+            "duration": "13.0s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "legacy FAQ disclosures: /a/api-docs/",
+            "duration": "10.2s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "legacy FAQ disclosures: /a/background-remover-windows-mac-linux/",
+            "duration": "11.4s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "legacy FAQ disclosures: /a/remove-background-from-image-photoshop-plugin/",
+            "duration": "13.4s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "legacy FAQ disclosures: /tools-api/api-commandline/",
+            "duration": "7.3s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "legacy FAQ disclosures: /photoshop/",
+            "duration": "15.5s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "upload CTA opens actual file chooser: /f/add-clouds-to-photo/",
+            "duration": "3.1s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "legacy FAQ disclosures: /windows-mac-linux/",
+            "duration": "10.4s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "archived form explains availability without submitting: /enterprise/contact/",
+            "duration": "2.8s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "upload CTA opens actual file chooser: /f/ai-product-background-generator/",
+            "duration": "3.3s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "archived form explains availability without submitting: /refunds/new/",
+            "duration": "686ms"
+          },
+          {
+            "project": "chromium-768",
+            "name": "archived form explains availability without submitting: /support/contact/",
+            "duration": "2.5s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "archived form explains availability without submitting: /b/4k-ultra-hd-support/",
+            "duration": "2.5s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "native video decodes and exposes playback controls",
+            "duration": "1.3s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "blog pagination reaches additional captured articles",
+            "duration": "4.4s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "tool image gallery keyboard and template card navigation",
+            "duration": "7.1s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "template local render and actual full export: /t/birthday-card-maker/",
+            "duration": "6.7s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "template local render and actual full export: /t/bmw-mini-edit-car-photo/",
+            "duration": "6.4s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "template local render and actual full export: /t/change-background/",
+            "duration": "4.5s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "template local render and actual full export: /t/car-photo-optimizer/",
+            "duration": "6.9s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "template local render and actual full export: /t/christmas-card-maker/",
+            "duration": "5.8s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "template local render and actual full export: /t/easter-greeting-card/",
+            "duration": "5.2s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "template local render and actual full export: /t/fashion-photo-creator/",
+            "duration": "5.6s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "template local render and actual full export: /t/party-pic-maker/",
+            "duration": "4.6s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "template local render and actual full export: /t/product-photo-optimizer/",
+            "duration": "4.4s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "template local render and actual full export: /t/real-estate-sky-replacer/",
+            "duration": "5.4s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "enterprise demo CTA explains free service availability",
+            "duration": "3.4s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "template local render and actual full export: /t/recipe-photo-designer/",
+            "duration": "5.9s"
+          },
+          {
+            "project": "chromium-768",
+            "name": "template local preset persists background settings without an account",
+            "duration": "6.6s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "help search filters results and handles long unmatched input",
+            "duration": "1.7s"
+          }
+        ]
+      },
+      {
+        "job_id": 144894808305,
+        "passed": 64,
+        "failed": 0,
+        "skipped": 0,
+        "cases": [
+          {
+            "project": "chromium-1280",
+            "name": "tool search filters locally and clears unmatched results",
+            "duration": "2.3s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "language picker handles an unavailable translation without a404",
+            "duration": "4.0s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "mobile menu, status routing and account-free dialog",
+            "duration": "2.2s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "API sample languages and image URL tab remain independent of uploader",
+            "duration": "4.7s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "pricing billing toggle and FAQ disclosure are usable",
+            "duration": "2.3s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "support attachment can be selected and removed without opening editor",
+            "duration": "1.9s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "feedback is explicit and does not request captcha: /api/",
+            "duration": "3.0s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "feedback is explicit and does not request captcha: /help/a/are-my-images-safe/",
+            "duration": "2.1s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "featured tool carousel supports keyboard navigation",
+            "duration": "2.0s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "studio color, original/result, reset and FAQ controls change pixels",
+            "duration": "1.9s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "homepage category tabs, inspiration and URL dialog",
+            "duration": "3.6s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "gallery thumbnails and before-after comparisons work",
+            "duration": "10.2s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "magic background widget composes mocked scene without sending the image",
+            "duration": "8.1s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "legacy FAQ disclosures: /a/api-docs/",
+            "duration": "6.8s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "full editor erase/restore, effects and external adjustment actions",
+            "duration": "16.5s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "legacy FAQ disclosures: /a/background-remover-windows-mac-linux/",
+            "duration": "8.7s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "legacy FAQ disclosures: /tools-api/api-commandline/",
+            "duration": "5.5s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "legacy FAQ disclosures: /a/remove-background-from-image-photoshop-plugin/",
+            "duration": "14.0s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "upload CTA opens actual file chooser: /f/add-clouds-to-photo/",
+            "duration": "1.3s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "upload CTA opens actual file chooser: /f/ai-product-background-generator/",
+            "duration": "1.7s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "legacy FAQ disclosures: /photoshop/",
+            "duration": "16.0s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "archived form explains availability without submitting: /enterprise/contact/",
+            "duration": "1.2s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "archived form explains availability without submitting: /b/4k-ultra-hd-support/",
+            "duration": "1.5s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "archived form explains availability without submitting: /support/contact/",
+            "duration": "1.6s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "archived form explains availability without submitting: /refunds/new/",
+            "duration": "585ms"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "legacy FAQ disclosures: /windows-mac-linux/",
+            "duration": "11.2s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "native video decodes and exposes playback controls",
+            "duration": "918ms"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "blog pagination reaches additional captured articles",
+            "duration": "3.1s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "tool image gallery keyboard and template card navigation",
+            "duration": "5.0s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "template local render and actual full export: /t/birthday-card-maker/",
+            "duration": "4.9s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "template local render and actual full export: /t/car-photo-optimizer/",
+            "duration": "4.3s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "template local render and actual full export: /t/change-background/",
+            "duration": "3.5s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "template local render and actual full export: /t/bmw-mini-edit-car-photo/",
+            "duration": "5.6s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "template local render and actual full export: /t/christmas-card-maker/",
+            "duration": "4.2s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "template local render and actual full export: /t/easter-greeting-card/",
+            "duration": "3.8s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "template local render and actual full export: /t/fashion-photo-creator/",
+            "duration": "4.0s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "template local render and actual full export: /t/product-photo-optimizer/",
+            "duration": "3.1s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "template local render and actual full export: /t/party-pic-maker/",
+            "duration": "3.7s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "template local render and actual full export: /t/real-estate-sky-replacer/",
+            "duration": "4.0s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "enterprise demo CTA explains free service availability",
+            "duration": "2.2s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "template local render and actual full export: /t/recipe-photo-designer/",
+            "duration": "4.2s"
+          },
+          {
+            "project": "chromium-1280",
+            "name": "template local preset persists background settings without an account",
+            "duration": "4.7s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "help search filters results and handles long unmatched input",
+            "duration": "3.0s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "tool search filters locally and clears unmatched results",
+            "duration": "3.1s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "language picker handles an unavailable translation without a404",
+            "duration": "3.6s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "pricing billing toggle and FAQ disclosure are usable",
+            "duration": "1.7s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "mobile menu, status routing and account-free dialog",
+            "duration": "3.3s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "API sample languages and image URL tab remain independent of uploader",
+            "duration": "4.3s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "support attachment can be selected and removed without opening editor",
+            "duration": "1.6s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "feedback is explicit and does not request captcha: /help/a/are-my-images-safe/",
+            "duration": "1.9s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "feedback is explicit and does not request captcha: /api/",
+            "duration": "2.7s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "featured tool carousel supports keyboard navigation",
+            "duration": "1.6s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "homepage category tabs, inspiration and URL dialog",
+            "duration": "2.7s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "studio color, original/result, reset and FAQ controls change pixels",
+            "duration": "2.6s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "magic background widget composes mocked scene without sending the image",
+            "duration": "4.8s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "full editor erase/restore, effects and external adjustment actions",
+            "duration": "8.1s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "gallery thumbnails and before-after comparisons work",
+            "duration": "11.5s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "legacy FAQ disclosures: /a/api-docs/",
+            "duration": "7.2s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "legacy FAQ disclosures: /a/background-remover-windows-mac-linux/",
+            "duration": "14.8s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "legacy FAQ disclosures: /a/remove-background-from-image-photoshop-plugin/",
+            "duration": "18.7s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "legacy FAQ disclosures: /tools-api/api-commandline/",
+            "duration": "6.5s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "upload CTA opens actual file chooser: /f/add-clouds-to-photo/",
+            "duration": "1.1s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "legacy FAQ disclosures: /photoshop/",
+            "duration": "20.0s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "legacy FAQ disclosures: /windows-mac-linux/",
+            "duration": "14.3s"
+          }
+        ]
+      },
+      {
+        "job_id": 144894808281,
+        "passed": 64,
+        "failed": 0,
+        "skipped": 0,
+        "cases": [
+          {
+            "project": "firefox-390",
+            "name": "archived form explains availability without submitting: /enterprise/contact/",
+            "duration": "2.6s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "archived form explains availability without submitting: /support/contact/",
+            "duration": "4.0s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "upload CTA opens actual file chooser: /f/ai-product-background-generator/",
+            "duration": "3.9s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "archived form explains availability without submitting: /refunds/new/",
+            "duration": "936ms"
+          },
+          {
+            "project": "firefox-390",
+            "name": "archived form explains availability without submitting: /b/4k-ultra-hd-support/",
+            "duration": "2.1s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "native video decodes and exposes playback controls",
+            "duration": "1.2s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "tool image gallery keyboard and template card navigation",
+            "duration": "4.4s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "blog pagination reaches additional captured articles",
+            "duration": "3.5s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "template local render and actual full export: /t/birthday-card-maker/",
+            "duration": "4.5s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "template local render and actual full export: /t/bmw-mini-edit-car-photo/",
+            "duration": "4.6s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "template local render and actual full export: /t/car-photo-optimizer/",
+            "duration": "4.4s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "template local render and actual full export: /t/change-background/",
+            "duration": "3.0s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "template local render and actual full export: /t/christmas-card-maker/",
+            "duration": "3.7s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "template local render and actual full export: /t/easter-greeting-card/",
+            "duration": "3.7s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "template local render and actual full export: /t/fashion-photo-creator/",
+            "duration": "3.9s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "template local render and actual full export: /t/party-pic-maker/",
+            "duration": "3.3s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "template local render and actual full export: /t/product-photo-optimizer/",
+            "duration": "3.1s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "template local render and actual full export: /t/real-estate-sky-replacer/",
+            "duration": "3.0s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "enterprise demo CTA explains free service availability",
+            "duration": "2.4s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "template local render and actual full export: /t/recipe-photo-designer/",
+            "duration": "3.8s"
+          },
+          {
+            "project": "firefox-390",
+            "name": "template local preset persists background settings without an account",
+            "duration": "4.8s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "help search filters results and handles long unmatched input",
+            "duration": "7.2s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "tool search filters locally and clears unmatched results",
+            "duration": "7.4s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "language picker handles an unavailable translation without a404",
+            "duration": "10.4s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "mobile menu, status routing and account-free dialog",
+            "duration": "4.5s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "API sample languages and image URL tab remain independent of uploader",
+            "duration": "5.1s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "pricing billing toggle and FAQ disclosure are usable",
+            "duration": "2.5s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "support attachment can be selected and removed without opening editor",
+            "duration": "2.0s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "feedback is explicit and does not request captcha: /api/",
+            "duration": "3.5s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "feedback is explicit and does not request captcha: /help/a/are-my-images-safe/",
+            "duration": "2.2s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "featured tool carousel supports keyboard navigation",
+            "duration": "2.2s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "studio color, original/result, reset and FAQ controls change pixels",
+            "duration": "2.2s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "homepage category tabs, inspiration and URL dialog",
+            "duration": "3.8s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "magic background widget composes mocked scene without sending the image",
+            "duration": "6.3s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "gallery thumbnails and before-after comparisons work",
+            "duration": "10.9s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "full editor erase/restore, effects and external adjustment actions",
+            "duration": "9.6s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "legacy FAQ disclosures: /a/api-docs/",
+            "duration": "9.0s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "legacy FAQ disclosures: /a/background-remover-windows-mac-linux/",
+            "duration": "13.4s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "legacy FAQ disclosures: /a/remove-background-from-image-photoshop-plugin/",
+            "duration": "17.6s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "legacy FAQ disclosures: /tools-api/api-commandline/",
+            "duration": "7.0s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "upload CTA opens actual file chooser: /f/add-clouds-to-photo/",
+            "duration": "2.3s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "legacy FAQ disclosures: /photoshop/",
+            "duration": "15.0s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "upload CTA opens actual file chooser: /f/ai-product-background-generator/",
+            "duration": "2.3s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "archived form explains availability without submitting: /enterprise/contact/",
+            "duration": "2.1s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "archived form explains availability without submitting: /support/contact/",
+            "duration": "1.8s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "archived form explains availability without submitting: /refunds/new/",
+            "duration": "949ms"
+          },
+          {
+            "project": "webkit-390",
+            "name": "archived form explains availability without submitting: /b/4k-ultra-hd-support/",
+            "duration": "2.2s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "legacy FAQ disclosures: /windows-mac-linux/",
+            "duration": "9.5s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "native video decodes and exposes playback controls",
+            "duration": "1.4s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "blog pagination reaches additional captured articles",
+            "duration": "3.7s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "tool image gallery keyboard and template card navigation",
+            "duration": "5.9s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "template local render and actual full export: /t/birthday-card-maker/",
+            "duration": "7.3s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "template local render and actual full export: /t/bmw-mini-edit-car-photo/",
+            "duration": "6.0s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "template local render and actual full export: /t/car-photo-optimizer/",
+            "duration": "5.5s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "template local render and actual full export: /t/change-background/",
+            "duration": "3.6s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "template local render and actual full export: /t/christmas-card-maker/",
+            "duration": "5.8s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "template local render and actual full export: /t/easter-greeting-card/",
+            "duration": "5.3s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "template local render and actual full export: /t/fashion-photo-creator/",
+            "duration": "5.1s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "template local render and actual full export: /t/product-photo-optimizer/",
+            "duration": "3.6s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "template local render and actual full export: /t/party-pic-maker/",
+            "duration": "4.7s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "template local render and actual full export: /t/real-estate-sky-replacer/",
+            "duration": "4.4s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "enterprise demo CTA explains free service availability",
+            "duration": "2.9s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "template local render and actual full export: /t/recipe-photo-designer/",
+            "duration": "5.2s"
+          },
+          {
+            "project": "webkit-390",
+            "name": "template local preset persists background settings without an account",
+            "duration": "5.2s"
+          }
+        ]
+      }
+    ]
+  }
+}

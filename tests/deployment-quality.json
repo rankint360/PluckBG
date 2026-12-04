@@ -219,7 +219,7 @@
       "sha256": "6d8fd2280eab61b4b0fb3608d28b428b560958f89e365f4fffd49edcaeb254c1",
       "cache_control": "public, max-age=0, must-revalidate",
       "content_encoding": "gzip",
-      "wire_bytes": 7201,
+      "wire_bytes": 7182,
       "decoded_bytes": 31511,
       "nosniff": "nosniff"
     },
@@ -238,7 +238,7 @@
       "path": "/t/change-background/",
       "status": 200,
       "matches_local": true,
-      "sha256": "d582fdaed04a7d1c89c6f4d2def2ee083ec4a66d4ae43fbe10c8cf4184da563d",
+      "sha256": "101ba3752fedf81b1fa482a7960cf343a7ddcc2f28be63434a5a5b787c5f9f9b",
       "cache_control": "public, max-age=0, must-revalidate",
       "content_encoding": "gzip",
       "wire_bytes": 13951,
@@ -265,6 +265,17 @@
       "content_encoding": "gzip",
       "wire_bytes": 803,
       "decoded_bytes": 1624,
+      "nosniff": "nosniff"
+    },
+    {
+      "path": "/template-presets.d6af9a641ce2.js",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "d6af9a641ce20061394a8473f4483bd2a0c1935aed497168d802ec0da6f6af02",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "content_encoding": "gzip",
+      "wire_bytes": 862,
+      "decoded_bytes": 1821,
       "nosniff": "nosniff"
     }
   ],

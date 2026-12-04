@@ -2,33 +2,15 @@
 
 Updated: 2026-12-03, America/Los_Angeles.
 
-## Current verification
+## Latest verified release
 
-Implementationd77ed7eface093e1624101bf36e03d5e221b0669 deployed successfully;24 public files and health/CORS passed. Final static1912-page audit and16 contracts passed. Template observer replacement and post-preset chooser readiness repairs are prepared; full latest widget confirmation remains pending.
+Public: https://pluckbg.pages.dev/ . Free and account-free on Cloudflare. Implementation `6dead0f8cf59dd50bcbbfb23ba97ed4c3272085f`; validation commit `6dead0f8cf59dd50bcbbfb23ba97ed4c3272085f`. Pages and Worker builds succeeded;25 public files match local bytes, API health/CORS passed.
 
-### Prior verification
+Core browser suite:59 passed,0 failed,7 intentional scope skips. Expanded widgets:258 passed,0 failed,0 skipped across Chromium320/390/768/1280 and Firefox/WebKit390. All11 template routes passed actual render/export checks in6 projects; preset reloads and brush/effects exports passed pixel assertions. Scene composition/export is tested with a mocked provider.
 
-Implementation42d7d2d6913d85f846aeabbf14d44edfc0d38068 is deployed and23 public files match. Core/performance passed; widgets256/258 passed with2 desktop failures identified from screenshots. All other preset export pixel cases passed. Cross-width notice hiding and desktop carousel swatch accessibility repairs are prepared for fresh confirmation.
+Every-page mobile audit:1912 routes passed at320/390/768px;5736 width measurements,0 overflow/runtime failures.18 public Lighthouse audits passed all median budgets.16 local contracts passed. Static metadata/target audits:1912 HTML,0 missing targets/titles,0 audited metadata issues.
 
-### Prior verification
-
-Follow-up: pinned-runner widget tests isolated persisted background branch/export pixels and2 desktop test navigation assumptions. A template-specific branch adapter and corrected desktop checks are prepared; complete fresh confirmation remains pending.
-
-### Prior verification
-
-Implementationc9e4b15f6ba683ec91a75b1834c3fb72453893d1 is deployed; all22 checked public files match local source, health/CORS pass. Full widget rerun awaits supported pinned Ubuntu24.04 runners after diagnosing slow Ubuntu26.04 dependency downloads. No complete widget pass is claimed yet.
-
-### Prior phase
-
-Latest implementation1a98fe5153c3b33ea12f49e8f1c7b4cbd006e056 deployed successfully; public byte/health/CORS checks and core/performance jobs47280577590 passed. Expanded run47280577710 still had cold-start preset and test-target failures, with2 jobs stalled in browser installation. Repairs are prepared; fresh expanded confirmation remains pending.
-
-### Previous completed evidence
-
-Public: https://pluckbg.pages.dev/ . Free and account-free on Cloudflare. Implementation5f3138c4deedb5b0ae3d7d92ba9101d17774ba30 deployed successfully to Pages/Worker; public bytes and health/CORS verified. CI47269811606 passed59 core browser tests,7 intentional skips and18 public Lighthouse audits (median performance100).
-
-Every-page mobile CI47269811297 passed all1912 routes at320/390/768px:5736 measurements,0 overflow/runtime failures. Expanded widgets completed258 cases:214 passed,44 failed, including several incorrect test selectors and initialization/export timing failures. All66 template rendering/export cases passed real file/pixel checks. Follow-up repairs for preset reload, transparent restore, mobile URL entry, template tabs and availability are prepared; new widget CI remains pending.
-
-Real-user CWV has No Data; no field pass or physical-device certification is claimed. Account/billing/email providers remain intentionally unconfigured.
+See PERFORMANCE_REPORT.md, tests/quality-release.json and the final widget/mobile/Lighthouse JSON reports. Field Core Web Vitals remains No Data; no physical-device or pixel-perfect certification is claimed. Account/billing/email providers, reference native/private integrations, incomplete localization and source-unavailable pages remain disclosed. The next action is routine maintenance or real-user monitoring when traffic supplies field data; no known failures remain in the executed suites.
 
 ## Historical progress log
 
