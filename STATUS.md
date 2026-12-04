@@ -4,6 +4,10 @@ Updated: 2026-12-03, America/Los_Angeles.
 
 ## Current verification
 
+Implementation42d7d2d6913d85f846aeabbf14d44edfc0d38068 is deployed and23 public files match. Core/performance passed; widgets256/258 passed with2 desktop failures identified from screenshots. All other preset export pixel cases passed. Cross-width notice hiding and desktop carousel swatch accessibility repairs are prepared for fresh confirmation.
+
+### Prior verification
+
 Follow-up: pinned-runner widget tests isolated persisted background branch/export pixels and2 desktop test navigation assumptions. A template-specific branch adapter and corrected desktop checks are prepared; complete fresh confirmation remains pending.
 
 ### Prior verification

@@ -1,6 +1,6 @@
 {
-  "path": "/template-presets.0ed8378079b2.js",
-  "sha256": "0ed8378079b2b4d9719e54b430f6f94d695d119bd2668780f71d7294f053c4dc",
+  "path": "/template-presets.72b7c0a5d076.js",
+  "sha256": "72b7c0a5d076a5e38737cc722a793840cc0d0a476f4646f5089e3fced9a9b9c8",
   "pages": [
     "/t/birthday-card-maker/",
     "/t/bmw-mini-edit-car-photo/",
@@ -14,5 +14,8 @@
     "/t/real-estate-sky-replacer/",
     "/t/recipe-photo-designer/"
   ],
-  "purpose": "Restore reference BACKGROUND_SELECTOR image/color branch after saved inputs, without changing vendor bytes."
+  "purpose": "Restore omitted preset background branch and provide semantic keyboard controls for desktop carousel color swatches.",
+  "retained_previous_assets": [
+    "/template-presets.0ed8378079b2.js"
+  ]
 }

@@ -9,6 +9,7 @@
 @media(max-width:900px){#page-content table,.docs table,main table{display:block;max-width:100%;overflow-x:auto;overscroll-behavior-x:contain}#page-content pre,.docs pre,main pre{max-width:100%;overflow-x:auto}#page-content .row>*,.docs,.docs>*{min-width:0}#page-content p,#page-content li,#page-content td,#page-content th{overflow-wrap:anywhere}}
 /* The informational cookie notice must not cover image brushes or edit panels. */
 body:has(.konvajs-content) .vue-component[data-vue-file="./cookies.vue"]{display:none!important}
+body:has(.konvajs-content) #replica-notice{display:none!important}
 /* Keep the independent-service notice in document flow so it cannot cover controls. */
 #replica-notice{position:relative;inset:auto;left:auto;bottom:auto;transform:none;margin:16px auto;width:max-content;white-space:normal;text-align:center;z-index:auto}
 @media(max-width:900px){
