@@ -4,6 +4,10 @@ Updated: 2026-12-03, America/Los_Angeles.
 
 ## Current verification
 
+Follow-up: pinned-runner widget tests isolated persisted background branch/export pixels and2 desktop test navigation assumptions. A template-specific branch adapter and corrected desktop checks are prepared; complete fresh confirmation remains pending.
+
+### Prior verification
+
 Implementationc9e4b15f6ba683ec91a75b1834c3fb72453893d1 is deployed; all22 checked public files match local source, health/CORS pass. Full widget rerun awaits supported pinned Ubuntu24.04 runners after diagnosing slow Ubuntu26.04 dependency downloads. No complete widget pass is claimed yet.
 
 ### Prior phase

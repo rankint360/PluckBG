@@ -9,6 +9,7 @@ PATHS=['/engine.js','/replica.js','/replica.css','/cloudflare-generation.js','/_
 PATHS+=['/editor-bootstrap.js','/boot.css','/studio/app.js','/media/asset-map.js']+['/fonts/'+p.name for p in (ROOT/'dist/fonts').glob('*.woff2')]
 PATHS+=['/','/upload/','/studio/','/studio/style.css','/coverage.json','/replica-coverage/']
 PATHS+=['/blog-archive.json','/blog/page/5/','/t/change-background/']
+PATHS+=['/'+p.name for p in (ROOT/'dist').glob('template-presets.*.js')]
 def check(path):
     request=Request(BASE+path,headers={'Accept-Encoding':'gzip','User-Agent':'PluckBG-owner-release-check'})
     with urlopen(request,timeout=30) as response:

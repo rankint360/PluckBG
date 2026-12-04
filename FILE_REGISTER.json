@@ -4,8 +4,8 @@
   "scope": "All tracked and non-ignored new project files, excluding FILE_REGISTER.json itself",
   "self_exclusion_reason": "Avoid a self-referential content hash",
   "byte_preservation": ".gitattributes disables line-ending conversion",
-  "file_count": 2169,
-  "total_bytes": 204370918,
+  "file_count": 2171,
+  "total_bytes": 204375625,
   "files": [
     {
       "path": ".gitattributes",
@@ -97,9 +97,9 @@
     },
     {
       "path": "RECORD_REGISTER.md",
-      "size_bytes": 60527,
-      "sha256": "c4e672137a8359b91fe96eca1ab69d4f33f26e0d231a1d27a42f2bca2c9b1f6b",
-      "git_blob_sha1": "ed7d011664c1514889896230d94dea1f3bd4090f",
+      "size_bytes": 61969,
+      "sha256": "d2015f300124858ffc7e28cffccaac32bf72a3578a11886c728e7438bcfd0b91",
+      "git_blob_sha1": "5fc63d44a2926d17558bbd9245d9fafb89a75ff8",
       "encoding": "utf-8",
       "category": "project-support"
     },
@@ -121,9 +121,9 @@
     },
     {
       "path": "STATUS.md",
-      "size_bytes": 25337,
-      "sha256": "7b93c81ab168d66ab7ab383fb11ef2124a90d86ffd6745fc062b9458f937268b",
-      "git_blob_sha1": "c7563ad0b4e4d3d8109a8039f693d96d4872c273",
+      "size_bytes": 25620,
+      "sha256": "939ed259c50b464ee6c384812dfd636c1b4bbdff7dbe31ffbc4ee6c482279876",
+      "git_blob_sha1": "fa719e55a5b225f72b65e67691877e16790ce255",
       "encoding": "utf-8",
       "category": "project-support"
     },
@@ -14305,9 +14305,9 @@
     },
     {
       "path": "dist/editor-source.zip",
-      "size_bytes": 272180,
-      "sha256": "4ada2169f43a97de9955e36a10be571313205e33891156daae6796a47da7f38e",
-      "git_blob_sha1": "59c1ff87877f7404c35920ffc5c200afb4e9e9b9",
+      "size_bytes": 272753,
+      "sha256": "48cf29b8784cc2f041d0135168cb43ffa09906822f465aed91c836266e3db858",
+      "git_blob_sha1": "fc582f8bc905e66fc76027268430584799cffd1a",
       "encoding": "binary",
       "category": "website"
     },
@@ -16401,25 +16401,25 @@
     },
     {
       "path": "dist/t/birthday-card-maker/index.html",
-      "size_bytes": 85744,
-      "sha256": "6ac4a50d1c68459b31b26da14368b9674e344ef91b62184b7d53e972cf1d30f0",
-      "git_blob_sha1": "c45d99ef2a028e8057f0389632a1f6410df3e7c4",
+      "size_bytes": 85807,
+      "sha256": "3ba6c5098418641e10b5443589ae4d9fa506afd270616ffad7724c29f2d80a20",
+      "git_blob_sha1": "cb8c82370a8a571b9dce804a9b90652c185251a0",
       "encoding": "utf-8",
       "category": "website"
     },
     {
       "path": "dist/t/bmw-mini-edit-car-photo/index.html",
-      "size_bytes": 62510,
-      "sha256": "031218b0407c35d145609403786602c83339e7480b80c0e8173f334e45627e0e",
-      "git_blob_sha1": "bf8a3feb9d948f4e899fe98ec12c2b1f87a8f353",
+      "size_bytes": 62573,
+      "sha256": "c2e98f072add457876559cfb3b814d31830d13c253ccc3f6d856e3fe37da52ec",
+      "git_blob_sha1": "7aa15a963758303ce0ff53e477c21af32e4ccb60",
       "encoding": "utf-8",
       "category": "website"
     },
     {
       "path": "dist/t/car-photo-optimizer/index.html",
-      "size_bytes": 56914,
-      "sha256": "5cfcfbf41e4d834e8437292759179ebc64aa651a14c98eb836d4dc94f96f6d57",
-      "git_blob_sha1": "22d4bcaae456bb53b6996f36f4483691e2651ffe",
+      "size_bytes": 56977,
+      "sha256": "89649708bd1ab57ccd847c05a17ddf53da24fbd4e6afb30df6e781b83aefff21",
+      "git_blob_sha1": "fd69cc23dd9a39ec4bfc1e98fbe0d2fd88335da1",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -16433,65 +16433,73 @@
     },
     {
       "path": "dist/t/change-background/index.html",
-      "size_bytes": 57923,
-      "sha256": "144b87b9bdaf207675bbe6265dd2f1d749fca5ea5d56d38750df8c3d3a9dda7f",
-      "git_blob_sha1": "c212e229114fec6b1f6b6944c1adc5e7153e0bab",
+      "size_bytes": 57986,
+      "sha256": "a2e34309f5899b7984356c3878ea52e92042b359cb03eab5c1faa2ba27aaca91",
+      "git_blob_sha1": "1f46d051c485c9e88ad6c6f01a31656de34d4ca2",
       "encoding": "utf-8",
       "category": "website"
     },
     {
       "path": "dist/t/christmas-card-maker/index.html",
-      "size_bytes": 75339,
-      "sha256": "2c4ef4b76f1576343863f022e65e50fb6386ab293d955b28d0a8a7d957507cfa",
-      "git_blob_sha1": "b75338f12ef631832d0121bf373671677aedc9f7",
+      "size_bytes": 75402,
+      "sha256": "cb08e3c2bf8e0176714feb862cbbb0f237299ccc297778e33f95233a575c0298",
+      "git_blob_sha1": "8dc2b5309d085bc1cdb0dba350360711fb23646b",
       "encoding": "utf-8",
       "category": "website"
     },
     {
       "path": "dist/t/easter-greeting-card/index.html",
-      "size_bytes": 74408,
-      "sha256": "20426322d9f10e25c13e8784fbaf14afd80e9436efe47b76aa36f91dddde477a",
-      "git_blob_sha1": "8357190435f3907fd44935063f7d831d2176a43b",
+      "size_bytes": 74471,
+      "sha256": "ce57d87167614b99a9acbccb70dd3c19ed43ebd7122efd0c808077c29d8de608",
+      "git_blob_sha1": "b851f44767b1b58deac9ed4366a2119be64b8e2c",
       "encoding": "utf-8",
       "category": "website"
     },
     {
       "path": "dist/t/fashion-photo-creator/index.html",
-      "size_bytes": 52483,
-      "sha256": "3ebf83e4c33d83c666a10f06dc3658e6bcf853fc68b259566e506a8613e72ab6",
-      "git_blob_sha1": "620f55db2e949663125e22aac917cfbbdc72e2e1",
+      "size_bytes": 52546,
+      "sha256": "5f66d8fcc993bd499abde31e94c363230cfae799e5ff5391a6a1b9dc81527962",
+      "git_blob_sha1": "314f44679c0a4481452e43ae47a87c3e5aa0930a",
       "encoding": "utf-8",
       "category": "website"
     },
     {
       "path": "dist/t/party-pic-maker/index.html",
-      "size_bytes": 55575,
-      "sha256": "af2993ec441414c06b25e225a81ff214257b9e2f61f741f41f311641a3eb81c8",
-      "git_blob_sha1": "bb3e0aedb0ab652a78c457724ba97e57cc50c77b",
+      "size_bytes": 55638,
+      "sha256": "0dd2e4a5601e9a59a3669b249f6a71be761f5bc2ffc3925333ee54e72d6e91d4",
+      "git_blob_sha1": "a38da89ee0767a9a4099a020c1110614e95a0827",
       "encoding": "utf-8",
       "category": "website"
     },
     {
       "path": "dist/t/product-photo-optimizer/index.html",
-      "size_bytes": 53053,
-      "sha256": "cae121b3406938e3dccf56e3fd98351158a8747f50441dd1974d3155a65481a1",
-      "git_blob_sha1": "591526d68af10fac923ad49d306eae6bb8443529",
+      "size_bytes": 53116,
+      "sha256": "7becf3e4e672e82169c8c6ba77d1f91440a887606e72a887e8e642c34c351e4a",
+      "git_blob_sha1": "64426003e8c5d0e2ac1349b8965c32af725e2fb2",
       "encoding": "utf-8",
       "category": "website"
     },
     {
       "path": "dist/t/real-estate-sky-replacer/index.html",
-      "size_bytes": 53106,
-      "sha256": "4ec1a0ca97fdeaa9347ed77d5712bf3b59d090db0b5f3b4ca8b5b8d81fd3a592",
-      "git_blob_sha1": "049991e55ed6bc6a6c4f87d522584876b6a84a68",
+      "size_bytes": 53169,
+      "sha256": "c0e6afc67a4753936c6f6f90dbee6e7b22e73b66b0529df8454a3b7a33de345d",
+      "git_blob_sha1": "c8622521e9d406e07a8dd21cb3e86a7ba097968c",
       "encoding": "utf-8",
       "category": "website"
     },
     {
       "path": "dist/t/recipe-photo-designer/index.html",
-      "size_bytes": 52952,
-      "sha256": "7548c926b3bf39b8714cb772278616737413805a4d3a6f6bea57750422b70ff0",
-      "git_blob_sha1": "3217405ee36d065c5398bb40d7c6d6e2ae64128f",
+      "size_bytes": 53015,
+      "sha256": "641bec753a9d30cf27f5baedeeba8c493d005fcaf216c07c113fd6153b99e5f3",
+      "git_blob_sha1": "c4a7ec8c60bbb5e0df9e9b6abada4bf6cf2b4fbf",
+      "encoding": "utf-8",
+      "category": "website"
+    },
+    {
+      "path": "dist/template-presets.0ed8378079b2.js",
+      "size_bytes": 831,
+      "sha256": "0ed8378079b2b4d9719e54b430f6f94d695d119bd2668780f71d7294f053c4dc",
+      "git_blob_sha1": "fe7e86aa35cb71f04f64ecee52adb3d40eabb35e",
       "encoding": "utf-8",
       "category": "website"
     },
@@ -16897,9 +16905,9 @@
     },
     {
       "path": "qa/widgets.behavior.mjs",
-      "size_bytes": 22874,
-      "sha256": "e0b39a63d1560a9e98ab8ff3527e55f31998ac6c8d5584572984dae00138de3b",
-      "git_blob_sha1": "1f5b79db8fe5bbd8f42ed0ba5300454d10203741",
+      "size_bytes": 23006,
+      "sha256": "7a02ae626c1e2b0e0132475f01edaeac5cca29d71049b913ae71b781c1068d7d",
+      "git_blob_sha1": "6f4fc9692edaa84a4f80eacf837e22766a376698",
       "encoding": "utf-8",
       "category": "project-support"
     },
@@ -17184,6 +17192,14 @@
       "category": "project-support"
     },
     {
+      "path": "tests/template-preset-adapter.json",
+      "size_bytes": 641,
+      "sha256": "1f168cac09560040f0adea34c88579ed57c779d900e37c94d828d5c3c6732ab8",
+      "git_blob_sha1": "77094bfe63d446b54a411b576742d3c78c389344",
+      "encoding": "utf-8",
+      "category": "project-support"
+    },
+    {
       "path": "tests/template-renderer.json",
       "size_bytes": 461,
       "sha256": "b10e7014e67db07ebfe3db4c988c63efcdb94e5fc836ab47a831b6ec3719f23f",
@@ -17249,9 +17265,9 @@
     },
     {
       "path": "tools/check_deployment.py",
-      "size_bytes": 2911,
-      "sha256": "29b5e778a84d2a4e799e15c1fe7f86045f4786e7b04f1db3ff3301f45a073e9d",
-      "git_blob_sha1": "79818eb8242428f1c8f0a264314c2770d10e06c6",
+      "size_bytes": 2984,
+      "sha256": "0b7f8d1af8b595c95f50bace17593af547192331db04071b2439f91e532ea3cb",
+      "git_blob_sha1": "bf8751920dd9fa5bf638ac7cba47f159742af1ba",
       "encoding": "utf-8",
       "category": "project-support"
     },
@@ -17273,9 +17289,9 @@
     },
     {
       "path": "tools/package_editor_source.py",
-      "size_bytes": 1066,
-      "sha256": "9104ee125b5d7f4f3f706722607840ffa16ad88f8fa174cfaa16b3ccea0eb94e",
-      "git_blob_sha1": "c6b51404aba82ee7807b4086b3c85bf1868882cc",
+      "size_bytes": 1105,
+      "sha256": "61f7157b609395cf9cb9576879f809ff24692eee1cd652f7afa21ca03bab26d1",
+      "git_blob_sha1": "6e634f73a6089e203a172cb58343986a7c24cf62",
       "encoding": "utf-8",
       "category": "project-support"
     },

@@ -1,0 +1,18 @@
+{
+  "path": "/template-presets.0ed8378079b2.js",
+  "sha256": "0ed8378079b2b4d9719e54b430f6f94d695d119bd2668780f71d7294f053c4dc",
+  "pages": [
+    "/t/birthday-card-maker/",
+    "/t/bmw-mini-edit-car-photo/",
+    "/t/car-photo-optimizer/",
+    "/t/change-background/",
+    "/t/christmas-card-maker/",
+    "/t/easter-greeting-card/",
+    "/t/fashion-photo-creator/",
+    "/t/party-pic-maker/",
+    "/t/product-photo-optimizer/",
+    "/t/real-estate-sky-replacer/",
+    "/t/recipe-photo-designer/"
+  ],
+  "purpose": "Restore reference BACKGROUND_SELECTOR image/color branch after saved inputs, without changing vendor bytes."
+}
