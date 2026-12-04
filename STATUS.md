@@ -4,6 +4,10 @@ Updated: 2026-12-03, America/Los_Angeles.
 
 ## Current verification
 
+Implementationd77ed7eface093e1624101bf36e03d5e221b0669 deployed successfully;24 public files and health/CORS passed. Final static1912-page audit and16 contracts passed. Template observer replacement and post-preset chooser readiness repairs are prepared; full latest widget confirmation remains pending.
+
+### Prior verification
+
 Implementation42d7d2d6913d85f846aeabbf14d44edfc0d38068 is deployed and23 public files match. Core/performance passed; widgets256/258 passed with2 desktop failures identified from screenshots. All other preset export pixel cases passed. Cross-width notice hiding and desktop carousel swatch accessibility repairs are prepared for fresh confirmation.
 
 ### Prior verification

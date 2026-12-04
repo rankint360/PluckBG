@@ -1,6 +1,6 @@
 {
-  "path": "/template-presets.72b7c0a5d076.js",
-  "sha256": "72b7c0a5d076a5e38737cc722a793840cc0d0a476f4646f5089e3fced9a9b9c8",
+  "path": "/template-presets.d6af9a641ce2.js",
+  "sha256": "d6af9a641ce20061394a8473f4483bd2a0c1935aed497168d802ec0da6f6af02",
   "pages": [
     "/t/birthday-card-maker/",
     "/t/bmw-mini-edit-car-photo/",
@@ -16,6 +16,7 @@
   ],
   "purpose": "Restore omitted preset background branch and provide semantic keyboard controls for desktop carousel color swatches.",
   "retained_previous_assets": [
-    "/template-presets.0ed8378079b2.js"
+    "/template-presets.0ed8378079b2.js",
+    "/template-presets.72b7c0a5d076.js"
   ]
 }
