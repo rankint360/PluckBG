@@ -210,3 +210,11 @@ Implementation6ef100f is live with successful Pages/Worker builds.18 Lighthouse 
 ### Browser matrix passed; accessibility follow-up pending — 2026-12-03
 
 Cloudflare implementation1099c942 is live. CI47149478815 browser job passed59 tests,0 failures,7 intentional skips across Chromium/Firefox/WebKit desktop and390px viewports. All three engines completed actual opaque JPEG inference and saved decoded transparent PNG files.13 public runtime files match; API health/CORS and public sample/free-service widgets passed. Full optimized Lighthouse reports identified logo contrast/name and studio availability contrast findings; exact fixes prepared for a final follow-up. Field real-user data remains unavailable, with no field-CWV certification.
+
+## Widget and all-route mobile phase in progress — 2026-12-03
+
+Inventoried all1912 static pages including dynamic Vue modules. Reproduced broken help search, wrong API CTA routing,320px API overflow and private template upload dependency. Repairs are prepared; expanded browser-family and every-route320/390/768px checks plus actual template exports are pending. Previous release evidence remains historical; no exhaustive widget pass is claimed.
+
+### Widget fixes prepared for CI — 2026-12-03
+
+62 static/dynamic widget families inventoried. Search, routing, table overflow, attachment/drop handling, local template processing/full exports/presets, feedback availability, locale fallback and active-editor cookie obstruction repaired. CUA template subject rendering passed; actual saved exports and full every-route mobile measurements await the new CI run. Source/archive/inventory freeze and publication follow. No exhaustive pass is claimed before results.

@@ -4,3 +4,8 @@
 @media(max-width:650px){body:has(#mobile-buttons) #replica-notice{display:none}}
 
 #replica-notice a,#replica-dialog a{color:#075daf}.vue-component[data-vue-file="./cookies.vue"] .banner a,.vue-component[data-vue-file="./cookies.vue"] .banner .btn-link{color:#075c15!important}@media(max-width:650px){body:has(#mobile-buttons) .vue-component[data-vue-file="./cookies.vue"] #wrapper{position:static!important;inset:auto!important;margin:12px!important;transform:none!important}}
+
+/* Keep wide reference documentation usable inside its own scroll regions. */
+@media(max-width:900px){#page-content table,.docs table,main table{display:block;max-width:100%;overflow-x:auto;overscroll-behavior-x:contain}#page-content pre,.docs pre,main pre{max-width:100%;overflow-x:auto}#page-content .row>*,.docs,.docs>*{min-width:0}#page-content p,#page-content li,#page-content td,#page-content th{overflow-wrap:anywhere}}
+/* The informational cookie notice must not cover image brushes or edit panels. */
+body:has(.konvajs-content) .vue-component[data-vue-file="./cookies.vue"]{display:none!important}

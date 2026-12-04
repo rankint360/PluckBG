@@ -1,0 +1,56 @@
+name: Widgets and every-page mobile layouts
+on:
+  push:
+    branches: [main]
+    paths: ['dist/**','qa/**','tools/inventory_widgets.py','tests/widget-inventory.json','.github/workflows/widgets.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pluckbg-widgets-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  widgets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: qa
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: qa/package-lock.json
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium firefox webkit
+      - run: npx playwright test --config widgets.config.mjs
+      - uses: actions/upload-artifact@v5
+        if: always()
+        with:
+          name: widget-behavior
+          path: qa/results/
+          retention-days: 14
+  every-page-mobile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: qa
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: qa/package-lock.json
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npx playwright test --config mobile.config.mjs
+      - uses: actions/upload-artifact@v5
+        if: always()
+        with:
+          name: every-page-mobile
+          path: qa/results/
+          retention-days: 14

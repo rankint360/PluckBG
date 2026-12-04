@@ -35,6 +35,19 @@ window.replicaPrepareImage=async(file,onResize=window.replicaImageNotice)=>{
  }finally{image.close()}
 };
 window.replicaAlreadyCutOut=alreadyCutOut;
+// Template graphs keep their original client renderer, with device-local removal.
+let templateUrl;
+window.replicaTemplateUpload=async upload=>{
+ try{
+  progress('Preparing template image…');
+  let file=upload.file;
+  if(!file){const response=await fetch(upload.url);if(!response.ok)throw Error('Image source returned HTTP '+response.status);file=await response.blob()}
+  const prepared=await window.replicaPrepareImage(file);
+  const result=await alreadyCutOut(prepared.file)?prepared.file:await removeLocal(prepared.file);
+  const url=URL.createObjectURL(result);if(templateUrl)URL.revokeObjectURL(templateUrl);templateUrl=url;
+  return {...upload,result:{url,template:{status:'finished',foreground_type:'other',full_available:true,result_url:url}}};
+ }finally{progress('')}
+};
 function progress(text){let e=document.getElementById('replica-ai-progress');if(!text){e?.remove();return}if(!e){e=document.createElement('div');e.id='replica-ai-progress';e.setAttribute('role','status');e.style.cssText='position:fixed;top:80px;left:50%;transform:translateX(-50%);z-index:200000;background:#fff;padding:12px 22px;border:1px solid #ddd;border-radius:24px;box-shadow:0 3px 20px #0002;font:14px Arial';const label=document.createElement('span');label.className='message';const cancel=document.createElement('button');cancel.type='button';cancel.textContent='Cancel';cancel.style.cssText='margin-left:16px;border:0;background:transparent;color:#0875e9;cursor:pointer';cancel.onclick=()=>window.dispatchEvent(new Event('replica-cancel-ai'));e.append(label,cancel);document.body.append(e)}e.querySelector('.message').textContent=text}
 async function packageLayers(result,original,JSZip){const im=await bitmap(result),c=makeCanvas(im.width,im.height),ctx=c.getContext('2d');ctx.drawImage(im,0,0);const d=ctx.getImageData(0,0,c.width,c.height);for(let i=0;i<d.data.length;i+=4){const a=d.data[i+3];d.data[i]=d.data[i+1]=d.data[i+2]=a;d.data[i+3]=255}ctx.putImageData(d,0,0);const alpha=await blob(c),color=await(await fetch(original)).blob(),colorBytes=new Uint8Array(await color.arrayBuffer()),alphaBytes=new Uint8Array(await alpha.arrayBuffer());const shadow=makeCanvas(c.width,c.height),sc=shadow.getContext('2d');sc.filter='blur(16px)';sc.drawImage(im,12,16);sc.filter='none';const sd=sc.getImageData(0,0,c.width,c.height);for(let i=0;i<sd.data.length;i+=4){sd.data[i]=sd.data[i+1]=sd.data[i+2]=0;sd.data[i+3]=Math.round(sd.data[i+3]*.55)}sc.putImageData(sd,0,0);const shadowBlob=await blob(shadow);
 let zipUrl;

@@ -1,0 +1,2 @@
+import {defineConfig} from '@playwright/test';
+export default defineConfig({testDir:'.',testMatch:'mobile-archive.audit.mjs',timeout:45000,globalTimeout:40*60*1000,fullyParallel:true,workers:4,retries:0,reporter:[['dot'],['./mobile-report.mjs']],outputDir:'results/mobile-artifacts',use:{baseURL:'http://127.0.0.1:4173',browserName:'chromium',viewport:{width:390,height:844},trace:'off',screenshot:'off'},webServer:{command:'python ../tests/serve_local.py',url:'http://127.0.0.1:4173',reuseExistingServer:!process.env.CI,timeout:30000}});

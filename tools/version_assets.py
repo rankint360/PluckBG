@@ -1,6 +1,6 @@
 """Content-derived versions without invalidating unrelated page assets."""
 from pathlib import Path
-import re,hashlib,json,subprocess
+import re,hashlib,json,subprocess,time
 ROOT=Path(__file__).resolve().parents[1];D=ROOT/'dist'
 git=['git','-c','safe.directory='+str(ROOT)]
 def previous(path):
@@ -38,6 +38,12 @@ for p in [*D.rglob('*.html'),ROOT/'tests/engine-harness.html']:
  updated=re.sub(r'''<meta\b[^>]*\bproperty=["']snowplow["'][^>]*>''','<meta property="snowplow" content=\'{"enabled":false,"custom_events_enabled":false}\'>',updated,flags=re.I)
  updated=re.sub(r'("hotjarEnabled"\s*:\s*)true',r'\1false',updated)
  if updated!=source:
-  pending=p.with_suffix('.html.pending');pending.write_text(updated,encoding='utf8');pending.replace(p);changed+=1
+  pending=p.with_suffix('.html.pending');pending.write_text(updated,encoding='utf8')
+  for attempt in range(7):
+   try:pending.replace(p);break
+   except PermissionError:
+    if attempt==6:raise
+    time.sleep(.05*2**attempt)
+  changed+=1
 manifest.write_text(json.dumps({'schema_version':1,'scope':'Unchanged assets retain their existing content-derived cache key; changed assets use their own SHA-256 prefix.','assets':assets},indent=2)+'\n',encoding='utf8')
 print('Versioned changed asset references in',changed,'HTML files')
