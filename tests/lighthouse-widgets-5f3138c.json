@@ -1,0 +1,925 @@
+{
+  "date": "2026-12-03",
+  "commit": "5f3138c4deedb5b0ae3d7d92ba9101d17774ba30",
+  "run": 47269811606,
+  "scope": "18 public lab audits; not real-user field CWV",
+  "results": [
+    {
+      "key": "home-mobile-1",
+      "route": "/",
+      "profile": "mobile",
+      "run": 1,
+      "fetchTime": "2026-12-04T04:53:49.323Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 1529.5770000000002,
+      "cls": 0.002358996510665888,
+      "tbt_ms": 0,
+      "fcp_ms": 978.0680000000002,
+      "findings": [
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0.5,
+          "displayValue": "Est savings of 47 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "displayValue": "Est savings of 96 KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0,
+          "displayValue": "Est savings of 140 ms"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "home-mobile-2",
+      "route": "/",
+      "profile": "mobile",
+      "run": 2,
+      "fetchTime": "2026-12-04T04:53:55.368Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 1596.3582000000001,
+      "cls": 0,
+      "tbt_ms": 0,
+      "fcp_ms": 921.3582,
+      "findings": [
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "score": 0.99,
+          "displayValue": "1.6 s"
+        },
+        {
+          "id": "mainthread-work-breakdown",
+          "title": "Minimize main-thread work",
+          "score": 0.5,
+          "displayValue": "4.4 s"
+        },
+        {
+          "id": "bootup-time",
+          "title": "Reduce JavaScript execution time",
+          "score": 0.5,
+          "displayValue": "3.9 s"
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0.5,
+          "displayValue": "Est savings of 46 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "displayValue": "Est savings of 121 KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0,
+          "displayValue": "Est savings of 140 ms"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "home-mobile-3",
+      "route": "/",
+      "profile": "mobile",
+      "run": 3,
+      "fetchTime": "2026-12-04T04:54:01.106Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 1594.5292,
+      "cls": 0.002358996510665888,
+      "tbt_ms": 0,
+      "fcp_ms": 919.5292,
+      "findings": [
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "score": 0.99,
+          "displayValue": "1.6 s"
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0.5,
+          "displayValue": "Est savings of 46 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "displayValue": "Est savings of 96 KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0,
+          "displayValue": "Est savings of 140 ms"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "upload-mobile-1",
+      "route": "/upload/",
+      "profile": "mobile",
+      "run": 1,
+      "fetchTime": "2026-12-04T04:54:06.691Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 918.77075,
+      "cls": 0.001212110246448188,
+      "tbt_ms": 0,
+      "fcp_ms": 918.77075,
+      "findings": [
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0.5,
+          "displayValue": "Est savings of 37 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0.5,
+          "displayValue": "Est savings of 51 KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0,
+          "displayValue": "Est savings of 140 ms"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "upload-mobile-2",
+      "route": "/upload/",
+      "profile": "mobile",
+      "run": 2,
+      "fetchTime": "2026-12-04T04:54:12.305Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 919.66105,
+      "cls": 0.001212110246448188,
+      "tbt_ms": 0,
+      "fcp_ms": 919.66105,
+      "findings": [
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0.5,
+          "displayValue": "Est savings of 37 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0.5,
+          "displayValue": "Est savings of 51 KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0,
+          "displayValue": "Est savings of 140 ms"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "upload-mobile-3",
+      "route": "/upload/",
+      "profile": "mobile",
+      "run": 3,
+      "fetchTime": "2026-12-04T04:54:17.850Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 919.2832,
+      "cls": 0.001212110246448188,
+      "tbt_ms": 0,
+      "fcp_ms": 919.2832,
+      "findings": [
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0.5,
+          "displayValue": "Est savings of 37 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0.5,
+          "displayValue": "Est savings of 51 KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0,
+          "displayValue": "Est savings of 140 ms"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "studio-mobile-1",
+      "route": "/studio/",
+      "profile": "mobile",
+      "run": 1,
+      "fetchTime": "2026-12-04T04:54:23.325Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 1250.06435,
+      "cls": 0.004841862640729283,
+      "tbt_ms": 0,
+      "fcp_ms": 950.06435,
+      "findings": [
+        {
+          "id": "unsized-images",
+          "title": "Image elements do not have explicit `width` and `height`",
+          "score": 0.5
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0.5,
+          "displayValue": "Est savings of 64 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "displayValue": "Est savings of 183 KiB"
+        },
+        {
+          "id": "lcp-discovery-insight",
+          "title": "LCP request discovery",
+          "score": 0
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0,
+          "displayValue": "Est savings of 110 ms"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "studio-mobile-2",
+      "route": "/studio/",
+      "profile": "mobile",
+      "run": 2,
+      "fetchTime": "2026-12-04T04:54:29.338Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 1218.90735,
+      "cls": 0.004841862640729283,
+      "tbt_ms": 0,
+      "fcp_ms": 918.90735,
+      "findings": [
+        {
+          "id": "unsized-images",
+          "title": "Image elements do not have explicit `width` and `height`",
+          "score": 0.5
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0.5,
+          "displayValue": "Est savings of 63 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "displayValue": "Est savings of 183 KiB"
+        },
+        {
+          "id": "lcp-discovery-insight",
+          "title": "LCP request discovery",
+          "score": 0
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0,
+          "displayValue": "Est savings of 120 ms"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "studio-mobile-3",
+      "route": "/studio/",
+      "profile": "mobile",
+      "run": 3,
+      "fetchTime": "2026-12-04T04:54:35.666Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 1292.41165,
+      "cls": 0.004841862640729283,
+      "tbt_ms": 0,
+      "fcp_ms": 917.41165,
+      "findings": [
+        {
+          "id": "unsized-images",
+          "title": "Image elements do not have explicit `width` and `height`",
+          "score": 0.5
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0.5,
+          "displayValue": "Est savings of 63 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "displayValue": "Est savings of 183 KiB"
+        },
+        {
+          "id": "lcp-discovery-insight",
+          "title": "LCP request discovery",
+          "score": 0
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0,
+          "displayValue": "Est savings of 140 ms"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "home-desktop-1",
+      "route": "/",
+      "profile": "desktop",
+      "run": 1,
+      "fetchTime": "2026-12-04T04:54:41.513Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 417.18764999999996,
+      "cls": 0.001111893810718911,
+      "tbt_ms": 0,
+      "fcp_ms": 261.18764999999996,
+      "findings": [
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0,
+          "displayValue": "Est savings of 46 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "displayValue": "Est savings of 113 KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0.5
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "home-desktop-2",
+      "route": "/",
+      "profile": "desktop",
+      "run": 2,
+      "fetchTime": "2026-12-04T04:54:47.132Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 420.86225,
+      "cls": 0.001111893810718911,
+      "tbt_ms": 0,
+      "fcp_ms": 260.86225,
+      "findings": [
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0,
+          "displayValue": "Est savings of 46 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "displayValue": "Est savings of 113 KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0.5
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "home-desktop-3",
+      "route": "/",
+      "profile": "desktop",
+      "run": 3,
+      "fetchTime": "2026-12-04T04:54:52.810Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 420.53355,
+      "cls": 0.001111893810718911,
+      "tbt_ms": 0,
+      "fcp_ms": 260.46035,
+      "findings": [
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0,
+          "displayValue": "Est savings of 46 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "displayValue": "Est savings of 113 KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0.5
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "upload-desktop-1",
+      "route": "/upload/",
+      "profile": "desktop",
+      "run": 1,
+      "fetchTime": "2026-12-04T04:54:58.509Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 259.2258,
+      "cls": 0.0004947944880040279,
+      "tbt_ms": 0,
+      "fcp_ms": 259.2258,
+      "findings": [
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0.5,
+          "displayValue": "Est savings of 37 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0.5,
+          "displayValue": "Est savings of 53 KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0.5
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "upload-desktop-2",
+      "route": "/upload/",
+      "profile": "desktop",
+      "run": 2,
+      "fetchTime": "2026-12-04T04:55:03.976Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 259.4048,
+      "cls": 0.0004947944880040279,
+      "tbt_ms": 0,
+      "fcp_ms": 259.4048,
+      "findings": [
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0.5,
+          "displayValue": "Est savings of 37 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0.5,
+          "displayValue": "Est savings of 53 KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0.5
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "upload-desktop-3",
+      "route": "/upload/",
+      "profile": "desktop",
+      "run": 3,
+      "fetchTime": "2026-12-04T04:55:09.500Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 260.65835,
+      "cls": 0.0004947944880040279,
+      "tbt_ms": 0,
+      "fcp_ms": 260.65835,
+      "findings": [
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0.5,
+          "displayValue": "Est savings of 37 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0.5,
+          "displayValue": "Est savings of 53 KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0.5
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "studio-desktop-1",
+      "route": "/studio/",
+      "profile": "desktop",
+      "run": 1,
+      "fetchTime": "2026-12-04T04:55:15.007Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 379.1807999999999,
+      "cls": 0.005337049104588664,
+      "tbt_ms": 0,
+      "fcp_ms": 259.14194999999995,
+      "findings": [
+        {
+          "id": "unsized-images",
+          "title": "Image elements do not have explicit `width` and `height`",
+          "score": 0.5
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0,
+          "displayValue": "Est savings of 63 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "displayValue": "Est savings of 180 KiB"
+        },
+        {
+          "id": "lcp-discovery-insight",
+          "title": "LCP request discovery",
+          "score": 0
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0.5
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "studio-desktop-2",
+      "route": "/studio/",
+      "profile": "desktop",
+      "run": 2,
+      "fetchTime": "2026-12-04T04:55:20.974Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 379.13239999999996,
+      "cls": 0.005337049104588664,
+      "tbt_ms": 0,
+      "fcp_ms": 259.13239999999996,
+      "findings": [
+        {
+          "id": "unsized-images",
+          "title": "Image elements do not have explicit `width` and `height`",
+          "score": 0.5
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0,
+          "displayValue": "Est savings of 63 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "displayValue": "Est savings of 180 KiB"
+        },
+        {
+          "id": "lcp-discovery-insight",
+          "title": "LCP request discovery",
+          "score": 0
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0.5
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "key": "studio-desktop-3",
+      "route": "/studio/",
+      "profile": "desktop",
+      "run": 3,
+      "fetchTime": "2026-12-04T04:55:26.961Z",
+      "lighthouseVersion": "13.7.0",
+      "categories": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "lcp_ms": 359.9806,
+      "cls": 0.005337049104588664,
+      "tbt_ms": 0,
+      "fcp_ms": 259.9806,
+      "findings": [
+        {
+          "id": "unsized-images",
+          "title": "Image elements do not have explicit `width` and `height`",
+          "score": 0.5
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0,
+          "displayValue": "Est savings of 63 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "displayValue": "Est savings of 180 KiB"
+        },
+        {
+          "id": "lcp-discovery-insight",
+          "title": "LCP request discovery",
+          "score": 0
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0.5
+        }
+      ],
+      "warnings": []
+    }
+  ],
+  "medians": [
+    {
+      "profile": "mobile",
+      "route": "/",
+      "lcp_ms": 1594.5292,
+      "cls": 0.002358996510665888,
+      "tbt_ms": 0,
+      "performance": 1
+    },
+    {
+      "profile": "mobile",
+      "route": "/upload/",
+      "lcp_ms": 919.2832,
+      "cls": 0.001212110246448188,
+      "tbt_ms": 0,
+      "performance": 1
+    },
+    {
+      "profile": "mobile",
+      "route": "/studio/",
+      "lcp_ms": 1250.06435,
+      "cls": 0.004841862640729283,
+      "tbt_ms": 0,
+      "performance": 1
+    },
+    {
+      "profile": "desktop",
+      "route": "/",
+      "lcp_ms": 420.53355,
+      "cls": 0.001111893810718911,
+      "tbt_ms": 0,
+      "performance": 1
+    },
+    {
+      "profile": "desktop",
+      "route": "/upload/",
+      "lcp_ms": 259.4048,
+      "cls": 0.0004947944880040279,
+      "tbt_ms": 0,
+      "performance": 1
+    },
+    {
+      "profile": "desktop",
+      "route": "/studio/",
+      "lcp_ms": 379.13239999999996,
+      "cls": 0.005337049104588664,
+      "tbt_ms": 0,
+      "performance": 1
+    }
+  ]
+}

@@ -4,9 +4,11 @@ Updated: 2026-12-03, America/Los_Angeles.
 
 ## Current verification
 
-Public: https://pluckbg.pages.dev/ . Free and account-free on Cloudflare. Published implementation bf78b041a2c00736b6c3d9966fec56e605b4b569: Pages/Worker builds succeeded; core CI47263091274 passed59 browser tests and18 public Lighthouse audits. Real-user CWV has No Data; no field or physical-device certification.
+Public: https://pluckbg.pages.dev/ . Free and account-free on Cloudflare. Implementation5f3138c4deedb5b0ae3d7d92ba9101d17774ba30 deployed successfully to Pages/Worker; public bytes and health/CORS verified. CI47269811606 passed59 core browser tests,7 intentional skips and18 public Lighthouse audits (median performance100).
 
-Expanded audit47263091750 found31 mobile layout failures among1912 routes and widget failures/timeouts. These are preserved in the Record Register and baseline report. Follow-up fixes address shared notice obstruction, responsive overflow, search, language/form handling, attachments, asynchronous edit verification and blog pagination. Fresh sharded CI and deployment verification are pending; the site is not certified completely passing yet. Account/billing/email providers remain intentionally unconfigured.
+Every-page mobile CI47269811297 passed all1912 routes at320/390/768px:5736 measurements,0 overflow/runtime failures. Expanded widgets completed258 cases:214 passed,44 failed, including several incorrect test selectors and initialization/export timing failures. All66 template rendering/export cases passed real file/pixel checks. Follow-up repairs for preset reload, transparent restore, mobile URL entry, template tabs and availability are prepared; new widget CI remains pending.
+
+Real-user CWV has No Data; no field pass or physical-device certification is claimed. Account/billing/email providers remain intentionally unconfigured.
 
 ## Historical progress log
 

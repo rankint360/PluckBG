@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-03",
+  "commit": "5f3138c4deedb5b0ae3d7d92ba9101d17774ba30",
+  "workflow_run": 47269811297,
+  "checked": 1912,
+  "passed": 1912,
+  "failed": 0,
+  "width_checks": 5736,
+  "shards": [
+    {
+      "job_id": 144829372509,
+      "date": "2026-12-03",
+      "scope": "Every static HTML route in Chromium at320/390/768px. Automated overflow/runtime checks, not physical-device or pixel-perfect visual certification.",
+      "status": "passed",
+      "checked": 478,
+      "passed": 478,
+      "failed": 0,
+      "width_checks": 1434
+    },
+    {
+      "job_id": 144829372855,
+      "date": "2026-12-03",
+      "scope": "Every static HTML route in Chromium at320/390/768px. Automated overflow/runtime checks, not physical-device or pixel-perfect visual certification.",
+      "status": "passed",
+      "checked": 478,
+      "passed": 478,
+      "failed": 0,
+      "width_checks": 1434
+    },
+    {
+      "job_id": 144829372973,
+      "date": "2026-12-03",
+      "scope": "Every static HTML route in Chromium at320/390/768px. Automated overflow/runtime checks, not physical-device or pixel-perfect visual certification.",
+      "status": "passed",
+      "checked": 478,
+      "passed": 478,
+      "failed": 0,
+      "width_checks": 1434
+    },
+    {
+      "job_id": 144829373032,
+      "date": "2026-12-03",
+      "scope": "Every static HTML route in Chromium at320/390/768px. Automated overflow/runtime checks, not physical-device or pixel-perfect visual certification.",
+      "status": "passed",
+      "checked": 478,
+      "passed": 478,
+      "failed": 0,
+      "width_checks": 1434
+    }
+  ]
+}
