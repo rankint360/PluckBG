@@ -8,10 +8,10 @@ permissions:
   contents: read
 concurrency:
   group: pluckbg-quality-${{ github.ref }}
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   browsers:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     defaults:
       run:
@@ -33,7 +33,7 @@ jobs:
           path: qa/results/
           retention-days: 14
   performance:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 35
     defaults:
       run:

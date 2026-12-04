@@ -18,11 +18,11 @@
       "path": "/replica.js",
       "status": 200,
       "matches_local": true,
-      "sha256": "2305eb6831990b2fc74672e6e801c405309ae1414ba85fc475882bd11656682c",
+      "sha256": "efd395cf9c0c452517737e5fd7e8ed4e9e655043627c06bf7cf06b5d83759d83",
       "cache_control": "public, max-age=0, must-revalidate",
       "content_encoding": "gzip",
-      "wire_bytes": 7941,
-      "decoded_bytes": 24737,
+      "wire_bytes": 8108,
+      "decoded_bytes": 25118,
       "nosniff": "nosniff"
     },
     {
@@ -150,10 +150,10 @@
       "path": "/",
       "status": 200,
       "matches_local": true,
-      "sha256": "f6d82f8415309c20bfa85f63e715d08176cd5c3d36503908de4ec55653a60f31",
+      "sha256": "5fa90774c8b794cd404657cd116199570bb1ebb17e7e1cb52bf1e53adbd900aa",
       "cache_control": "public, max-age=0, must-revalidate",
       "content_encoding": "gzip",
-      "wire_bytes": 12312,
+      "wire_bytes": 12313,
       "decoded_bytes": 47172,
       "nosniff": "nosniff"
     },
@@ -161,7 +161,7 @@
       "path": "/upload/",
       "status": 200,
       "matches_local": true,
-      "sha256": "927ef4860931b0a624cc1d08819596c6b6b0ba96adae823d53460181f35af913",
+      "sha256": "e854c038e7b332f2d4fb1a021571ab685484f27cb108a2533889883e73383246",
       "cache_control": "public, max-age=0, must-revalidate",
       "content_encoding": "gzip",
       "wire_bytes": 6325,
@@ -210,6 +210,39 @@
       "content_encoding": "gzip",
       "wire_bytes": 34688,
       "decoded_bytes": 229432,
+      "nosniff": "nosniff"
+    },
+    {
+      "path": "/blog-archive.json",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "6d8fd2280eab61b4b0fb3608d28b428b560958f89e365f4fffd49edcaeb254c1",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "content_encoding": "gzip",
+      "wire_bytes": 7182,
+      "decoded_bytes": 31511,
+      "nosniff": "nosniff"
+    },
+    {
+      "path": "/blog/page/5/",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "90cfea462126c40fd276821478cc0bca89f25318cb2f8fc125ea41c44bad21f8",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "content_encoding": "gzip",
+      "wire_bytes": 10042,
+      "decoded_bytes": 40868,
+      "nosniff": "nosniff"
+    },
+    {
+      "path": "/t/change-background/",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "144b87b9bdaf207675bbe6265dd2f1d749fca5ea5d56d38750df8c3d3a9dda7f",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "content_encoding": "gzip",
+      "wire_bytes": 13927,
+      "decoded_bytes": 57923,
       "nosniff": "nosniff"
     }
   ],

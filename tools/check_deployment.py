@@ -8,6 +8,7 @@ BASE='https://pluckbg.pages.dev'
 PATHS=['/engine.js','/replica.js','/replica.css','/cloudflare-generation.js','/_reference/vite/assets/application-796ee0a1.js','/vendor/jszip-3.10.2.mjs','/api-independent/','/service-status/']
 PATHS+=['/editor-bootstrap.js','/boot.css','/studio/app.js','/media/asset-map.js']+['/fonts/'+p.name for p in (ROOT/'dist/fonts').glob('*.woff2')]
 PATHS+=['/','/upload/','/studio/','/studio/style.css','/coverage.json','/replica-coverage/']
+PATHS+=['/blog-archive.json','/blog/page/5/','/t/change-background/']
 def check(path):
     request=Request(BASE+path,headers={'Accept-Encoding':'gzip','User-Agent':'PluckBG-owner-release-check'})
     with urlopen(request,timeout=30) as response:

@@ -4,6 +4,10 @@ Updated: 2026-12-03, America/Los_Angeles.
 
 ## Current verification
 
+Implementationc9e4b15f6ba683ec91a75b1834c3fb72453893d1 is deployed; all22 checked public files match local source, health/CORS pass. Full widget rerun awaits supported pinned Ubuntu24.04 runners after diagnosing slow Ubuntu26.04 dependency downloads. No complete widget pass is claimed yet.
+
+### Prior phase
+
 Latest implementation1a98fe5153c3b33ea12f49e8f1c7b4cbd006e056 deployed successfully; public byte/health/CORS checks and core/performance jobs47280577590 passed. Expanded run47280577710 still had cold-start preset and test-target failures, with2 jobs stalled in browser installation. Repairs are prepared; fresh expanded confirmation remains pending.
 
 ### Previous completed evidence
