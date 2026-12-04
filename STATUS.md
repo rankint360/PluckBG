@@ -4,6 +4,10 @@ Updated: 2026-12-03, America/Los_Angeles.
 
 ## Current verification
 
+Latest implementation1a98fe5153c3b33ea12f49e8f1c7b4cbd006e056 deployed successfully; public byte/health/CORS checks and core/performance jobs47280577590 passed. Expanded run47280577710 still had cold-start preset and test-target failures, with2 jobs stalled in browser installation. Repairs are prepared; fresh expanded confirmation remains pending.
+
+### Previous completed evidence
+
 Public: https://pluckbg.pages.dev/ . Free and account-free on Cloudflare. Implementation5f3138c4deedb5b0ae3d7d92ba9101d17774ba30 deployed successfully to Pages/Worker; public bytes and health/CORS verified. CI47269811606 passed59 core browser tests,7 intentional skips and18 public Lighthouse audits (median performance100).
 
 Every-page mobile CI47269811297 passed all1912 routes at320/390/768px:5736 measurements,0 overflow/runtime failures. Expanded widgets completed258 cases:214 passed,44 failed, including several incorrect test selectors and initialization/export timing failures. All66 template rendering/export cases passed real file/pixel checks. Follow-up repairs for preset reload, transparent restore, mobile URL entry, template tabs and availability are prepared; new widget CI remains pending.
