@@ -17,3 +17,8 @@ Implementation b4e1850f698ee545dd855159e2f19350b682c7e4 is live at https://pluck
 ## Final phone fix verified — 2026-12-03
 
 Current Cloudflare implementation8baa7813f9d84a8d21aa41a19e3265cd23ada83d corrects the notice selector from a class to the actual toolbar ID. Both builds succeeded. A fresh390px browser viewport hides the notice automatically, has scrollWidth390 and opens Download without dismissal. Public opaque sample removal and Max export passed:960x1440 PNG,1688108bytes, decoded subject preview, retained Save PNG link,0 console errors/warnings. Desktop public sample also passed:1152x1440 PNG,699697bytes. OS file persistence and physical devices are not claimed. First-use model loading was observed and remains a substantial external download. Eight public files, gzip/cache and API/CORS checks passed again. No route paths or core JS changed in this follow-up; previous all-route/static/contract results retain their stated scope. Machine evidence is in tests/quality-release.json and tests/deployment-quality.json.
+
+
+## December 3 browser/performance release
+
+The current verified Cloudflare release and exact scope are documented in PERFORMANCE_REPORT.md. CI47151405396 passed59 browser tests and18 public Lighthouse audits. Earlier pending/untested-browser descriptions in this audit are historical. Field CWV still has No Data; physical devices/every-widget parity are not certified.

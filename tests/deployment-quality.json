@@ -106,10 +106,10 @@
       "path": "/boot.css",
       "status": 200,
       "matches_local": true,
-      "sha256": "24b73cb268e6b6faca5f418555ac915dc03d5a4d4659e9ca654481d5b349e50a",
+      "sha256": "cb6360018d3d08fa56494c52f64231dd81bd86a17aa9b68f0b038813ef11ea94",
       "cache_control": "public, max-age=0, must-revalidate",
       "content_encoding": "gzip",
-      "wire_bytes": 1496,
+      "wire_bytes": 1497,
       "decoded_bytes": 4844,
       "nosniff": "nosniff"
     },
@@ -120,7 +120,7 @@
       "sha256": "70c6a9fa94ab70baae2c3e47eb39e8441eefe0a52c06f0058e935c34df00accf",
       "cache_control": "public, max-age=0, must-revalidate",
       "content_encoding": "gzip",
-      "wire_bytes": 4572,
+      "wire_bytes": 4591,
       "decoded_bytes": 12693,
       "nosniff": "nosniff"
     },
@@ -144,6 +144,72 @@
       "content_encoding": "",
       "wire_bytes": 7816,
       "decoded_bytes": 7816,
+      "nosniff": "nosniff"
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "fc5c224884f9378534ad684905e7d7cf4594b84b3031885bb3109188b5e1731c",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "content_encoding": "gzip",
+      "wire_bytes": 12280,
+      "decoded_bytes": 47172,
+      "nosniff": "nosniff"
+    },
+    {
+      "path": "/upload/",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "d912001f9ce38a2f9adf4711c7fbcd36cf068221be288fad141cda38414872ac",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "content_encoding": "gzip",
+      "wire_bytes": 6291,
+      "decoded_bytes": 20242,
+      "nosniff": "nosniff"
+    },
+    {
+      "path": "/studio/",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "201a6ea14fac09885fe361beee0fb90a8052f3451c9d83bb76a9da6f73486f5a",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "content_encoding": "gzip",
+      "wire_bytes": 3240,
+      "decoded_bytes": 9047,
+      "nosniff": "nosniff"
+    },
+    {
+      "path": "/studio/style.css",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "93a815cdb2e125ad474d780506dcdefb83beba65dff113a9f979e8fa202e957f",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "content_encoding": "gzip",
+      "wire_bytes": 2885,
+      "decoded_bytes": 9340,
+      "nosniff": "nosniff"
+    },
+    {
+      "path": "/coverage.json",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "2e936085acff8347988dc8d74819f72a53b4960fa5b679e380d242ef7a8167a8",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "content_encoding": "gzip",
+      "wire_bytes": 38023,
+      "decoded_bytes": 345520,
+      "nosniff": "nosniff"
+    },
+    {
+      "path": "/replica-coverage/",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "a136c49936a7ea1438b3efcbf4147dc7c5fb47655beb145ea9c93a344a077d26",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "content_encoding": "gzip",
+      "wire_bytes": 34689,
+      "decoded_bytes": 229432,
       "nosniff": "nosniff"
     }
   ],

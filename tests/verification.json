@@ -92,5 +92,116 @@
     ],
     "browser": "Desktop and 390px PNG decoded previews; full editor erase/restore; isolated ZIP/brush pixel roundtrip. No physical device or OS download persistence claim.",
     "publication": "Cloudflare implementation 8baa7813f9d84a8d21aa41a19e3265cd23ada83d; both builds successful.1911/1911 routes passed during audit; follow-up changed CSS selector/cache versions only. Public phone removal, unobstructed Download and960x1440 PNG preview passed2026-12-03."
-  }
+  },
+  "latest_release_2026_12_03": {
+    "date": "2026-12-03",
+    "origin": "https://pluckbg.pages.dev",
+    "mode": "free and account-free",
+    "implementation_commit": "59dab6413ed928f78d108d579e39e360760f4db6",
+    "implementation_tree": "1263b85f0529dd10b0d88ec638260483a262cd9e",
+    "builds": [
+      {
+        "name": "Workers Builds: pluckbg-api",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Cloudflare Pages",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "browser": {
+      "run_id": 47151405396,
+      "passed": 59,
+      "failed": 0,
+      "skipped": 7,
+      "report": "tests/browser-final.json"
+    },
+    "lighthouse": {
+      "audits": 18,
+      "budgets_passed": true,
+      "medians": [
+        {
+          "profile": "mobile",
+          "route": "/",
+          "lcp_ms": 1666.76435,
+          "cls": 0,
+          "tbt_ms": 0,
+          "performance": 1
+        },
+        {
+          "profile": "mobile",
+          "route": "/upload/",
+          "lcp_ms": 916.0771,
+          "cls": 0.001212110246448188,
+          "tbt_ms": 0,
+          "performance": 1
+        },
+        {
+          "profile": "mobile",
+          "route": "/studio/",
+          "lcp_ms": 1217.22425,
+          "cls": 0.004841862640729283,
+          "tbt_ms": 0,
+          "performance": 1
+        },
+        {
+          "profile": "desktop",
+          "route": "/",
+          "lcp_ms": 415.66065000000003,
+          "cls": 0.001111893810718911,
+          "tbt_ms": 0,
+          "performance": 1
+        },
+        {
+          "profile": "desktop",
+          "route": "/upload/",
+          "lcp_ms": 256.81510000000003,
+          "cls": 0.0004838601406765315,
+          "tbt_ms": 0,
+          "performance": 1
+        },
+        {
+          "profile": "desktop",
+          "route": "/studio/",
+          "lcp_ms": 375.52919999999995,
+          "cls": 0.005337049104588664,
+          "tbt_ms": 0,
+          "performance": 1
+        }
+      ],
+      "report": "tests/lighthouse-final.json"
+    },
+    "field_core_web_vitals": {
+      "data": "No Data",
+      "pass_certified": false
+    },
+    "static_html": {
+      "checked": 1912,
+      "missing_local_targets": 0,
+      "missing_titles": 0,
+      "audited_metadata_issues": 0
+    },
+    "public_routes": {
+      "checked": 1911,
+      "passed": 1911,
+      "failed": 0,
+      "scope": "Anonymous HEAD status checks for every static HTML route; metadata checked locally; does not execute widgets or establish Core Web Vitals"
+    },
+    "public_file_comparisons": 19,
+    "contracts": {
+      "passed": 16,
+      "failed": 0,
+      "scope": "Earlier unchanged contract behavior"
+    },
+    "scope_limits": [
+      "Physical devices and OS browser builds not certified",
+      "Not every widget or segmentation input exercised",
+      "No field Core Web Vitals data",
+      "No auth/payment/email providers under selected scope",
+      "Incomplete localization and source-unavailable pages disclosed"
+    ]
+  },
+  "history_notice": "Earlier sections are historical evidence; latest_release_2026_12_03 supersedes old current-state claims."
 }

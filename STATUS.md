@@ -1,4 +1,15 @@
-# PluckBG â€” Status
+# PluckBG Status
+
+Updated: 2026-12-03, America/Los_Angeles.
+
+## Latest verified release
+
+Public: https://pluckbg.pages.dev/ . Free and account-free on Cloudflare. Implementation `59dab6413ed928f78d108d579e39e360760f4db6`; both Cloudflare builds succeeded. CI 47151405396: 59 browser tests passed, 0 failed, 7 documented scope skips; 18 public Lighthouse audits passed all median lab budgets. All three engines completed actual opaque inference and saved transparent PNGs.19 public files byte-match; API health/CORS passed. 1,912 static HTML files have 0 missing local targets/titles and 0 audited metadata issues; 1,911 public routes passed on preceding route-identical release.
+
+See PERFORMANCE_REPORT.md and tests/quality-release.json. Real-user CWV has No Data; no field pass or physical-device certification is claimed. Account/billing/email features remain intentionally unconfigured. Archive/localization/source gaps are disclosed. The older Sites host is historical.
+
+## Historical progress log
+
 
 Updated: 2026-11-28, America/Los_Angeles.
 

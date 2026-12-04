@@ -1,22 +1,86 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "origin": "https://pluckbg.pages.dev",
-  "implementation_commit": "8baa7813f9d84a8d21aa41a19e3265cd23ada83d",
-  "implementation_tree": "09a90af708884dbc042c15366a50027f56850455",
+  "mode": "free and account-free",
+  "implementation_commit": "59dab6413ed928f78d108d579e39e360760f4db6",
+  "implementation_tree": "1263b85f0529dd10b0d88ec638260483a262cd9e",
   "builds": [
     {
-      "name": "Cloudflare Pages",
+      "name": "Workers Builds: pluckbg-api",
+      "status": "completed",
       "conclusion": "success"
     },
     {
-      "name": "Workers Builds: pluckbg-api",
+      "name": "Cloudflare Pages",
+      "status": "completed",
       "conclusion": "success"
     }
   ],
-  "public_routes": {
-    "checked": 1911,
-    "passed": 1911,
-    "failed": 0
+  "browser": {
+    "run_id": 47151405396,
+    "passed": 59,
+    "failed": 0,
+    "skipped": 7,
+    "report": "tests/browser-final.json"
+  },
+  "lighthouse": {
+    "audits": 18,
+    "budgets_passed": true,
+    "medians": [
+      {
+        "profile": "mobile",
+        "route": "/",
+        "lcp_ms": 1666.76435,
+        "cls": 0,
+        "tbt_ms": 0,
+        "performance": 1
+      },
+      {
+        "profile": "mobile",
+        "route": "/upload/",
+        "lcp_ms": 916.0771,
+        "cls": 0.001212110246448188,
+        "tbt_ms": 0,
+        "performance": 1
+      },
+      {
+        "profile": "mobile",
+        "route": "/studio/",
+        "lcp_ms": 1217.22425,
+        "cls": 0.004841862640729283,
+        "tbt_ms": 0,
+        "performance": 1
+      },
+      {
+        "profile": "desktop",
+        "route": "/",
+        "lcp_ms": 415.66065000000003,
+        "cls": 0.001111893810718911,
+        "tbt_ms": 0,
+        "performance": 1
+      },
+      {
+        "profile": "desktop",
+        "route": "/upload/",
+        "lcp_ms": 256.81510000000003,
+        "cls": 0.0004838601406765315,
+        "tbt_ms": 0,
+        "performance": 1
+      },
+      {
+        "profile": "desktop",
+        "route": "/studio/",
+        "lcp_ms": 375.52919999999995,
+        "cls": 0.005337049104588664,
+        "tbt_ms": 0,
+        "performance": 1
+      }
+    ],
+    "report": "tests/lighthouse-final.json"
+  },
+  "field_core_web_vitals": {
+    "data": "No Data",
+    "pass_certified": false
   },
   "static_html": {
     "checked": 1912,
@@ -24,42 +88,23 @@
     "missing_titles": 0,
     "audited_metadata_issues": 0
   },
+  "public_routes": {
+    "checked": 1911,
+    "passed": 1911,
+    "failed": 0,
+    "scope": "Anonymous HEAD status checks for every static HTML route; metadata checked locally; does not execute widgets or establish Core Web Vitals"
+  },
+  "public_file_comparisons": 19,
   "contracts": {
     "passed": 16,
-    "failed": 0
+    "failed": 0,
+    "scope": "Earlier unchanged contract behavior"
   },
-  "public_file_comparisons": 8,
-  "browser_status_widget": "API reachable; generation enabled; hosted removal disabled",
   "scope_limits": [
-    "Not every widget or browser was exercised",
-    "Accounts, billing, email and native/private integrations remain unavailable",
-    "No Core Web Vitals or physical-device certification",
-    "Prepared PNG pixels verified; OS download persistence not verified"
-  ],
-  "audit_implementation_commit": "b4e1850f698ee545dd855159e2f19350b682c7e4",
-  "verified_again_on": "2026-12-03",
-  "public_desktop_removal_export": {
-    "width": 1152,
-    "height": 1440,
-    "bytes": 699697,
-    "mime": "image/png",
-    "subject_retained": true,
-    "console_errors": 0,
-    "scope": "Public opaque sample; decoded export preview and persistent Save PNG link; OS file persistence not verified"
-  },
-  "public_phone_removal_export": {
-    "date": "2026-12-03",
-    "viewport_width": 390,
-    "scroll_width": 390,
-    "notice_display": "none",
-    "download_menu_opened_without_dismissal": true,
-    "width": 960,
-    "height": 1440,
-    "bytes": 1688108,
-    "mime": "image/png",
-    "subject_retained": true,
-    "console_errors": 0,
-    "scope": "Browser viewport test; decoded PNG preview; not physical-device certification or OS file persistence"
-  },
-  "public_route_scope": "1911 routes checked on b4e1850; follow-up changes only stylesheet selector and cache query versions, no route paths changed"
+    "Physical devices and OS browser builds not certified",
+    "Not every widget or segmentation input exercised",
+    "No field Core Web Vitals data",
+    "No auth/payment/email providers under selected scope",
+    "Incomplete localization and source-unavailable pages disclosed"
+  ]
 }

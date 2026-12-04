@@ -1,14 +1,14 @@
 {
   "date": "2026-12-03",
-  "implementation_commit": "1099c942187456de5292e47935fb1827f9ecb816",
-  "run_id": 47149478815,
-  "run_url": "https://github.com/rankint360/PluckBG/actions/runs/47149478815",
+  "run_id": 47151405396,
+  "implementation_commit": "59dab6413ed928f78d108d579e39e360760f4db6",
+  "run_url": "https://github.com/rankint360/PluckBG/actions/runs/47151405396",
   "passed": 59,
   "failed": 0,
   "skipped": 7,
   "skip_reasons": [
-    "Three duplicate phone AI inference tests; one real opaque inference runs per engine",
-    "Four Firefox/WebKit Event Timing observations unsupported; functional tests still run"
+    "Three duplicate phone AI inference tests; one actual opaque inference per engine",
+    "Four unsupported Firefox/WebKit Event Timing observations; functional tests still run"
   ],
   "versions": [
     {
@@ -105,36 +105,36 @@
       "events": [
         {
           "name": "pointerdown",
-          "duration": 80,
-          "interactionId": 8978
+          "duration": 40,
+          "interactionId": 4144
         },
         {
           "name": "pointerup",
-          "duration": 80,
-          "interactionId": 8978
+          "duration": 40,
+          "interactionId": 4144
         },
         {
           "name": "click",
-          "duration": 80,
-          "interactionId": 8978
+          "duration": 40,
+          "interactionId": 4144
         },
         {
           "name": "pointerdown",
-          "duration": 72,
-          "interactionId": 8985
+          "duration": 32,
+          "interactionId": 4151
         },
         {
           "name": "pointerup",
-          "duration": 72,
-          "interactionId": 8985
+          "duration": 24,
+          "interactionId": 4151
         },
         {
           "name": "click",
-          "duration": 72,
-          "interactionId": 8985
+          "duration": 24,
+          "interactionId": 4151
         }
       ],
-      "max_observed_ms": 80,
+      "max_observed_ms": 40,
       "scope": "Small scripted studio interaction sample with16ms threshold, not field INP or complete session responsiveness"
     },
     {
@@ -143,38 +143,38 @@
       "events": [
         {
           "name": "pointerdown",
-          "duration": 24,
-          "interactionId": 5451
+          "duration": 16,
+          "interactionId": 1215
         },
         {
           "name": "pointerup",
-          "duration": 24,
-          "interactionId": 5451
+          "duration": 16,
+          "interactionId": 1215
         },
         {
           "name": "click",
-          "duration": 24,
-          "interactionId": 5451
+          "duration": 16,
+          "interactionId": 1215
         },
         {
           "name": "pointerdown",
           "duration": 16,
-          "interactionId": 5458
+          "interactionId": 1222
         },
         {
           "name": "pointerup",
           "duration": 16,
-          "interactionId": 5458
+          "interactionId": 1222
         },
         {
           "name": "click",
           "duration": 16,
-          "interactionId": 5458
+          "interactionId": 1222
         }
       ],
-      "max_observed_ms": 24,
+      "max_observed_ms": 16,
       "scope": "Small scripted studio interaction sample with16ms threshold, not field INP or complete session responsiveness"
     }
   ],
-  "scope": "Five core pages, actual main/studio PNG files and decoded pixels, brush/ZIP roundtrip, studio cleanup, invalid input, actual opaque inference. Six engine/viewport projects; not every widget or physical-device/Safari certification."
+  "scope": "Six engine/viewport projects, actual main/studio saved PNG pixel checks, brush/ZIP, studio lifecycle, core metadata/width, invalid inputs; not every widget or physical-device certification"
 }
