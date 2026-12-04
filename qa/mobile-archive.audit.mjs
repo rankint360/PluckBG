@@ -4,7 +4,7 @@ const inventory=JSON.parse(fs.readFileSync('../tests/widget-inventory.json','utf
 const test=base.extend({layoutContext:[async({browser},use)=>{const context=await browser.newContext({baseURL:'http://127.0.0.1:4173',viewport:{width:390,height:844}});await use(context);await context.close()},{scope:'worker'}],page:async({layoutContext},use)=>{const page=await layoutContext.newPage();await use(page);await page.close()}});
 let captured=0;
 for(const {route} of inventory.pages)test('mobile layout '+route,async({page},info)=>{
- const errors=[];page.on('pageerror',error=>errors.push(error.message));
+ const errors=[];page.on('pageerror',error=>errors.push(error.message));page.on('console',message=>{if(message.type()==='error'&&/TypeError|ReferenceError|SyntaxError|Unhandled/.test(message.text()))errors.push(message.text())});
  const response=await page.goto(encodeURI(route),{waitUntil:'domcontentloaded',timeout:25000});
  expect(response.status()).toBe(200);
  await page.evaluate(()=>new Promise(resolve=>window.jQuery?window.jQuery(resolve):resolve()));

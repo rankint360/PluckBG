@@ -9,17 +9,17 @@ async function closeCookie(page){const close=page.locator('#wrapper').getByRole(
 async function upload(page){const chooser=page.waitForEvent('filechooser');await page.getByRole('button',{name:'Upload Image',exact:true}).first().click();await (await chooser).setFiles(fixture);}
 async function mainPNG(page,info,name){const download=page.getByRole('button',{name:'Download',exact:true}).first();await expect(download).toBeEnabled({timeout:60000});await download.click();const event=page.waitForEvent('download');await page.getByRole('button',{name:/^Max /}).click();const file=await event,dest=info.outputPath(name+'.png');await file.saveAs(dest);const png=PNG.sync.read(await fs.readFile(dest));await page.getByRole('button',{name:'Close download',exact:true}).click();return png;}
 const visiblePixels=png=>{let n=0;for(let i=3;i<png.data.length;i+=4)if(png.data[i])n++;return n};
-test.beforeEach(async({page})=>{page.__errors=[];page.on('pageerror',e=>page.__errors.push(e.message));});
+test.beforeEach(async({page})=>{page.__errors=[];page.on('pageerror',e=>page.__errors.push(e.message));page.on('console',message=>{if(message.type()==='error'&&/TypeError|ReferenceError|SyntaxError|Unhandled/.test(message.text()))page.__errors.push(message.text())});});
 test.afterEach(async({page},info)=>{if(info.status===info.expectedStatus)expect(page.__errors).toEqual([]);});
 
 test('help search filters results and handles long unmatched input',async({page})=>{
  await ready(page,'/help/');const search=page.getByRole('searchbox');await search.fill('credits');await search.press('Enter');
- const results=page.locator('#search-overlay-contents');await expect(results).toContainText(/credits/i);expect(await results.locator('a').count()).toBeGreaterThan(0);
- await search.fill('zzzz-no-matching-article-123456789');await search.press('Enter');await expect(page.locator('#search-overlay')).toContainText('Sorry, nothing found');await expect(results).toHaveCount(0);
+ const results=page.locator('[data-pluckbg-search-results="help"]');await expect(results).toContainText(/credits/i);expect(await results.locator('a').count()).toBeGreaterThan(0);
+ await search.fill('zzzz-no-matching-article-123456789');await search.press('Enter');await expect(results).toContainText('Sorry, nothing found');await expect(results.locator('a')).toHaveCount(0);
 });
 test('tool search filters locally and clears unmatched results',async({page})=>{
- await ready(page,'/tools-api/');const search=page.getByPlaceholder('Search tools');await search.fill('Photoshop');await search.press('Enter');
- await expect(page.locator('#search-overlay-contents')).toContainText(/Photoshop/i);
+ await ready(page,'/tools-api/');const search=page.getByPlaceholder('Search tools').filter({visible:true});await search.fill('Photoshop');await search.press('Enter');
+ await expect(page.locator('[data-pluckbg-search-results="tools"]')).toContainText(/Photoshop/i);
  await search.fill('zzzz-no-matching-tool-123456789');await search.press('Enter');await expect(page.getByText('Sorry, nothing found for',{exact:false})).toBeVisible();
 });
 test('language picker handles an unavailable translation without a404',async({page})=>{
@@ -47,7 +47,7 @@ test('pricing billing toggle and FAQ disclosure are usable',async({page})=>{
  await page.getByRole('button',{name:'Subscribe',exact:true}).first().click();await expect(page.locator('#replica-dialog')).toContainText('PluckBG is free');
 });
 test('support attachment can be selected and removed without opening editor',async({page})=>{
- await ready(page,'/support/contact/');await closeCookie(page);const file=page.locator('input[type=file]');await file.setInputFiles(fixture);await expect(page.locator('#file-list')).toContainText('widget-fixture.png');await page.locator('#file-list a').first().click();await expect(page.locator('#file-list')).not.toContainText('widget-fixture.png');expect(await file.evaluate(el=>el.files.length)).toBe(0);await expect(page.locator('#replica-editor')).toHaveCount(0);
+ await ready(page,'/support/contact/');await closeCookie(page);const file=page.locator('input[type=file]');await file.setInputFiles(fixture);await expect(page.locator('#file-list')).toContainText('widget-fixture.png');await page.getByRole('button',{name:'Remove attachment widget-fixture.png',exact:true}).press('Enter');await expect(page.locator('#file-list')).toHaveCount(0);expect(await file.evaluate(el=>el.files.length)).toBe(0);await expect(page.locator('#replica-editor')).toHaveCount(0);
 });
 for(const route of ['/api/','/help/a/are-my-images-safe/'])test('feedback is explicit and does not request captcha: '+route,async({page})=>{
  await ready(page,route);await closeCookie(page);let posts=0;page.on('request',r=>{if(r.method()==='POST')posts++;});
@@ -71,9 +71,9 @@ test('studio color, original/result, reset and FAQ controls change pixels',async
 test('full editor erase/restore, effects and external adjustment actions',async({page},info)=>{
  await ready(page,'/upload/');await upload(page);await expect(page.getByRole('button',{name:'Download',exact:true}).first()).toBeEnabled({timeout:60000});await expect(page.locator('[data-vue-file="./cookies.vue"]')).toBeHidden();
  await page.getByRole('button',{name:'Cutout',exact:true}).click();await page.getByRole('button',{name:'Erase',exact:true}).click();
- const layer=page.locator('.konvajs-content').first();const box=await layer.boundingBox();expect(box).toBeTruthy();await page.mouse.move(box.x+box.width*.45,box.y+box.height*.5);await page.mouse.down();await page.mouse.move(box.x+box.width*.55,box.y+box.height*.5,{steps:8});await page.mouse.up();
+ const layer=page.locator('.konvajs-content').first();const box=await layer.boundingBox();expect(box).toBeTruthy();await page.mouse.move(box.x+box.width*.45,box.y+box.height*.5);await page.mouse.down();await page.mouse.move(box.x+box.width*.55,box.y+box.height*.5,{steps:8});await page.mouse.up();await expect(page.locator('.konvajs-content').last()).toHaveAttribute('aria-busy','false',{timeout:30000});
  await page.getByRole('button',{name:'Close',exact:true}).first().click();const erased=await mainPNG(page,info,'erased');expect(visiblePixels(erased)).toBeLessThan(10000);expect(visiblePixels(erased)).toBeGreaterThan(0);
- await page.getByRole('button',{name:'Cutout',exact:true}).click();await page.getByRole('button',{name:'Restore',exact:true}).click();await page.mouse.move(box.x+box.width*.45,box.y+box.height*.5);await page.mouse.down();await page.mouse.move(box.x+box.width*.55,box.y+box.height*.5,{steps:8});await page.mouse.up();await page.getByRole('button',{name:'Close',exact:true}).first().click();const restored=await mainPNG(page,info,'restored');expect(visiblePixels(restored)).toBe(10000);
+ await page.getByRole('button',{name:'Cutout',exact:true}).click();await page.getByRole('button',{name:'Restore',exact:true}).click();await page.mouse.move(box.x+box.width*.45,box.y+box.height*.5);await page.mouse.down();await page.mouse.move(box.x+box.width*.55,box.y+box.height*.5,{steps:8});await page.mouse.up();await expect(page.locator('.konvajs-content').last()).toHaveAttribute('aria-busy','false',{timeout:30000});await page.getByRole('button',{name:'Close',exact:true}).first().click();const restored=await mainPNG(page,info,'restored');expect(visiblePixels(restored)).toBe(10000);
  await page.getByRole('button',{name:'Effects',exact:true}).click();await page.getByRole('switch').nth(1).click();await expect(page.getByRole('slider').last()).toBeEnabled();await page.getByRole('button',{name:'Close',exact:true}).first().click();const shadow=await mainPNG(page,info,'shadow');expect(visiblePixels(shadow)).toBeGreaterThan(visiblePixels(restored));
  await page.getByRole('button',{name:'Adjust',exact:true}).click();await page.getByRole('button',{name:'Color & light Open',exact:true}).click();await expect(page.locator('#replica-dialog')).toContainText('does not upload your images');await page.locator('#replica-dialog').getByRole('button',{name:'Close',exact:true}).click();
 });
@@ -81,9 +81,9 @@ test('magic background widget composes mocked scene without sending the image',a
  const scene=new PNG({width:200,height:200});for(let i=0;i<scene.data.length;i+=4){scene.data[i]=20;scene.data[i+1]=80;scene.data[i+2]=240;scene.data[i+3]=255}const body=PNG.sync.write(scene);let payload;
  await page.route('https://pluckbg-api.rankintelligence.workers.dev/v1/background',route=>{payload=route.request().postDataJSON();return route.fulfill({status:200,contentType:'image/png',headers:{'access-control-allow-origin':'*'},body})});
  await ready(page,'/upload/');await upload(page);await expect(page.getByRole('button',{name:'Download',exact:true}).first()).toBeEnabled({timeout:60000});await page.getByRole('button',{name:'Background',exact:true}).click();await page.getByRole('tab',{name:'Magic',exact:true}).click();await page.locator('[role=tabpanel]:visible button').filter({has:page.locator('img')}).first().click();
- const generate=page.getByRole('button',{name:/^Generate(?: background)?$/});if(await generate.isVisible())await generate.click();await expect.poll(()=>payload,{timeout:30000}).toBeTruthy();expect(typeof payload.prompt).toBe('string');expect(Object.keys(payload).some(k=>/image|file|foreground/i.test(k))).toBe(false);
+ const generate=page.getByRole('button',{name:/^Generate(?: background)?$/i});await generate.click();await expect.poll(()=>payload,{timeout:30000}).toBeTruthy();expect(typeof payload.prompt).toBe('string');expect(Object.keys(payload).some(k=>/image|file|foreground/i.test(k))).toBe(false);
  await expect(page.locator('#replica-ai-progress')).toHaveCount(0,{timeout:30000});for(let n=0;n<3&&!await page.getByRole('button',{name:'Download',exact:true}).first().isVisible();n++){const close=page.getByRole('button',{name:'Close',exact:true}).first();if(await close.isVisible())await close.click();else break;}
- const close=page.getByRole('button',{name:'Close',exact:true}).first();if(await close.isVisible())await close.click();const png=await mainPNG(page,info,'mock-scene');expect(visiblePixels(png)).toBe(png.width*png.height);expect([...png.data.subarray(0,4)]).toEqual([20,80,240,255]);await info.attach('scene-scope',{body:'Real UI/composition/export with mocked scene provider; no live generation or quota consumption.',contentType:'text/plain'});
+ const close=page.getByRole('button',{name:'Close',exact:true}).first();if(await close.isVisible())await close.click();const png=await mainPNG(page,info,'mock-scene');expect(visiblePixels(png)).toBe(png.width*png.height);expect([...png.data.subarray(0,4)]).toEqual([20,80,240,255]);let red=0;for(let i=0;i<png.data.length;i+=4)if(png.data[i]>180&&png.data[i+1]<80)red++;expect(red).toBeGreaterThan(9000);await info.attach('scene-scope',{body:'Real UI/composition/export with mocked scene provider; no live generation or quota consumption.',contentType:'text/plain'});
 });
 
 for(const route of inventory.families['controller:faq'].routes)test('legacy FAQ disclosures: '+route,async({page})=>{
@@ -101,6 +101,9 @@ test('tool image gallery keyboard and template card navigation',async({page})=>{
 });
 test('native video decodes and exposes playback controls',async({page})=>{
  await ready(page,'/studio/');const video=page.locator('video');await expect(video).toHaveAttribute('controls','');await video.evaluate(el=>el.play());await expect.poll(()=>video.evaluate(el=>el.currentTime),{timeout:30000}).toBeGreaterThan(.1);await video.evaluate(el=>el.pause());
+});
+test('blog pagination reaches additional captured articles',async({page})=>{
+ await ready(page,'/blog/page/5/');const previous=await page.locator('.blog-tile').first().getAttribute('href');await page.getByRole('link',{name:'6',exact:true}).click();await expect(page.locator('.blog-tile').first()).not.toHaveAttribute('href',previous);await expect(page.locator('.blog-tile').first()).toContainText('More captured articles');await expect(page.locator('.pagination [aria-current=page]')).toHaveText('6');
 });
 
 const templateRoutes=inventory.families['vue:./template.vue'].routes;

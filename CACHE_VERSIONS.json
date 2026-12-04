@@ -3,16 +3,16 @@
   "scope": "Unchanged assets retain their existing content-derived cache key; changed assets use their own SHA-256 prefix.",
   "assets": {
     "engine.js": {
-      "sha256": "c3ade83635731cfde0cab76f8710e2f2f77506f3a5dad339bb60f25c130844e1",
-      "version": "c3ade8363573"
+      "sha256": "e43e9ee12d4e39ac21fb48034c72506c00a371cdbfa18b933c9d082ae1c8b861",
+      "version": "e43e9ee12d4e"
     },
     "replica.js": {
-      "sha256": "d8bad2ad1f33633c413360805c6016bb3e420bc76fed281163d7cecde214f9be",
-      "version": "d8bad2ad1f33"
+      "sha256": "890e9ec14fe5e3142231da51bfdcf3b59c33e9e74c8e790c0db933ac34b8cf1b",
+      "version": "890e9ec14fe5"
     },
     "replica.css": {
-      "sha256": "b15e7a181a51c573a69732125c1ba944c67ca48ca0e9acf45a0ae878e367c88e",
-      "version": "b15e7a181a51"
+      "sha256": "875c7d4e6d6840060816351047462fdc719be6e64e0c32e6f758aee051f0aa7a",
+      "version": "875c7d4e6d68"
     },
     "studio/app.js": {
       "sha256": "70c6a9fa94ab70baae2c3e47eb39e8441eefe0a52c06f0058e935c34df00accf",
@@ -23,8 +23,8 @@
       "version": "93a815cdb2e1"
     },
     "_reference/vite/assets/application-796ee0a1.js": {
-      "sha256": "9e510c717b0528e58ab4f0af5801e26490902a95e4de9d2c7e994e5b1c2f5dca",
-      "version": "9e510c717b05"
+      "sha256": "e879529cc58aa029632403e3150d1f219e404c132535f985543d99da403c3c0b",
+      "version": "e879529cc58a"
     },
     "editor-bootstrap.js": {
       "sha256": "36538f6fb6f4f7bbed97e29e79d31a177e6f3505ec8aedcff3a9683e3eb27646",

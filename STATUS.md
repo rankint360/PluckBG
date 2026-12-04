@@ -2,11 +2,11 @@
 
 Updated: 2026-12-03, America/Los_Angeles.
 
-## Latest verified release
+## Current verification
 
-Public: https://pluckbg.pages.dev/ . Free and account-free on Cloudflare. Implementation `59dab6413ed928f78d108d579e39e360760f4db6`; both Cloudflare builds succeeded. CI 47151405396: 59 browser tests passed, 0 failed, 7 documented scope skips; 18 public Lighthouse audits passed all median lab budgets. All three engines completed actual opaque inference and saved transparent PNGs.19 public files byte-match; API health/CORS passed. 1,912 static HTML files have 0 missing local targets/titles and 0 audited metadata issues; 1,911 public routes passed on preceding route-identical release.
+Public: https://pluckbg.pages.dev/ . Free and account-free on Cloudflare. Published implementation bf78b041a2c00736b6c3d9966fec56e605b4b569: Pages/Worker builds succeeded; core CI47263091274 passed59 browser tests and18 public Lighthouse audits. Real-user CWV has No Data; no field or physical-device certification.
 
-See PERFORMANCE_REPORT.md and tests/quality-release.json. Real-user CWV has No Data; no field pass or physical-device certification is claimed. Account/billing/email features remain intentionally unconfigured. Archive/localization/source gaps are disclosed. The older Sites host is historical.
+Expanded audit47263091750 found31 mobile layout failures among1912 routes and widget failures/timeouts. These are preserved in the Record Register and baseline report. Follow-up fixes address shared notice obstruction, responsive overflow, search, language/form handling, attachments, asynchronous edit verification and blog pagination. Fresh sharded CI and deployment verification are pending; the site is not certified completely passing yet. Account/billing/email providers remain intentionally unconfigured.
 
 ## Historical progress log
 

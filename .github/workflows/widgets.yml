@@ -13,6 +13,10 @@ jobs:
   widgets:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4]
     defaults:
       run:
         working-directory: qa
@@ -25,16 +29,23 @@ jobs:
           cache-dependency-path: qa/package-lock.json
       - run: npm ci
       - run: npx playwright install --with-deps chromium firefox webkit
-      - run: npx playwright test --config widgets.config.mjs
+      - run: npx playwright test --config widgets.config.mjs --shard=${{ matrix.shard }}/4
       - uses: actions/upload-artifact@v5
         if: always()
         with:
-          name: widget-behavior
-          path: qa/results/
+          name: widget-behavior-${{ matrix.shard }}
+          path: |
+            qa/results/
+            !qa/results/**/trace.zip
+            !qa/results/widget-report/
           retention-days: 14
   every-page-mobile:
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4]
     defaults:
       run:
         working-directory: qa
@@ -47,10 +58,13 @@ jobs:
           cache-dependency-path: qa/package-lock.json
       - run: npm ci
       - run: npx playwright install --with-deps chromium
-      - run: npx playwright test --config mobile.config.mjs
+      - run: npx playwright test --config mobile.config.mjs --shard=${{ matrix.shard }}/4
       - uses: actions/upload-artifact@v5
         if: always()
         with:
-          name: every-page-mobile
-          path: qa/results/
+          name: every-page-mobile-${{ matrix.shard }}
+          path: |
+            qa/results/
+            !qa/results/**/trace.zip
+            !qa/results/widget-report/
           retention-days: 14
